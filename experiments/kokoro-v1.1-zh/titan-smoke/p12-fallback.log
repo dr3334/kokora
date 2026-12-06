@@ -1,0 +1,14 @@
+before=340
+{"backend":"onnx","mmap_requested":true,"stream":true,"fallback":true,"input_ms":0.523,"ort_setup_ms":23.305,"map_ms":0.000,"session_ms":1012.800,"cold_to_ready_ms":1036.870,"cold_first_pcm_ms":2607.330,"cold_last_pcm_ms":5304.191,"request_first_pcm_ms":1570.460,"request_last_pcm_ms":4267.321,"request_first_segment_ms":1570.147,"request_render_done_ms":4267.362,"peak_rss_kib":466184,"pss_kib":400065,"npu_ms":3191.822,"samples":297000,"duration_s":12.375,"symbols":98,"npu_runs":3,"duration_only_runs":1,"input_bytes":4565718,"output_bytes":3168132,"parts":[{"begin":0,"end":25,"frames":146,"archive":"generator_200.dla"},{"begin":25,"end":57,"frames":160,"archive":"generator_200.dla"},{"begin":57,"end":98,"frames":189,"archive":"generator_200.dla"}]}
+after=340
+ORT mmap unavailable; using offline ONNX: open ORT mapping failed
+Real time (s): 5.631057
+User time (s): 4.052506
+System time (s): 0.927630
+Max RSS (KiB): 466184
+Major faults: 0
+Minor faults: 261434
+File system inputs: 0
+File system outputs: 3512
+Voluntary context switches: 7087
+Involuntary context switches: 318

@@ -1,0 +1,36 @@
+{
+  "d32": {
+    "text": "谢谢。",
+    "voice": "zm_010",
+    "speed": 1.5,
+    "d": 31,
+    "smart": "fixtures/buckets/d32/smart"
+  },
+  "d65": {
+    "text": "好。",
+    "voice": "zf_094",
+    "speed": 1.35,
+    "d": 64,
+    "smart": "fixtures/buckets/d65/smart"
+  },
+  "d128": {
+    "text": "你好。",
+    "voice": "zf_094",
+    "speed": 1.0,
+    "d": 98,
+    "smart": "fixtures/buckets/d128/smart"
+  },
+  "d200": {
+    "text": "请坐，我给你倒杯水。",
+    "voice": "zf_094",
+    "speed": 1.0,
+    "d": 150,
+    "smart": "fixtures/buckets/d200/smart"
+  },
+  "long": {
+    "text": "欢迎来到语音实验。这里会逐句播放中文。请留意停顿和声音是否自然。",
+    "voice": "zf_094",
+    "speed": 1.0,
+    "smart": "fixtures/cases/zh_multisegment/smart"
+  }
+}

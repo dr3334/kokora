@@ -1,0 +1,13 @@
+before=380
+{"backend":"onnx","mmap_requested":false,"stream":false,"fallback":false,"input_ms":0.770,"ort_setup_ms":31.536,"map_ms":0.000,"session_ms":1384.865,"cold_to_ready_ms":1417.358,"cold_first_pcm_ms":6209.886,"cold_last_pcm_ms":6212.071,"request_first_pcm_ms":4792.528,"request_last_pcm_ms":4794.713,"request_first_segment_ms":1720.609,"request_render_done_ms":4792.181,"peak_rss_kib":465804,"pss_kib":399601,"npu_ms":3436.014,"samples":297000,"duration_s":12.375,"symbols":98,"npu_runs":3,"duration_only_runs":1,"input_bytes":4565718,"output_bytes":3168132,"parts":[{"begin":0,"end":25,"frames":146,"archive":"generator_200.dla"},{"begin":25,"end":57,"frames":160,"archive":"generator_200.dla"},{"begin":57,"end":98,"frames":189,"archive":"generator_200.dla"}]}
+after=370
+Real time (s): 6.633310
+User time (s): 5.393413
+System time (s): 1.068610
+Max RSS (KiB): 465804
+Major faults: 0
+Minor faults: 261545
+File system inputs: 0
+File system outputs: 3512
+Voluntary context switches: 6740
+Involuntary context switches: 1331

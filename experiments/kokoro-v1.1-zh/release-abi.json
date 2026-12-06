@@ -1,0 +1,14 @@
+{
+  "inputs": [
+    "/decoder/decoder/decode.3/Div_4_output_0",
+    "/decoder/decoder/generator/Concat_3_output_0",
+    "/decoder/Slice_output_0"
+  ],
+  "spectrum": "/decoder/decoder/generator/conv_post/Conv_output_0",
+  "duration": "/encoder/Gather_output_0",
+  "istft": [
+    "decoder.decoder.generator.stft.istft.stft.inverse_basis",
+    "decoder.decoder.generator.stft.istft.stft.window_sum"
+  ],
+  "parallel_stft": true
+}

@@ -1,0 +1,10 @@
+{
+  "optimized.onnx": {
+    "bytes": 325991899,
+    "sha256": "a87d7b38fc0d955dabeae5ca0f6d560074fdfab7dec31fa8b5c33f09dff41769"
+  },
+  "optimized.ort": {
+    "bytes": 326499008,
+    "sha256": "50bc094664bb9e9ddc5218658a233a4ae1650a7160be9166dca0352cc2c192b6"
+  }
+}

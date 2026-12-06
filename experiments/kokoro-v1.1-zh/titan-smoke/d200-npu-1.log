@@ -1,0 +1,16 @@
+before=340
+{"model":"smart.onnx","init_ms":1283.114,"offline_ort":true,"env_ms":25.786,"main_to_session_ms":1308.941}
+{"job":0,"iteration":-2,"ms":1414.202,"samples":90000,"npu_runs":1,"duration_only_runs":0,"npu_ms":1053.376,"input_bytes":1521906,"output_bytes":1056044,"segments":[{"begin":0,"end":28,"frames":150,"head_trim":0,"tail_trim":0}],"input_read_ms":0.094,"voice_read_ms":0.453,"pcm_ready_ms":1414.749,"main_to_pcm_ms":2723.844,"write_ms":0.000,"neuron":[{"archive":"generator_200.dla","model_created":true,"library_opened":true,"library_ms":24.830,"create_ms":61.897,"ports_ms":0.005,"input_bind_ms":0.009,"transfer_prep_ms":0.000,"sync_ms":1053.376}]}
+{"job":0,"iteration":-1,"ms":1293.827,"samples":90000,"npu_runs":1,"duration_only_runs":0,"npu_ms":1031.864,"input_bytes":1521906,"output_bytes":1056044,"segments":[{"begin":0,"end":28,"frames":150,"head_trim":0,"tail_trim":0}],"input_read_ms":0.000,"voice_read_ms":0.000,"pcm_ready_ms":1293.827,"main_to_pcm_ms":4017.853,"write_ms":0.000,"neuron":[{"archive":"generator_200.dla","model_created":false,"library_opened":false,"library_ms":0.000,"create_ms":0.000,"ports_ms":0.000,"input_bind_ms":0.008,"transfer_prep_ms":0.000,"sync_ms":1031.864}]}
+{"job":0,"iteration":0,"ms":1277.339,"samples":90000,"npu_runs":1,"duration_only_runs":0,"npu_ms":1028.503,"input_bytes":1521906,"output_bytes":1056044,"segments":[{"begin":0,"end":28,"frames":150,"head_trim":0,"tail_trim":0}],"input_read_ms":0.000,"voice_read_ms":0.000,"pcm_ready_ms":1277.339,"main_to_pcm_ms":5295.295,"write_ms":0.651,"neuron":[{"archive":"generator_200.dla","model_created":false,"library_opened":false,"library_ms":0.000,"create_ms":0.000,"ports_ms":0.000,"input_bind_ms":0.007,"transfer_prep_ms":0.000,"sync_ms":1028.503}]}
+after=340
+Real time (s): 5.639146
+User time (s): 3.494322
+System time (s): 1.014751
+Max RSS (KiB): 465956
+Major faults: 0
+Minor faults: 261014
+File system inputs: 0
+File system outputs: 712
+Voluntary context switches: 5173
+Involuntary context switches: 426

@@ -1,0 +1,5305 @@
+{
+  "cases": {
+    "d32": {
+      "cpu": {
+        "runs": [
+          {
+            "log": "d32-cpu-0.log",
+            "peak_rss_kib": 428052,
+            "battery_deg_c": [
+              35.0,
+              35.0
+            ],
+            "segments": [
+              [
+                0,
+                7,
+                31
+              ]
+            ],
+            "archives": [],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 464.59,
+                "samples": 18600,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 464.59,
+                "main_to_pcm_ms": 2254.39,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 1,
+                "ms": 459.856,
+                "samples": 18600,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 459.856,
+                "main_to_pcm_ms": 2714.34,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 2,
+                "ms": 480.184,
+                "samples": 18600,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 480.184,
+                "main_to_pcm_ms": 3194.632,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 3,
+                "ms": 491.587,
+                "samples": 18600,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 491.587,
+                "main_to_pcm_ms": 3686.308,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 4,
+                "ms": 490.76,
+                "samples": 18600,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 490.76,
+                "main_to_pcm_ms": 4177.165,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 5,
+                "ms": 493.928,
+                "samples": 18600,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 493.928,
+                "main_to_pcm_ms": 4671.199,
+                "write_ms": 0.347,
+                "neuron": []
+              }
+            ]
+          },
+          {
+            "log": "d32-cpu-1.log",
+            "peak_rss_kib": 428308,
+            "battery_deg_c": [
+              38.0,
+              38.0
+            ],
+            "segments": [
+              [
+                0,
+                7,
+                31
+              ]
+            ],
+            "archives": [],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 636.688,
+                "samples": 18600,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 636.688,
+                "main_to_pcm_ms": 3045.932,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 1,
+                "ms": 684.714,
+                "samples": 18600,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 684.715,
+                "main_to_pcm_ms": 3730.731,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 2,
+                "ms": 661.098,
+                "samples": 18600,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 661.099,
+                "main_to_pcm_ms": 4391.958,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 3,
+                "ms": 687.785,
+                "samples": 18600,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 687.785,
+                "main_to_pcm_ms": 5079.952,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 4,
+                "ms": 704.643,
+                "samples": 18600,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 704.643,
+                "main_to_pcm_ms": 5784.751,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 5,
+                "ms": 707.66,
+                "samples": 18600,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 707.66,
+                "main_to_pcm_ms": 6492.579,
+                "write_ms": 0.459,
+                "neuron": []
+              }
+            ]
+          }
+        ],
+        "ms": {
+          "p50": 565.308,
+          "p95": 706.00065
+        },
+        "neuron_ms": {
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "peak_rss_kib": 428308,
+        "rtf": {
+          "p50": 0.7294296774193548,
+          "p95": 0.9109685806451613
+        }
+      },
+      "npu": {
+        "runs": [
+          {
+            "log": "d32-npu-0.log",
+            "peak_rss_kib": 453992,
+            "battery_deg_c": [
+              35.0,
+              35.0
+            ],
+            "segments": [
+              [
+                0,
+                7,
+                31
+              ]
+            ],
+            "archives": [
+              "generator_32.dla"
+            ],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 243.583,
+                "samples": 18600,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 179.202,
+                "input_bytes": 487524,
+                "output_bytes": 338008,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 243.583,
+                "main_to_pcm_ms": 1856.263,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_32.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.005,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 179.202
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 1,
+                "ms": 236.889,
+                "samples": 18600,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 167.575,
+                "input_bytes": 487524,
+                "output_bytes": 338008,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 236.889,
+                "main_to_pcm_ms": 2093.347,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_32.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.015,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 167.575
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 2,
+                "ms": 230.006,
+                "samples": 18600,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 166.644,
+                "input_bytes": 487524,
+                "output_bytes": 338008,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 230.006,
+                "main_to_pcm_ms": 2323.489,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_32.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.005,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 166.644
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 3,
+                "ms": 232.215,
+                "samples": 18600,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 169.741,
+                "input_bytes": 487524,
+                "output_bytes": 338008,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 232.215,
+                "main_to_pcm_ms": 2555.93,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_32.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.005,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 169.741
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 4,
+                "ms": 233.231,
+                "samples": 18600,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 165.909,
+                "input_bytes": 487524,
+                "output_bytes": 338008,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 233.232,
+                "main_to_pcm_ms": 2789.399,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_32.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.005,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 165.909
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 5,
+                "ms": 234.717,
+                "samples": 18600,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 170.93,
+                "input_bytes": 487524,
+                "output_bytes": 338008,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 234.717,
+                "main_to_pcm_ms": 3024.231,
+                "write_ms": 0.292,
+                "neuron": [
+                  {
+                    "archive": "generator_32.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.005,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 170.93
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "log": "d32-npu-1.log",
+            "peak_rss_kib": 454100,
+            "battery_deg_c": [
+              37.0,
+              38.0
+            ],
+            "segments": [
+              [
+                0,
+                7,
+                31
+              ]
+            ],
+            "archives": [
+              "generator_32.dla"
+            ],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 264.614,
+                "samples": 18600,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 185.842,
+                "input_bytes": 487524,
+                "output_bytes": 338008,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 264.614,
+                "main_to_pcm_ms": 2089.189,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_32.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.007,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 185.842
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 1,
+                "ms": 263.907,
+                "samples": 18600,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 189.141,
+                "input_bytes": 487524,
+                "output_bytes": 338008,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 263.907,
+                "main_to_pcm_ms": 2353.2,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_32.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.008,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 189.141
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 2,
+                "ms": 249.259,
+                "samples": 18600,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 176.207,
+                "input_bytes": 487524,
+                "output_bytes": 338008,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 249.259,
+                "main_to_pcm_ms": 2602.561,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_32.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.007,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 176.207
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 3,
+                "ms": 249.955,
+                "samples": 18600,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 176.534,
+                "input_bytes": 487524,
+                "output_bytes": 338008,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 249.955,
+                "main_to_pcm_ms": 2852.705,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_32.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.007,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 176.534
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 4,
+                "ms": 269.894,
+                "samples": 18600,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 187.353,
+                "input_bytes": 487524,
+                "output_bytes": 338008,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 269.894,
+                "main_to_pcm_ms": 3122.708,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_32.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.008,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 187.353
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 5,
+                "ms": 277.735,
+                "samples": 18600,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 192.499,
+                "input_bytes": 487524,
+                "output_bytes": 338008,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 277.735,
+                "main_to_pcm_ms": 3400.525,
+                "write_ms": 0.38,
+                "neuron": [
+                  {
+                    "archive": "generator_32.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.009,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 192.499
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "ms": {
+          "p50": 246.421,
+          "p95": 273.42245
+        },
+        "neuron_ms": {
+          "p50": 176.3705,
+          "p95": 190.6521
+        },
+        "peak_rss_kib": 454100,
+        "rtf": {
+          "p50": 0.31796258064516125,
+          "p95": 0.3528031612903226
+        }
+      },
+      "quality": {
+        "samples": 18600,
+        "audio_s": 0.775,
+        "parts": [
+          {
+            "frames": 31,
+            "snr_db": 48.69631664569384
+          }
+        ],
+        "snr_db": 48.69631664569384,
+        "cpu_peak": 0.3304043412208557,
+        "npu_peak": 0.3308180272579193,
+        "cpu_out_of_range": 0,
+        "npu_out_of_range": 0,
+        "npu_pcm_full_scale_samples": 0,
+        "pcm16_identical": false,
+        "passes": true
+      }
+    },
+    "d65": {
+      "cpu": {
+        "runs": [
+          {
+            "log": "d65-cpu-0.log",
+            "peak_rss_kib": 436136,
+            "battery_deg_c": [
+              35.0,
+              35.0
+            ],
+            "segments": [
+              [
+                0,
+                4,
+                64
+              ]
+            ],
+            "archives": [],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 973.821,
+                "samples": 38400,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 973.821,
+                "main_to_pcm_ms": 3856.056,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 1,
+                "ms": 996.71,
+                "samples": 38400,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 996.71,
+                "main_to_pcm_ms": 4852.884,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 2,
+                "ms": 1025.614,
+                "samples": 38400,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1025.615,
+                "main_to_pcm_ms": 5878.631,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 3,
+                "ms": 1024.235,
+                "samples": 38400,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1024.235,
+                "main_to_pcm_ms": 6902.975,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 4,
+                "ms": 1032.714,
+                "samples": 38400,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1032.714,
+                "main_to_pcm_ms": 7935.808,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 5,
+                "ms": 1046.346,
+                "samples": 38400,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1046.346,
+                "main_to_pcm_ms": 8982.257,
+                "write_ms": 0.562,
+                "neuron": []
+              }
+            ]
+          },
+          {
+            "log": "d65-cpu-1.log",
+            "peak_rss_kib": 436336,
+            "battery_deg_c": [
+              37.0,
+              37.0
+            ],
+            "segments": [
+              [
+                0,
+                4,
+                64
+              ]
+            ],
+            "archives": [],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 1160.759,
+                "samples": 38400,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1160.759,
+                "main_to_pcm_ms": 4603.642,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 1,
+                "ms": 1151.824,
+                "samples": 38400,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1151.824,
+                "main_to_pcm_ms": 5755.596,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 2,
+                "ms": 1197.271,
+                "samples": 38400,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1197.271,
+                "main_to_pcm_ms": 6952.983,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 3,
+                "ms": 1181.235,
+                "samples": 38400,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1181.235,
+                "main_to_pcm_ms": 8134.374,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 4,
+                "ms": 1183.607,
+                "samples": 38400,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1183.607,
+                "main_to_pcm_ms": 9318.114,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 5,
+                "ms": 1180.085,
+                "samples": 38400,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1180.085,
+                "main_to_pcm_ms": 10498.307,
+                "write_ms": 0.494,
+                "neuron": []
+              }
+            ]
+          }
+        ],
+        "ms": {
+          "p50": 1099.085,
+          "p95": 1189.7558
+        },
+        "neuron_ms": {
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "peak_rss_kib": 436336,
+        "rtf": {
+          "p50": 0.686928125,
+          "p95": 0.743597375
+        }
+      },
+      "npu": {
+        "runs": [
+          {
+            "log": "d65-npu-0.log",
+            "peak_rss_kib": 457704,
+            "battery_deg_c": [
+              35.0,
+              35.0
+            ],
+            "segments": [
+              [
+                0,
+                4,
+                64
+              ]
+            ],
+            "archives": [
+              "generator_65.dla"
+            ],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 433.704,
+                "samples": 38400,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 330.433,
+                "input_bytes": 989652,
+                "output_bytes": 156000,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 433.705,
+                "main_to_pcm_ms": 2587.071,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_65.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.007,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 330.433
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 1,
+                "ms": 433.752,
+                "samples": 38400,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 331.69,
+                "input_bytes": 989652,
+                "output_bytes": 156000,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 433.753,
+                "main_to_pcm_ms": 3021.055,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_65.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.006,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 331.69
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 2,
+                "ms": 437.37,
+                "samples": 38400,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 332.011,
+                "input_bytes": 989652,
+                "output_bytes": 156000,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 437.37,
+                "main_to_pcm_ms": 3458.633,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_65.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.011,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 332.011
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 3,
+                "ms": 453.615,
+                "samples": 38400,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 349.418,
+                "input_bytes": 989652,
+                "output_bytes": 156000,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 453.615,
+                "main_to_pcm_ms": 3912.483,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_65.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.006,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 349.418
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 4,
+                "ms": 440.409,
+                "samples": 38400,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 334.407,
+                "input_bytes": 989652,
+                "output_bytes": 156000,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 440.409,
+                "main_to_pcm_ms": 4353.13,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_65.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.006,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 334.407
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 5,
+                "ms": 449.742,
+                "samples": 38400,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 347.156,
+                "input_bytes": 989652,
+                "output_bytes": 156000,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 449.742,
+                "main_to_pcm_ms": 4803.06,
+                "write_ms": 0.469,
+                "neuron": [
+                  {
+                    "archive": "generator_65.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.009,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 347.156
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "log": "d65-npu-1.log",
+            "peak_rss_kib": 457452,
+            "battery_deg_c": [
+              37.0,
+              37.0
+            ],
+            "segments": [
+              [
+                0,
+                4,
+                64
+              ]
+            ],
+            "archives": [
+              "generator_65.dla"
+            ],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 448.27,
+                "samples": 38400,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 335.112,
+                "input_bytes": 989652,
+                "output_bytes": 156000,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 448.27,
+                "main_to_pcm_ms": 2862.995,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_65.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.007,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 335.112
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 1,
+                "ms": 448.435,
+                "samples": 38400,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 332.334,
+                "input_bytes": 989652,
+                "output_bytes": 156000,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 448.435,
+                "main_to_pcm_ms": 3311.647,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_65.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.007,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 332.334
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 2,
+                "ms": 449.231,
+                "samples": 38400,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 331.23,
+                "input_bytes": 989652,
+                "output_bytes": 156000,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 449.231,
+                "main_to_pcm_ms": 3761.023,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_65.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.007,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 331.23
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 3,
+                "ms": 468.884,
+                "samples": 38400,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 349.657,
+                "input_bytes": 989652,
+                "output_bytes": 156000,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 468.885,
+                "main_to_pcm_ms": 4230.144,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_65.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.009,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 349.657
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 4,
+                "ms": 440.851,
+                "samples": 38400,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 328.74,
+                "input_bytes": 989652,
+                "output_bytes": 156000,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 440.851,
+                "main_to_pcm_ms": 4671.206,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_65.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.007,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 328.74
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 5,
+                "ms": 459.894,
+                "samples": 38400,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 345.879,
+                "input_bytes": 989652,
+                "output_bytes": 156000,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 459.894,
+                "main_to_pcm_ms": 5131.314,
+                "write_ms": 0.436,
+                "neuron": [
+                  {
+                    "archive": "generator_65.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.007,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 345.879
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "ms": {
+          "p50": 448.35249999999996,
+          "p95": 463.9395
+        },
+        "neuron_ms": {
+          "p50": 333.3705,
+          "p95": 349.52555
+        },
+        "peak_rss_kib": 457704,
+        "rtf": {
+          "p50": 0.2802203125,
+          "p95": 0.28996218749999997
+        }
+      },
+      "quality": {
+        "samples": 38400,
+        "audio_s": 1.6,
+        "parts": [
+          {
+            "frames": 64,
+            "snr_db": 45.57261694086335
+          }
+        ],
+        "snr_db": 45.57261694086335,
+        "cpu_peak": 0.32060256600379944,
+        "npu_peak": 0.3194987177848816,
+        "cpu_out_of_range": 0,
+        "npu_out_of_range": 0,
+        "npu_pcm_full_scale_samples": 0,
+        "pcm16_identical": false,
+        "passes": true
+      }
+    },
+    "d128": {
+      "cpu": {
+        "runs": [
+          {
+            "log": "d128-cpu-0.log",
+            "peak_rss_kib": 450392,
+            "battery_deg_c": [
+              35.0,
+              35.0
+            ],
+            "segments": [
+              [
+                0,
+                7,
+                98
+              ]
+            ],
+            "archives": [],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 1630.334,
+                "samples": 58800,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1630.334,
+                "main_to_pcm_ms": 5713.97,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 1,
+                "ms": 1642.659,
+                "samples": 58800,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1642.659,
+                "main_to_pcm_ms": 7356.736,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 2,
+                "ms": 1687.367,
+                "samples": 58800,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1687.367,
+                "main_to_pcm_ms": 9044.275,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 3,
+                "ms": 1679.901,
+                "samples": 58800,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1679.901,
+                "main_to_pcm_ms": 10724.3,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 4,
+                "ms": 1703.217,
+                "samples": 58800,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1703.217,
+                "main_to_pcm_ms": 12427.629,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 5,
+                "ms": 1700.912,
+                "samples": 58800,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1700.912,
+                "main_to_pcm_ms": 14128.657,
+                "write_ms": 0.667,
+                "neuron": []
+              }
+            ]
+          },
+          {
+            "log": "d128-cpu-1.log",
+            "peak_rss_kib": 450536,
+            "battery_deg_c": [
+              37.0,
+              37.0
+            ],
+            "segments": [
+              [
+                0,
+                7,
+                98
+              ]
+            ],
+            "archives": [],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 1815.722,
+                "samples": 58800,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1815.722,
+                "main_to_pcm_ms": 6379.064,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 1,
+                "ms": 1804.575,
+                "samples": 58800,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1804.575,
+                "main_to_pcm_ms": 8183.747,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 2,
+                "ms": 1774.298,
+                "samples": 58800,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1774.298,
+                "main_to_pcm_ms": 9958.158,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 3,
+                "ms": 1820.757,
+                "samples": 58800,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1820.757,
+                "main_to_pcm_ms": 11779.037,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 4,
+                "ms": 1835.82,
+                "samples": 58800,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1835.82,
+                "main_to_pcm_ms": 13614.968,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 5,
+                "ms": 1811.713,
+                "samples": 58800,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1811.714,
+                "main_to_pcm_ms": 15426.79,
+                "write_ms": 0.62,
+                "neuron": []
+              }
+            ]
+          }
+        ],
+        "ms": {
+          "p50": 1738.7575000000002,
+          "p95": 1827.53535
+        },
+        "neuron_ms": {
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "peak_rss_kib": 450536,
+        "rtf": {
+          "p50": 0.7096969387755102,
+          "p95": 0.7459327959183674
+        }
+      },
+      "npu": {
+        "runs": [
+          {
+            "log": "d128-npu-0.log",
+            "peak_rss_kib": 462344,
+            "battery_deg_c": [
+              35.0,
+              35.0
+            ],
+            "segments": [
+              [
+                0,
+                7,
+                98
+              ]
+            ],
+            "archives": [
+              "generator_128.dla"
+            ],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 854.521,
+                "samples": 58800,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 687.066,
+                "input_bytes": 1948260,
+                "output_bytes": 1351768,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 854.521,
+                "main_to_pcm_ms": 3922.667,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_128.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.008,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 687.066
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 1,
+                "ms": 820.718,
+                "samples": 58800,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 664.434,
+                "input_bytes": 1948260,
+                "output_bytes": 1351768,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 820.718,
+                "main_to_pcm_ms": 4743.473,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_128.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.007,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 664.434
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 2,
+                "ms": 802.214,
+                "samples": 58800,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 645.264,
+                "input_bytes": 1948260,
+                "output_bytes": 1351768,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 802.214,
+                "main_to_pcm_ms": 5545.856,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_128.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.012,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 645.264
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 3,
+                "ms": 834.182,
+                "samples": 58800,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 668.984,
+                "input_bytes": 1948260,
+                "output_bytes": 1351768,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 834.182,
+                "main_to_pcm_ms": 6380.199,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_128.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.009,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 668.984
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 4,
+                "ms": 827.462,
+                "samples": 58800,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 668.836,
+                "input_bytes": 1948260,
+                "output_bytes": 1351768,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 827.462,
+                "main_to_pcm_ms": 7207.849,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_128.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.013,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 668.836
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 5,
+                "ms": 839.51,
+                "samples": 58800,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 684.101,
+                "input_bytes": 1948260,
+                "output_bytes": 1351768,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 839.51,
+                "main_to_pcm_ms": 8047.541,
+                "write_ms": 0.382,
+                "neuron": [
+                  {
+                    "archive": "generator_128.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.007,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 684.101
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "log": "d128-npu-1.log",
+            "peak_rss_kib": 459148,
+            "battery_deg_c": [
+              37.0,
+              37.0
+            ],
+            "segments": [
+              [
+                0,
+                7,
+                98
+              ]
+            ],
+            "archives": [
+              "generator_128.dla"
+            ],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 881.773,
+                "samples": 58800,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 709.876,
+                "input_bytes": 1948260,
+                "output_bytes": 1351768,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 881.773,
+                "main_to_pcm_ms": 4003.627,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_128.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.008,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 709.876
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 1,
+                "ms": 856.23,
+                "samples": 58800,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 687.544,
+                "input_bytes": 1948260,
+                "output_bytes": 1351768,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 856.23,
+                "main_to_pcm_ms": 4860.036,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_128.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.007,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 687.544
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 2,
+                "ms": 855.641,
+                "samples": 58800,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 684.49,
+                "input_bytes": 1948260,
+                "output_bytes": 1351768,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 855.642,
+                "main_to_pcm_ms": 5715.881,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_128.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.008,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 684.49
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 3,
+                "ms": 823.439,
+                "samples": 58800,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 655.44,
+                "input_bytes": 1948260,
+                "output_bytes": 1351768,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 823.439,
+                "main_to_pcm_ms": 6539.532,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_128.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.007,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 655.44
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 4,
+                "ms": 850.47,
+                "samples": 58800,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 676.807,
+                "input_bytes": 1948260,
+                "output_bytes": 1351768,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 850.47,
+                "main_to_pcm_ms": 7390.211,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_128.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.007,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 676.807
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 5,
+                "ms": 857.004,
+                "samples": 58800,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 688.676,
+                "input_bytes": 1948260,
+                "output_bytes": 1351768,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 857.004,
+                "main_to_pcm_ms": 8247.31,
+                "write_ms": 0.387,
+                "neuron": [
+                  {
+                    "archive": "generator_128.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.01,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 688.676
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "ms": {
+          "p50": 844.99,
+          "p95": 868.15005
+        },
+        "neuron_ms": {
+          "p50": 680.454,
+          "p95": 698.216
+        },
+        "peak_rss_kib": 462344,
+        "rtf": {
+          "p50": 0.3448938775510204,
+          "p95": 0.3543469591836735
+        }
+      },
+      "quality": {
+        "samples": 58800,
+        "audio_s": 2.45,
+        "parts": [
+          {
+            "frames": 98,
+            "snr_db": 39.94761762346187
+          }
+        ],
+        "snr_db": 39.94761762346187,
+        "cpu_peak": 0.3266597390174866,
+        "npu_peak": 0.3265465497970581,
+        "cpu_out_of_range": 0,
+        "npu_out_of_range": 0,
+        "npu_pcm_full_scale_samples": 0,
+        "pcm16_identical": false,
+        "passes": true
+      }
+    },
+    "d200": {
+      "cpu": {
+        "runs": [
+          {
+            "log": "d200-cpu-0.log",
+            "peak_rss_kib": 477432,
+            "battery_deg_c": [
+              35.0,
+              35.0
+            ],
+            "segments": [
+              [
+                0,
+                28,
+                150
+              ]
+            ],
+            "archives": [],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 2629.648,
+                "samples": 90000,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 2629.648,
+                "main_to_pcm_ms": 8617.655,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 1,
+                "ms": 2644.5,
+                "samples": 90000,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 2644.501,
+                "main_to_pcm_ms": 11262.309,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 2,
+                "ms": 2652.508,
+                "samples": 90000,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 2652.508,
+                "main_to_pcm_ms": 13914.944,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 3,
+                "ms": 2681.8,
+                "samples": 90000,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 2681.8,
+                "main_to_pcm_ms": 16596.957,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 4,
+                "ms": 2680.373,
+                "samples": 90000,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 2680.373,
+                "main_to_pcm_ms": 19277.467,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 5,
+                "ms": 2691.596,
+                "samples": 90000,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 2691.597,
+                "main_to_pcm_ms": 21969.243,
+                "write_ms": 1.011,
+                "neuron": []
+              }
+            ]
+          },
+          {
+            "log": "d200-cpu-1.log",
+            "peak_rss_kib": 477792,
+            "battery_deg_c": [
+              37.0,
+              37.0
+            ],
+            "segments": [
+              [
+                0,
+                28,
+                150
+              ]
+            ],
+            "archives": [],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 2745.357,
+                "samples": 90000,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 2745.357,
+                "main_to_pcm_ms": 9261.53,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 1,
+                "ms": 2750.885,
+                "samples": 90000,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 2750.885,
+                "main_to_pcm_ms": 12012.537,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 2,
+                "ms": 2798.714,
+                "samples": 90000,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 2798.714,
+                "main_to_pcm_ms": 14811.439,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 3,
+                "ms": 2788.584,
+                "samples": 90000,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 2788.584,
+                "main_to_pcm_ms": 17600.13,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 4,
+                "ms": 2819.071,
+                "samples": 90000,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 2819.071,
+                "main_to_pcm_ms": 20419.442,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 5,
+                "ms": 2786.393,
+                "samples": 90000,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 2786.393,
+                "main_to_pcm_ms": 23205.98,
+                "write_ms": 0.84,
+                "neuron": []
+              }
+            ]
+          }
+        ],
+        "ms": {
+          "p50": 2718.4764999999998,
+          "p95": 2807.8746499999997
+        },
+        "neuron_ms": {
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "peak_rss_kib": 477792,
+        "rtf": {
+          "p50": 0.7249270666666667,
+          "p95": 0.7487665733333333
+        }
+      },
+      "npu": {
+        "runs": [
+          {
+            "log": "d200-npu-0.log",
+            "peak_rss_kib": 466384,
+            "battery_deg_c": [
+              35.0,
+              35.0
+            ],
+            "segments": [
+              [
+                0,
+                28,
+                150
+              ]
+            ],
+            "archives": [
+              "generator_200.dla"
+            ],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 1292.017,
+                "samples": 90000,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 1029.521,
+                "input_bytes": 1521906,
+                "output_bytes": 1056044,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1292.017,
+                "main_to_pcm_ms": 5376.208,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.008,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1029.521
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 1,
+                "ms": 1324.928,
+                "samples": 90000,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 1069.575,
+                "input_bytes": 1521906,
+                "output_bytes": 1056044,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1324.929,
+                "main_to_pcm_ms": 6701.253,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.008,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1069.575
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 2,
+                "ms": 1308.592,
+                "samples": 90000,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 1042.695,
+                "input_bytes": 1521906,
+                "output_bytes": 1056044,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1308.592,
+                "main_to_pcm_ms": 8009.959,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.01,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1042.695
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 3,
+                "ms": 1361.08,
+                "samples": 90000,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 1092.671,
+                "input_bytes": 1521906,
+                "output_bytes": 1056044,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1361.08,
+                "main_to_pcm_ms": 9371.223,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.009,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1092.671
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 4,
+                "ms": 1329.702,
+                "samples": 90000,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 1066.276,
+                "input_bytes": 1521906,
+                "output_bytes": 1056044,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1329.702,
+                "main_to_pcm_ms": 10701.052,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.007,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1066.276
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 5,
+                "ms": 1327.522,
+                "samples": 90000,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 1068.083,
+                "input_bytes": 1521906,
+                "output_bytes": 1056044,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1327.522,
+                "main_to_pcm_ms": 12028.701,
+                "write_ms": 0.61,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.01,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1068.083
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "log": "d200-npu-1.log",
+            "peak_rss_kib": 466460,
+            "battery_deg_c": [
+              37.0,
+              37.0
+            ],
+            "segments": [
+              [
+                0,
+                28,
+                150
+              ]
+            ],
+            "archives": [
+              "generator_200.dla"
+            ],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 1328.304,
+                "samples": 90000,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 1057.938,
+                "input_bytes": 1521906,
+                "output_bytes": 1056044,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1328.304,
+                "main_to_pcm_ms": 5403.164,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.008,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1057.938
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 1,
+                "ms": 1354.066,
+                "samples": 90000,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 1072.958,
+                "input_bytes": 1521906,
+                "output_bytes": 1056044,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1354.066,
+                "main_to_pcm_ms": 6757.337,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.008,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1072.958
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 2,
+                "ms": 1364.152,
+                "samples": 90000,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 1097.456,
+                "input_bytes": 1521906,
+                "output_bytes": 1056044,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1364.153,
+                "main_to_pcm_ms": 8121.598,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.009,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1097.456
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 3,
+                "ms": 1316.205,
+                "samples": 90000,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 1051.582,
+                "input_bytes": 1521906,
+                "output_bytes": 1056044,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1316.206,
+                "main_to_pcm_ms": 9437.925,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.009,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1051.582
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 4,
+                "ms": 1319.41,
+                "samples": 90000,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 1046.685,
+                "input_bytes": 1521906,
+                "output_bytes": 1056044,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1319.41,
+                "main_to_pcm_ms": 10757.494,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.008,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1046.685
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 5,
+                "ms": 1325.272,
+                "samples": 90000,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 1057.227,
+                "input_bytes": 1521906,
+                "output_bytes": 1056044,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1325.272,
+                "main_to_pcm_ms": 12082.971,
+                "write_ms": 0.541,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.009,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1057.227
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "ms": {
+          "p50": 1326.397,
+          "p95": 1362.4624
+        },
+        "neuron_ms": {
+          "p50": 1062.107,
+          "p95": 1094.82425
+        },
+        "peak_rss_kib": 466460,
+        "rtf": {
+          "p50": 0.35370586666666665,
+          "p95": 0.3633233066666667
+        }
+      },
+      "quality": {
+        "samples": 90000,
+        "audio_s": 3.75,
+        "parts": [
+          {
+            "frames": 150,
+            "snr_db": 44.86078960843882
+          }
+        ],
+        "snr_db": 44.86078960843882,
+        "cpu_peak": 0.26428699493408203,
+        "npu_peak": 0.2640365958213806,
+        "cpu_out_of_range": 0,
+        "npu_out_of_range": 0,
+        "npu_pcm_full_scale_samples": 0,
+        "pcm16_identical": false,
+        "passes": true
+      }
+    },
+    "long": {
+      "cpu": {
+        "runs": [
+          {
+            "log": "long-cpu-0.log",
+            "peak_rss_kib": 499828,
+            "battery_deg_c": [
+              35.0,
+              36.0
+            ],
+            "segments": [
+              [
+                0,
+                25,
+                146
+              ],
+              [
+                25,
+                57,
+                160
+              ],
+              [
+                57,
+                98,
+                189
+              ]
+            ],
+            "archives": [],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 9178.441,
+                "samples": 297000,
+                "npu_runs": 0,
+                "duration_only_runs": 1,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 9178.442,
+                "main_to_pcm_ms": 28069.775,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 1,
+                "ms": 9261.517,
+                "samples": 297000,
+                "npu_runs": 0,
+                "duration_only_runs": 1,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 9261.518,
+                "main_to_pcm_ms": 37331.598,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 2,
+                "ms": 9275.562,
+                "samples": 297000,
+                "npu_runs": 0,
+                "duration_only_runs": 1,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 9275.562,
+                "main_to_pcm_ms": 46607.451,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 3,
+                "ms": 9351.249,
+                "samples": 297000,
+                "npu_runs": 0,
+                "duration_only_runs": 1,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 9351.25,
+                "main_to_pcm_ms": 55958.971,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 4,
+                "ms": 9305.292,
+                "samples": 297000,
+                "npu_runs": 0,
+                "duration_only_runs": 1,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 9305.293,
+                "main_to_pcm_ms": 65264.541,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 5,
+                "ms": 9399.049,
+                "samples": 297000,
+                "npu_runs": 0,
+                "duration_only_runs": 1,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 9399.049,
+                "main_to_pcm_ms": 74663.981,
+                "write_ms": 2.37,
+                "neuron": []
+              }
+            ]
+          },
+          {
+            "log": "long-cpu-1.log",
+            "peak_rss_kib": 499700,
+            "battery_deg_c": [
+              36.0,
+              37.0
+            ],
+            "segments": [
+              [
+                0,
+                25,
+                146
+              ],
+              [
+                25,
+                57,
+                160
+              ],
+              [
+                57,
+                98,
+                189
+              ]
+            ],
+            "archives": [],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 9339.14,
+                "samples": 297000,
+                "npu_runs": 0,
+                "duration_only_runs": 1,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 9339.14,
+                "main_to_pcm_ms": 28575.361,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 1,
+                "ms": 9415.692,
+                "samples": 297000,
+                "npu_runs": 0,
+                "duration_only_runs": 1,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 9415.692,
+                "main_to_pcm_ms": 37991.357,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 2,
+                "ms": 9443.777,
+                "samples": 297000,
+                "npu_runs": 0,
+                "duration_only_runs": 1,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 9443.778,
+                "main_to_pcm_ms": 47435.524,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 3,
+                "ms": 9473.155,
+                "samples": 297000,
+                "npu_runs": 0,
+                "duration_only_runs": 1,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 9473.155,
+                "main_to_pcm_ms": 56908.999,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 4,
+                "ms": 9431.637,
+                "samples": 297000,
+                "npu_runs": 0,
+                "duration_only_runs": 1,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 9431.638,
+                "main_to_pcm_ms": 66340.844,
+                "write_ms": 0.0,
+                "neuron": []
+              },
+              {
+                "job": 0,
+                "iteration": 5,
+                "ms": 9477.715,
+                "samples": 297000,
+                "npu_runs": 0,
+                "duration_only_runs": 1,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 9477.715,
+                "main_to_pcm_ms": 75819.065,
+                "write_ms": 2.367,
+                "neuron": []
+              }
+            ]
+          }
+        ],
+        "ms": {
+          "p50": 9375.149000000001,
+          "p95": 9475.207
+        },
+        "neuron_ms": {
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "peak_rss_kib": 499828,
+        "rtf": {
+          "p50": 0.757587797979798,
+          "p95": 0.765673292929293
+        }
+      },
+      "npu": {
+        "runs": [
+          {
+            "log": "long-npu-0.log",
+            "peak_rss_kib": 466888,
+            "battery_deg_c": [
+              36.0,
+              36.0
+            ],
+            "segments": [
+              [
+                0,
+                25,
+                146
+              ],
+              [
+                25,
+                57,
+                160
+              ],
+              [
+                57,
+                98,
+                189
+              ]
+            ],
+            "archives": [
+              "generator_200.dla",
+              "generator_200.dla",
+              "generator_200.dla"
+            ],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 4206.914,
+                "samples": 297000,
+                "npu_runs": 3,
+                "duration_only_runs": 1,
+                "npu_ms": 3166.424,
+                "input_bytes": 4565718,
+                "output_bytes": 3168132,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 4206.914,
+                "main_to_pcm_ms": 14085.888,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.011,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1049.311
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.009,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1052.5
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.01,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1064.613
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 1,
+                "ms": 4165.38,
+                "samples": 297000,
+                "npu_runs": 3,
+                "duration_only_runs": 1,
+                "npu_ms": 3133.446,
+                "input_bytes": 4565718,
+                "output_bytes": 3168132,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 4165.38,
+                "main_to_pcm_ms": 18251.564,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.008,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1050.546
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.008,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1036.196
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.01,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1046.703
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 2,
+                "ms": 4218.98,
+                "samples": 297000,
+                "npu_runs": 3,
+                "duration_only_runs": 1,
+                "npu_ms": 3217.194,
+                "input_bytes": 4565718,
+                "output_bytes": 3168132,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 4218.98,
+                "main_to_pcm_ms": 22470.729,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.01,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1046.169
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.008,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1073.813
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.01,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1097.212
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 3,
+                "ms": 4233.598,
+                "samples": 297000,
+                "npu_runs": 3,
+                "duration_only_runs": 1,
+                "npu_ms": 3225.079,
+                "input_bytes": 4565718,
+                "output_bytes": 3168132,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 4233.598,
+                "main_to_pcm_ms": 26704.612,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.008,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1075.545
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.008,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1087.315
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.009,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1062.219
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 4,
+                "ms": 4188.068,
+                "samples": 297000,
+                "npu_runs": 3,
+                "duration_only_runs": 1,
+                "npu_ms": 3179.677,
+                "input_bytes": 4565718,
+                "output_bytes": 3168132,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 4188.069,
+                "main_to_pcm_ms": 30892.956,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.008,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1056.511
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.01,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1073.857
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.012,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1049.309
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 5,
+                "ms": 4179.12,
+                "samples": 297000,
+                "npu_runs": 3,
+                "duration_only_runs": 1,
+                "npu_ms": 3160.137,
+                "input_bytes": 4565718,
+                "output_bytes": 3168132,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 4179.12,
+                "main_to_pcm_ms": 35072.425,
+                "write_ms": 1.28,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.008,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1046.384
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.009,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1069.415
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.008,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1044.338
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "log": "long-npu-1.log",
+            "peak_rss_kib": 466044,
+            "battery_deg_c": [
+              36.0,
+              36.0
+            ],
+            "segments": [
+              [
+                0,
+                25,
+                146
+              ],
+              [
+                25,
+                57,
+                160
+              ],
+              [
+                57,
+                98,
+                189
+              ]
+            ],
+            "archives": [
+              "generator_200.dla",
+              "generator_200.dla",
+              "generator_200.dla"
+            ],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 4102.344,
+                "samples": 297000,
+                "npu_runs": 3,
+                "duration_only_runs": 1,
+                "npu_ms": 3101.107,
+                "input_bytes": 4565718,
+                "output_bytes": 3168132,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 4102.344,
+                "main_to_pcm_ms": 13736.512,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.009,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1052.756
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.013,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1025.804
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.009,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1022.547
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 1,
+                "ms": 4124.105,
+                "samples": 297000,
+                "npu_runs": 3,
+                "duration_only_runs": 1,
+                "npu_ms": 3130.467,
+                "input_bytes": 4565718,
+                "output_bytes": 3168132,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 4124.105,
+                "main_to_pcm_ms": 17860.904,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.01,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1035.707
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.008,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1047.363
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.009,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1047.397
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 2,
+                "ms": 4184.295,
+                "samples": 297000,
+                "npu_runs": 3,
+                "duration_only_runs": 1,
+                "npu_ms": 3172.797,
+                "input_bytes": 4565718,
+                "output_bytes": 3168132,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 4184.296,
+                "main_to_pcm_ms": 22045.468,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.014,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1027.951
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.01,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1027.465
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.009,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1117.382
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 3,
+                "ms": 4154.254,
+                "samples": 297000,
+                "npu_runs": 3,
+                "duration_only_runs": 1,
+                "npu_ms": 3155.638,
+                "input_bytes": 4565718,
+                "output_bytes": 3168132,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 4154.255,
+                "main_to_pcm_ms": 26200.125,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.008,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1050.63
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.008,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1049.733
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.01,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1055.275
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 4,
+                "ms": 4156.354,
+                "samples": 297000,
+                "npu_runs": 3,
+                "duration_only_runs": 1,
+                "npu_ms": 3160.086,
+                "input_bytes": 4565718,
+                "output_bytes": 3168132,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 4156.354,
+                "main_to_pcm_ms": 30356.794,
+                "write_ms": 0.0,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.009,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1045.892
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.007,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1077.905
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.008,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1036.289
+                  }
+                ]
+              },
+              {
+                "job": 0,
+                "iteration": 5,
+                "ms": 4119.99,
+                "samples": 297000,
+                "npu_runs": 3,
+                "duration_only_runs": 1,
+                "npu_ms": 3114.41,
+                "input_bytes": 4565718,
+                "output_bytes": 3168132,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 4119.99,
+                "main_to_pcm_ms": 34477.037,
+                "write_ms": 1.407,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.009,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1031.877
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.009,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1053.826
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.008,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1028.707
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "ms": {
+          "p50": 4172.25,
+          "p95": 4225.558099999999
+        },
+        "neuron_ms": {
+          "p50": 3160.1115,
+          "p95": 3220.7422500000002
+        },
+        "peak_rss_kib": 466888,
+        "rtf": {
+          "p50": 0.33715151515151515,
+          "p95": 0.34145924040404035
+        }
+      },
+      "quality": {
+        "samples": 297000,
+        "audio_s": 12.375,
+        "parts": [
+          {
+            "frames": 146,
+            "snr_db": 44.13153065112301
+          },
+          {
+            "frames": 160,
+            "snr_db": 45.42916766377975
+          },
+          {
+            "frames": 189,
+            "snr_db": 45.82046974644257
+          }
+        ],
+        "snr_db": 45.13548700331697,
+        "cpu_peak": 0.33031773567199707,
+        "npu_peak": 0.3303162455558777,
+        "cpu_out_of_range": 0,
+        "npu_out_of_range": 0,
+        "npu_pcm_full_scale_samples": 0,
+        "pcm16_identical": false,
+        "passes": true
+      }
+    }
+  },
+  "reps_per_arm": 12,
+  "p12_compatibility": {
+    "baseline": {
+      "backend": "onnx",
+      "mmap_requested": false,
+      "stream": false,
+      "fallback": false,
+      "input_ms": 0.77,
+      "ort_setup_ms": 31.536,
+      "map_ms": 0.0,
+      "session_ms": 1384.865,
+      "cold_to_ready_ms": 1417.358,
+      "cold_first_pcm_ms": 6209.886,
+      "cold_last_pcm_ms": 6212.071,
+      "request_first_pcm_ms": 4792.528,
+      "request_last_pcm_ms": 4794.713,
+      "request_first_segment_ms": 1720.609,
+      "request_render_done_ms": 4792.181,
+      "peak_rss_kib": 465804,
+      "pss_kib": 399601,
+      "npu_ms": 3436.014,
+      "samples": 297000,
+      "duration_s": 12.375,
+      "symbols": 98,
+      "npu_runs": 3,
+      "duration_only_runs": 1,
+      "input_bytes": 4565718,
+      "output_bytes": 3168132,
+      "parts": [
+        {
+          "begin": 0,
+          "end": 25,
+          "frames": 146,
+          "archive": "generator_200.dla"
+        },
+        {
+          "begin": 25,
+          "end": 57,
+          "frames": 160,
+          "archive": "generator_200.dla"
+        },
+        {
+          "begin": 57,
+          "end": 98,
+          "frames": 189,
+          "archive": "generator_200.dla"
+        }
+      ],
+      "battery_deg_c": [
+        38.0,
+        37.0
+      ],
+      "fp32_and_pcm16_identical": true
+    },
+    "both": {
+      "backend": "ort_mmap",
+      "mmap_requested": true,
+      "stream": true,
+      "fallback": false,
+      "input_ms": 0.7,
+      "ort_setup_ms": 27.554,
+      "map_ms": 0.08,
+      "session_ms": 742.587,
+      "cold_to_ready_ms": 771.131,
+      "cold_first_pcm_ms": 2426.54,
+      "cold_last_pcm_ms": 5202.793,
+      "request_first_pcm_ms": 1655.409,
+      "request_last_pcm_ms": 4431.662,
+      "request_first_segment_ms": 1654.934,
+      "request_render_done_ms": 4431.703,
+      "peak_rss_kib": 466800,
+      "pss_kib": 400427,
+      "npu_ms": 3197.307,
+      "samples": 297000,
+      "duration_s": 12.375,
+      "symbols": 98,
+      "npu_runs": 3,
+      "duration_only_runs": 1,
+      "input_bytes": 4565718,
+      "output_bytes": 3168132,
+      "parts": [
+        {
+          "begin": 0,
+          "end": 25,
+          "frames": 146,
+          "archive": "generator_200.dla"
+        },
+        {
+          "begin": 25,
+          "end": 57,
+          "frames": 160,
+          "archive": "generator_200.dla"
+        },
+        {
+          "begin": 57,
+          "end": 98,
+          "frames": 189,
+          "archive": "generator_200.dla"
+        }
+      ],
+      "battery_deg_c": [
+        37.0,
+        38.0
+      ],
+      "fp32_and_pcm16_identical": true
+    },
+    "fallback": {
+      "backend": "onnx",
+      "mmap_requested": true,
+      "stream": true,
+      "fallback": true,
+      "input_ms": 0.621,
+      "ort_setup_ms": 26.065,
+      "map_ms": 0.0,
+      "session_ms": 1272.684,
+      "cold_to_ready_ms": 1299.564,
+      "cold_first_pcm_ms": 2899.802,
+      "cold_last_pcm_ms": 5730.132,
+      "request_first_pcm_ms": 1600.238,
+      "request_last_pcm_ms": 4430.568,
+      "request_first_segment_ms": 1599.902,
+      "request_render_done_ms": 4430.635,
+      "peak_rss_kib": 466536,
+      "pss_kib": 399922,
+      "npu_ms": 3235.362,
+      "samples": 297000,
+      "duration_s": 12.375,
+      "symbols": 98,
+      "npu_runs": 3,
+      "duration_only_runs": 1,
+      "input_bytes": 4565718,
+      "output_bytes": 3168132,
+      "parts": [
+        {
+          "begin": 0,
+          "end": 25,
+          "frames": 146,
+          "archive": "generator_200.dla"
+        },
+        {
+          "begin": 25,
+          "end": 57,
+          "frames": 160,
+          "archive": "generator_200.dla"
+        },
+        {
+          "begin": 57,
+          "end": 98,
+          "frames": 189,
+          "archive": "generator_200.dla"
+        }
+      ],
+      "battery_deg_c": [
+        38.0,
+        37.0
+      ],
+      "fp32_and_pcm16_identical": true
+    }
+  }
+}

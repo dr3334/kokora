@@ -1,0 +1,1605 @@
+{
+  "cases": {
+    "d32": {
+      "cpu": {
+        "runs": [
+          {
+            "log": "d32-cpu-0.log",
+            "peak_rss_kib": 428528,
+            "battery_deg_c": [
+              33.0,
+              33.0
+            ],
+            "segments": [
+              [
+                0,
+                7,
+                31
+              ]
+            ],
+            "archives": [],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 424.73,
+                "samples": 18600,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 424.73,
+                "main_to_pcm_ms": 2159.806,
+                "write_ms": 0.309,
+                "neuron": []
+              }
+            ]
+          },
+          {
+            "log": "d32-cpu-1.log",
+            "peak_rss_kib": 428708,
+            "battery_deg_c": [
+              34.0,
+              34.0
+            ],
+            "segments": [
+              [
+                0,
+                7,
+                31
+              ]
+            ],
+            "archives": [],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 519.665,
+                "samples": 18600,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 519.666,
+                "main_to_pcm_ms": 2518.56,
+                "write_ms": 0.378,
+                "neuron": []
+              }
+            ]
+          }
+        ],
+        "ms": {
+          "p50": 472.1975,
+          "p95": 514.91825
+        },
+        "neuron_ms": {
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "peak_rss_kib": 428708,
+        "rtf": {
+          "p50": 0.6092870967741936,
+          "p95": 0.6644106451612903
+        }
+      },
+      "npu": {
+        "runs": [
+          {
+            "log": "d32-npu-0.log",
+            "peak_rss_kib": 454324,
+            "battery_deg_c": [
+              33.0,
+              33.0
+            ],
+            "segments": [
+              [
+                0,
+                7,
+                31
+              ]
+            ],
+            "archives": [
+              "generator_32.dla"
+            ],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 227.201,
+                "samples": 18600,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 165.724,
+                "input_bytes": 487524,
+                "output_bytes": 338008,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 227.201,
+                "main_to_pcm_ms": 1687.077,
+                "write_ms": 0.256,
+                "neuron": [
+                  {
+                    "archive": "generator_32.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.005,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 165.724
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "log": "d32-npu-1.log",
+            "peak_rss_kib": 451160,
+            "battery_deg_c": [
+              34.0,
+              34.0
+            ],
+            "segments": [
+              [
+                0,
+                7,
+                31
+              ]
+            ],
+            "archives": [
+              "generator_32.dla"
+            ],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 256.032,
+                "samples": 18600,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 182.92,
+                "input_bytes": 487524,
+                "output_bytes": 338008,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 31,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 256.032,
+                "main_to_pcm_ms": 1981.622,
+                "write_ms": 0.4,
+                "neuron": [
+                  {
+                    "archive": "generator_32.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.013,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 182.92
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "ms": {
+          "p50": 241.61649999999997,
+          "p95": 254.59044999999998
+        },
+        "neuron_ms": {
+          "p50": 174.322,
+          "p95": 182.06019999999998
+        },
+        "peak_rss_kib": 454324,
+        "rtf": {
+          "p50": 0.3117632258064516,
+          "p95": 0.3285038064516129
+        }
+      },
+      "quality": {
+        "samples": 18600,
+        "audio_s": 0.775,
+        "parts": [
+          {
+            "frames": 31,
+            "snr_db": 48.696316186177164
+          }
+        ],
+        "snr_db": 48.696316186177164,
+        "cpu_peak": 0.49560651183128357,
+        "npu_peak": 0.4962270259857178,
+        "cpu_out_of_range": 0,
+        "npu_out_of_range": 0,
+        "npu_pcm_full_scale_samples": 0,
+        "pcm16_identical": false,
+        "passes": true
+      }
+    },
+    "d65": {
+      "cpu": {
+        "runs": [
+          {
+            "log": "d65-cpu-0.log",
+            "peak_rss_kib": 435996,
+            "battery_deg_c": [
+              33.0,
+              33.0
+            ],
+            "segments": [
+              [
+                0,
+                4,
+                64
+              ]
+            ],
+            "archives": [],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 889.765,
+                "samples": 38400,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 889.765,
+                "main_to_pcm_ms": 3459.522,
+                "write_ms": 0.428,
+                "neuron": []
+              }
+            ]
+          },
+          {
+            "log": "d65-cpu-1.log",
+            "peak_rss_kib": 436144,
+            "battery_deg_c": [
+              34.0,
+              34.0
+            ],
+            "segments": [
+              [
+                0,
+                4,
+                64
+              ]
+            ],
+            "archives": [],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 1078.607,
+                "samples": 38400,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1078.607,
+                "main_to_pcm_ms": 4165.986,
+                "write_ms": 0.482,
+                "neuron": []
+              }
+            ]
+          }
+        ],
+        "ms": {
+          "p50": 984.1859999999999,
+          "p95": 1069.1649
+        },
+        "neuron_ms": {
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "peak_rss_kib": 436144,
+        "rtf": {
+          "p50": 0.61511625,
+          "p95": 0.6682280625
+        }
+      },
+      "npu": {
+        "runs": [
+          {
+            "log": "d65-npu-0.log",
+            "peak_rss_kib": 457744,
+            "battery_deg_c": [
+              33.0,
+              33.0
+            ],
+            "segments": [
+              [
+                0,
+                4,
+                64
+              ]
+            ],
+            "archives": [
+              "generator_65.dla"
+            ],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 433.531,
+                "samples": 38400,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 337.675,
+                "input_bytes": 989652,
+                "output_bytes": 156000,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 433.532,
+                "main_to_pcm_ms": 2366.455,
+                "write_ms": 0.447,
+                "neuron": [
+                  {
+                    "archive": "generator_65.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.007,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 337.675
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "log": "d65-npu-1.log",
+            "peak_rss_kib": 457212,
+            "battery_deg_c": [
+              34.0,
+              34.0
+            ],
+            "segments": [
+              [
+                0,
+                4,
+                64
+              ]
+            ],
+            "archives": [
+              "generator_65.dla"
+            ],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 455.41,
+                "samples": 38400,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 351.201,
+                "input_bytes": 989652,
+                "output_bytes": 156000,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 4,
+                    "frames": 64,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 455.41,
+                "main_to_pcm_ms": 2607.582,
+                "write_ms": 0.429,
+                "neuron": [
+                  {
+                    "archive": "generator_65.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.006,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 351.201
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "ms": {
+          "p50": 444.4705,
+          "p95": 454.31605
+        },
+        "neuron_ms": {
+          "p50": 344.438,
+          "p95": 350.5247
+        },
+        "peak_rss_kib": 457744,
+        "rtf": {
+          "p50": 0.27779406250000005,
+          "p95": 0.28394753125
+        }
+      },
+      "quality": {
+        "samples": 38400,
+        "audio_s": 1.6,
+        "parts": [
+          {
+            "frames": 64,
+            "snr_db": 45.572617431900426
+          }
+        ],
+        "snr_db": 45.572617431900426,
+        "cpu_peak": 0.48090383410453796,
+        "npu_peak": 0.479248046875,
+        "cpu_out_of_range": 0,
+        "npu_out_of_range": 0,
+        "npu_pcm_full_scale_samples": 0,
+        "pcm16_identical": false,
+        "passes": true
+      }
+    },
+    "d128": {
+      "cpu": {
+        "runs": [
+          {
+            "log": "d128-cpu-0.log",
+            "peak_rss_kib": 450556,
+            "battery_deg_c": [
+              33.0,
+              33.0
+            ],
+            "segments": [
+              [
+                0,
+                7,
+                98
+              ]
+            ],
+            "archives": [],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 1454.596,
+                "samples": 58800,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1454.596,
+                "main_to_pcm_ms": 5105.424,
+                "write_ms": 0.534,
+                "neuron": []
+              }
+            ]
+          },
+          {
+            "log": "d128-cpu-1.log",
+            "peak_rss_kib": 449816,
+            "battery_deg_c": [
+              34.0,
+              34.0
+            ],
+            "segments": [
+              [
+                0,
+                7,
+                98
+              ]
+            ],
+            "archives": [],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 1678.532,
+                "samples": 58800,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1678.533,
+                "main_to_pcm_ms": 5968.98,
+                "write_ms": 0.558,
+                "neuron": []
+              }
+            ]
+          }
+        ],
+        "ms": {
+          "p50": 1566.5639999999999,
+          "p95": 1667.3352
+        },
+        "neuron_ms": {
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "peak_rss_kib": 450556,
+        "rtf": {
+          "p50": 0.6394138775510204,
+          "p95": 0.6805449795918367
+        }
+      },
+      "npu": {
+        "runs": [
+          {
+            "log": "d128-npu-0.log",
+            "peak_rss_kib": 462104,
+            "battery_deg_c": [
+              33.0,
+              33.0
+            ],
+            "segments": [
+              [
+                0,
+                7,
+                98
+              ]
+            ],
+            "archives": [
+              "generator_128.dla"
+            ],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 811.132,
+                "samples": 58800,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 663.58,
+                "input_bytes": 1948260,
+                "output_bytes": 1351768,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 811.132,
+                "main_to_pcm_ms": 3548.625,
+                "write_ms": 0.397,
+                "neuron": [
+                  {
+                    "archive": "generator_128.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.007,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 663.58
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "log": "d128-npu-1.log",
+            "peak_rss_kib": 462360,
+            "battery_deg_c": [
+              34.0,
+              34.0
+            ],
+            "segments": [
+              [
+                0,
+                7,
+                98
+              ]
+            ],
+            "archives": [
+              "generator_128.dla"
+            ],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 894.681,
+                "samples": 58800,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 733.155,
+                "input_bytes": 1948260,
+                "output_bytes": 1351768,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 7,
+                    "frames": 98,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 894.681,
+                "main_to_pcm_ms": 3929.342,
+                "write_ms": 0.502,
+                "neuron": [
+                  {
+                    "archive": "generator_128.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.013,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 733.155
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "ms": {
+          "p50": 852.9065,
+          "p95": 890.50355
+        },
+        "neuron_ms": {
+          "p50": 698.3675000000001,
+          "p95": 729.67625
+        },
+        "peak_rss_kib": 462360,
+        "rtf": {
+          "p50": 0.3481251020408163,
+          "p95": 0.3634708367346939
+        }
+      },
+      "quality": {
+        "samples": 58800,
+        "audio_s": 2.45,
+        "parts": [
+          {
+            "frames": 98,
+            "snr_db": 39.94761744538873
+          }
+        ],
+        "snr_db": 39.94761744538873,
+        "cpu_peak": 0.48998957872390747,
+        "npu_peak": 0.48981982469558716,
+        "cpu_out_of_range": 0,
+        "npu_out_of_range": 0,
+        "npu_pcm_full_scale_samples": 0,
+        "pcm16_identical": false,
+        "passes": true
+      }
+    },
+    "d200": {
+      "cpu": {
+        "runs": [
+          {
+            "log": "d200-cpu-0.log",
+            "peak_rss_kib": 477504,
+            "battery_deg_c": [
+              33.0,
+              33.0
+            ],
+            "segments": [
+              [
+                0,
+                28,
+                150
+              ]
+            ],
+            "archives": [],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 2348.356,
+                "samples": 90000,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 2348.356,
+                "main_to_pcm_ms": 7710.8,
+                "write_ms": 0.85,
+                "neuron": []
+              }
+            ]
+          },
+          {
+            "log": "d200-cpu-1.log",
+            "peak_rss_kib": 477604,
+            "battery_deg_c": [
+              34.0,
+              34.0
+            ],
+            "segments": [
+              [
+                0,
+                28,
+                150
+              ]
+            ],
+            "archives": [],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 2587.807,
+                "samples": 90000,
+                "npu_runs": 0,
+                "duration_only_runs": 0,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 2587.807,
+                "main_to_pcm_ms": 8653.616,
+                "write_ms": 0.746,
+                "neuron": []
+              }
+            ]
+          }
+        ],
+        "ms": {
+          "p50": 2468.0815000000002,
+          "p95": 2575.83445
+        },
+        "neuron_ms": {
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "peak_rss_kib": 477604,
+        "rtf": {
+          "p50": 0.6581550666666667,
+          "p95": 0.6868891866666667
+        }
+      },
+      "npu": {
+        "runs": [
+          {
+            "log": "d200-npu-0.log",
+            "peak_rss_kib": 466356,
+            "battery_deg_c": [
+              33.0,
+              33.0
+            ],
+            "segments": [
+              [
+                0,
+                28,
+                150
+              ]
+            ],
+            "archives": [
+              "generator_200.dla"
+            ],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 1305.169,
+                "samples": 90000,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 1074.83,
+                "input_bytes": 1521906,
+                "output_bytes": 1056044,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1305.169,
+                "main_to_pcm_ms": 5050.841,
+                "write_ms": 0.903,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.007,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1074.83
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "log": "d200-npu-1.log",
+            "peak_rss_kib": 465956,
+            "battery_deg_c": [
+              34.0,
+              34.0
+            ],
+            "segments": [
+              [
+                0,
+                28,
+                150
+              ]
+            ],
+            "archives": [
+              "generator_200.dla"
+            ],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 1277.339,
+                "samples": 90000,
+                "npu_runs": 1,
+                "duration_only_runs": 0,
+                "npu_ms": 1028.503,
+                "input_bytes": 1521906,
+                "output_bytes": 1056044,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 28,
+                    "frames": 150,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 1277.339,
+                "main_to_pcm_ms": 5295.295,
+                "write_ms": 0.651,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.007,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1028.503
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "ms": {
+          "p50": 1291.254,
+          "p95": 1303.7775000000001
+        },
+        "neuron_ms": {
+          "p50": 1051.6664999999998,
+          "p95": 1072.5136499999999
+        },
+        "peak_rss_kib": 466356,
+        "rtf": {
+          "p50": 0.34433440000000004,
+          "p95": 0.34767400000000004
+        }
+      },
+      "quality": {
+        "samples": 90000,
+        "audio_s": 3.75,
+        "parts": [
+          {
+            "frames": 150,
+            "snr_db": 44.860789563214745
+          }
+        ],
+        "snr_db": 44.860789563214745,
+        "cpu_peak": 0.39643046259880066,
+        "npu_peak": 0.39605486392974854,
+        "cpu_out_of_range": 0,
+        "npu_out_of_range": 0,
+        "npu_pcm_full_scale_samples": 0,
+        "pcm16_identical": false,
+        "passes": true
+      }
+    },
+    "long": {
+      "cpu": {
+        "runs": [
+          {
+            "log": "long-cpu-0.log",
+            "peak_rss_kib": 499384,
+            "battery_deg_c": [
+              33.0,
+              33.0
+            ],
+            "segments": [
+              [
+                0,
+                25,
+                146
+              ],
+              [
+                25,
+                57,
+                160
+              ],
+              [
+                57,
+                98,
+                189
+              ]
+            ],
+            "archives": [],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 8575.098,
+                "samples": 297000,
+                "npu_runs": 0,
+                "duration_only_runs": 1,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 8575.098,
+                "main_to_pcm_ms": 25726.726,
+                "write_ms": 1.815,
+                "neuron": []
+              }
+            ]
+          },
+          {
+            "log": "long-cpu-1.log",
+            "peak_rss_kib": 500224,
+            "battery_deg_c": [
+              33.0,
+              34.0
+            ],
+            "segments": [
+              [
+                0,
+                25,
+                146
+              ],
+              [
+                25,
+                57,
+                160
+              ],
+              [
+                57,
+                98,
+                189
+              ]
+            ],
+            "archives": [],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 8814.626,
+                "samples": 297000,
+                "npu_runs": 0,
+                "duration_only_runs": 1,
+                "npu_ms": 0.0,
+                "input_bytes": 0,
+                "output_bytes": 0,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 8814.626,
+                "main_to_pcm_ms": 26829.671,
+                "write_ms": 1.916,
+                "neuron": []
+              }
+            ]
+          }
+        ],
+        "ms": {
+          "p50": 8694.862000000001,
+          "p95": 8802.6496
+        },
+        "neuron_ms": {
+          "p50": 0.0,
+          "p95": 0.0
+        },
+        "peak_rss_kib": 500224,
+        "rtf": {
+          "p50": 0.7026151111111112,
+          "p95": 0.7113252202020202
+        }
+      },
+      "npu": {
+        "runs": [
+          {
+            "log": "long-npu-0.log",
+            "peak_rss_kib": 466228,
+            "battery_deg_c": [
+              33.0,
+              33.0
+            ],
+            "segments": [
+              [
+                0,
+                25,
+                146
+              ],
+              [
+                25,
+                57,
+                160
+              ],
+              [
+                57,
+                98,
+                189
+              ]
+            ],
+            "archives": [
+              "generator_200.dla",
+              "generator_200.dla",
+              "generator_200.dla"
+            ],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 4128.927,
+                "samples": 297000,
+                "npu_runs": 3,
+                "duration_only_runs": 1,
+                "npu_ms": 3171.772,
+                "input_bytes": 4565718,
+                "output_bytes": 3168132,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 4128.927,
+                "main_to_pcm_ms": 13865.83,
+                "write_ms": 1.562,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.007,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1065.379
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.009,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1050.915
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.007,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1055.479
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "log": "long-npu-1.log",
+            "peak_rss_kib": 465476,
+            "battery_deg_c": [
+              33.0,
+              33.0
+            ],
+            "segments": [
+              [
+                0,
+                25,
+                146
+              ],
+              [
+                25,
+                57,
+                160
+              ],
+              [
+                57,
+                98,
+                189
+              ]
+            ],
+            "archives": [
+              "generator_200.dla",
+              "generator_200.dla",
+              "generator_200.dla"
+            ],
+            "samples": [
+              {
+                "job": 0,
+                "iteration": 0,
+                "ms": 4154.014,
+                "samples": 297000,
+                "npu_runs": 3,
+                "duration_only_runs": 1,
+                "npu_ms": 3178.227,
+                "input_bytes": 4565718,
+                "output_bytes": 3168132,
+                "segments": [
+                  {
+                    "begin": 0,
+                    "end": 25,
+                    "frames": 146,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 25,
+                    "end": 57,
+                    "frames": 160,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  },
+                  {
+                    "begin": 57,
+                    "end": 98,
+                    "frames": 189,
+                    "head_trim": 0,
+                    "tail_trim": 0
+                  }
+                ],
+                "input_read_ms": 0.0,
+                "voice_read_ms": 0.0,
+                "pcm_ready_ms": 4154.014,
+                "main_to_pcm_ms": 13626.199,
+                "write_ms": 1.832,
+                "neuron": [
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.007,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1072.379
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.007,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1068.584
+                  },
+                  {
+                    "archive": "generator_200.dla",
+                    "model_created": false,
+                    "library_opened": false,
+                    "library_ms": 0.0,
+                    "create_ms": 0.0,
+                    "ports_ms": 0.0,
+                    "input_bind_ms": 0.008,
+                    "transfer_prep_ms": 0.0,
+                    "sync_ms": 1037.264
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "ms": {
+          "p50": 4141.470499999999,
+          "p95": 4152.75965
+        },
+        "neuron_ms": {
+          "p50": 3174.9995,
+          "p95": 3177.90425
+        },
+        "peak_rss_kib": 466228,
+        "rtf": {
+          "p50": 0.33466428282828287,
+          "p95": 0.3355765373737374
+        }
+      },
+      "quality": {
+        "samples": 297000,
+        "audio_s": 12.375,
+        "parts": [
+          {
+            "frames": 146,
+            "snr_db": 44.131530132261254
+          },
+          {
+            "frames": 160,
+            "snr_db": 45.42916717150231
+          },
+          {
+            "frames": 189,
+            "snr_db": 45.820469615547886
+          }
+        ],
+        "snr_db": 45.135486618788896,
+        "cpu_peak": 0.4954766035079956,
+        "npu_peak": 0.49547436833381653,
+        "cpu_out_of_range": 0,
+        "npu_out_of_range": 0,
+        "npu_pcm_full_scale_samples": 0,
+        "pcm16_identical": false,
+        "passes": true
+      }
+    }
+  },
+  "reps_per_arm": 2,
+  "p12_compatibility": {
+    "baseline": {
+      "backend": "onnx",
+      "mmap_requested": false,
+      "stream": false,
+      "fallback": false,
+      "input_ms": 0.555,
+      "ort_setup_ms": 21.082,
+      "map_ms": 0.0,
+      "session_ms": 1092.445,
+      "cold_to_ready_ms": 1114.273,
+      "cold_first_pcm_ms": 5240.628,
+      "cold_last_pcm_ms": 5242.335,
+      "request_first_pcm_ms": 4126.356,
+      "request_last_pcm_ms": 4128.062,
+      "request_first_segment_ms": 1505.881,
+      "request_render_done_ms": 4126.007,
+      "peak_rss_kib": 466100,
+      "pss_kib": 399762,
+      "npu_ms": 3085.815,
+      "samples": 297000,
+      "duration_s": 12.375,
+      "symbols": 98,
+      "npu_runs": 3,
+      "duration_only_runs": 1,
+      "input_bytes": 4565718,
+      "output_bytes": 3168132,
+      "parts": [
+        {
+          "begin": 0,
+          "end": 25,
+          "frames": 146,
+          "archive": "generator_200.dla"
+        },
+        {
+          "begin": 25,
+          "end": 57,
+          "frames": 160,
+          "archive": "generator_200.dla"
+        },
+        {
+          "begin": 57,
+          "end": 98,
+          "frames": 189,
+          "archive": "generator_200.dla"
+        }
+      ],
+      "battery_deg_c": [
+        34.0,
+        35.0
+      ],
+      "fp32_and_pcm16_identical": true
+    },
+    "both": {
+      "backend": "ort_mmap",
+      "mmap_requested": true,
+      "stream": true,
+      "fallback": false,
+      "input_ms": 0.546,
+      "ort_setup_ms": 24.003,
+      "map_ms": 0.053,
+      "session_ms": 589.753,
+      "cold_to_ready_ms": 614.524,
+      "cold_first_pcm_ms": 2152.863,
+      "cold_last_pcm_ms": 4855.717,
+      "request_first_pcm_ms": 1538.339,
+      "request_last_pcm_ms": 4241.193,
+      "request_first_segment_ms": 1537.929,
+      "request_render_done_ms": 4241.23,
+      "peak_rss_kib": 463388,
+      "pss_kib": 400662,
+      "npu_ms": 3212.843,
+      "samples": 297000,
+      "duration_s": 12.375,
+      "symbols": 98,
+      "npu_runs": 3,
+      "duration_only_runs": 1,
+      "input_bytes": 4565718,
+      "output_bytes": 3168132,
+      "parts": [
+        {
+          "begin": 0,
+          "end": 25,
+          "frames": 146,
+          "archive": "generator_200.dla"
+        },
+        {
+          "begin": 25,
+          "end": 57,
+          "frames": 160,
+          "archive": "generator_200.dla"
+        },
+        {
+          "begin": 57,
+          "end": 98,
+          "frames": 189,
+          "archive": "generator_200.dla"
+        }
+      ],
+      "battery_deg_c": [
+        34.0,
+        34.0
+      ],
+      "fp32_and_pcm16_identical": true
+    },
+    "fallback": {
+      "backend": "onnx",
+      "mmap_requested": true,
+      "stream": true,
+      "fallback": true,
+      "input_ms": 0.523,
+      "ort_setup_ms": 23.305,
+      "map_ms": 0.0,
+      "session_ms": 1012.8,
+      "cold_to_ready_ms": 1036.87,
+      "cold_first_pcm_ms": 2607.33,
+      "cold_last_pcm_ms": 5304.191,
+      "request_first_pcm_ms": 1570.46,
+      "request_last_pcm_ms": 4267.321,
+      "request_first_segment_ms": 1570.147,
+      "request_render_done_ms": 4267.362,
+      "peak_rss_kib": 466184,
+      "pss_kib": 400065,
+      "npu_ms": 3191.822,
+      "samples": 297000,
+      "duration_s": 12.375,
+      "symbols": 98,
+      "npu_runs": 3,
+      "duration_only_runs": 1,
+      "input_bytes": 4565718,
+      "output_bytes": 3168132,
+      "parts": [
+        {
+          "begin": 0,
+          "end": 25,
+          "frames": 146,
+          "archive": "generator_200.dla"
+        },
+        {
+          "begin": 25,
+          "end": 57,
+          "frames": 160,
+          "archive": "generator_200.dla"
+        },
+        {
+          "begin": 57,
+          "end": 98,
+          "frames": 189,
+          "archive": "generator_200.dla"
+        }
+      ],
+      "battery_deg_c": [
+        34.0,
+        34.0
+      ],
+      "fp32_and_pcm16_identical": true
+    }
+  }
+}

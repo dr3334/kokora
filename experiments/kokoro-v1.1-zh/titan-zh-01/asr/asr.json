@@ -1,0 +1,64 @@
+{
+  "d200": {
+    "reference": "请坐，我给你倒杯水。",
+    "cpu": {
+      "command": [
+        "wsl",
+        "-d",
+        "Ubuntu-22.04",
+        "--",
+        "bash",
+        "/mnt/d/sensevoice/run-sensevoice.sh",
+        "/mnt/d/kokora/experiments/kokoro-v1.1-zh/titan-zh-01/asr/d200-cpu.wav"
+      ],
+      "decoded": "请坐我给你倒杯水。",
+      "character_edits": 0,
+      "cer": 0.0
+    },
+    "npu": {
+      "command": [
+        "wsl",
+        "-d",
+        "Ubuntu-22.04",
+        "--",
+        "bash",
+        "/mnt/d/sensevoice/run-sensevoice.sh",
+        "/mnt/d/kokora/experiments/kokoro-v1.1-zh/titan-zh-01/asr/d200-npu.wav"
+      ],
+      "decoded": "请坐我给你倒杯水。",
+      "character_edits": 0,
+      "cer": 0.0
+    }
+  },
+  "long": {
+    "reference": "欢迎来到语音实验。这里会逐句播放中文。请留意停顿和声音是否自然。",
+    "cpu": {
+      "command": [
+        "wsl",
+        "-d",
+        "Ubuntu-22.04",
+        "--",
+        "bash",
+        "/mnt/d/sensevoice/run-sensevoice.sh",
+        "/mnt/d/kokora/experiments/kokoro-v1.1-zh/titan-zh-01/asr/long-cpu.wav"
+      ],
+      "decoded": "欢迎来到语音实验。这里会逐句播放中文。请留意停顿和声音是否自然。",
+      "character_edits": 0,
+      "cer": 0.0
+    },
+    "npu": {
+      "command": [
+        "wsl",
+        "-d",
+        "Ubuntu-22.04",
+        "--",
+        "bash",
+        "/mnt/d/sensevoice/run-sensevoice.sh",
+        "/mnt/d/kokora/experiments/kokoro-v1.1-zh/titan-zh-01/asr/long-npu.wav"
+      ],
+      "decoded": "欢迎来到语音实验。这里会逐句播放中文。请留意停顿和声音是否自然。",
+      "character_edits": 0,
+      "cer": 0.0
+    }
+  }
+}

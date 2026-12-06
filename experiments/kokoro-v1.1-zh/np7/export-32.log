@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "D:\kokora\experiments\kokoro-v1.1-zh\build_np7.py", line 143, in <module>
+    main()
+  File "D:\kokora\experiments\kokoro-v1.1-zh\build_np7.py", line 106, in main
+    return bucket_worker(args)
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\kokora\experiments\kokoro-v1.1-zh\build_np7.py", line 52, in bucket_worker
+    export["main"]()
+  File "D:\kokora\vocoder\build_late.py", line 84, in main
+    packed=bucket.pack(*(valid_refs[k] for k in bound),capacity=layout.capacity)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kokora\vocoder\bucket.py", line 30, in pack
+    raise ValueError("Inconsistent or out-of-bucket decoder tensors")
+ValueError: Inconsistent or out-of-bucket decoder tensors

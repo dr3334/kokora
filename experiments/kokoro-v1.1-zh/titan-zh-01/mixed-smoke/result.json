@@ -1,0 +1,157 @@
+{
+  "fixture": {
+    "name": "mixed_short",
+    "text": "你好，Hello world。",
+    "phonemes": "ㄋㄧ2ㄏㄠ3, həlˈO wˈɜɹld .",
+    "content_token_ids": [
+      73,
+      127,
+      172,
+      88,
+      108,
+      169,
+      3,
+      16,
+      50,
+      83,
+      54,
+      156,
+      31,
+      16,
+      65,
+      156,
+      87,
+      123,
+      54,
+      46,
+      16,
+      4
+    ],
+    "onnx_input_ids": [
+      [
+        0,
+        73,
+        127,
+        172,
+        88,
+        108,
+        169,
+        3,
+        16,
+        50,
+        83,
+        54,
+        156,
+        31,
+        16,
+        65,
+        156,
+        87,
+        123,
+        54,
+        46,
+        16,
+        4,
+        0
+      ]
+    ],
+    "voice": "zf_094",
+    "speed": 1.0,
+    "phoneme_length": 22,
+    "official_pack_shape": [
+      510,
+      1,
+      256
+    ],
+    "official_style_row_zero_based": 21,
+    "existing_smart_style_row_zero_based": 22,
+    "smart_voice_bank_shape": [
+      511,
+      256
+    ],
+    "english_callback": [
+      {
+        "text": "Hello world",
+        "phonemes": "həlˈO wˈɜɹld"
+      }
+    ],
+    "cuts": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      3,
+      1,
+      1,
+      1,
+      0,
+      0,
+      2,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      4
+    ],
+    "validation": "input ABI only; d is model-predicted",
+    "onnx_inputs_dir": "cases/mixed_short/onnx",
+    "smart_inputs_dir": "cases/mixed_short/smart",
+    "frontend": "KPipeline z with official-model English callback"
+  },
+  "cpu": {
+    "segments": [
+      [
+        0,
+        22,
+        122
+      ]
+    ],
+    "archives": [],
+    "battery_deg_c": [
+      37.0,
+      37.0
+    ],
+    "peak_rss_kib": 465844
+  },
+  "npu": {
+    "segments": [
+      [
+        0,
+        22,
+        122
+      ]
+    ],
+    "archives": [
+      "generator_128.dla"
+    ],
+    "battery_deg_c": [
+      37.0,
+      37.0
+    ],
+    "peak_rss_kib": 464804
+  },
+  "quality": {
+    "samples": 73200,
+    "audio_s": 3.05,
+    "parts": [
+      {
+        "frames": 122,
+        "snr_db": 44.41805906065675
+      }
+    ],
+    "snr_db": 44.41805906065675,
+    "cpu_peak": 0.29189246892929077,
+    "npu_peak": 0.2913493514060974,
+    "cpu_out_of_range": 0,
+    "npu_out_of_range": 0,
+    "npu_pcm_full_scale_samples": 0,
+    "pcm16_identical": false,
+    "passes": true
+  }
+}

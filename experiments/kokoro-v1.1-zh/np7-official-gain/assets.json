@@ -1,0 +1,14 @@
+{
+  "stitched_onnx": {
+    "smart.onnx": {
+      "bytes": 326030141,
+      "sha256": "2b2f81bba336772592ff27b4c17f4402ff48198d1638d22e188dbbc4e8c5c3c0"
+    },
+    "cpu-smart.onnx": {
+      "bytes": 325533165,
+      "sha256": "add8eb66e1c74b54cac4d5b9df7b95df3379d67aeb6246e7eaea18877a0cc37e"
+    }
+  },
+  "float32_waveform_gain": 0.6666666865348816,
+  "unchanged_archives_and_source": "np7-candidate\\assets.json"
+}

@@ -1,0 +1,14 @@
+before=350
+{"model":"smart.onnx","init_ms":1764.641}
+{"job":0,"iteration":0,"ms":459.713,"samples":18600,"npu_runs":0,"duration_only_runs":0,"npu_ms":0.000,"input_bytes":0,"output_bytes":0,"segments":[{"begin":0,"end":7,"frames":31,"head_trim":0,"tail_trim":0}]}
+after=350
+Real time (s): 2.514000
+User time (s): 2.557990
+System time (s): 1.117383
+Max RSS (KiB): 832808
+Major faults: 0
+Minor faults: 423201
+File system inputs: 0
+File system outputs: 636536
+Voluntary context switches: 334
+Involuntary context switches: 135

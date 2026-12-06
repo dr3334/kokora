@@ -1,0 +1,16 @@
+before=330
+{"model":"smart.onnx","init_ms":1099.077,"offline_ort":true,"env_ms":23.925,"main_to_session_ms":1123.027}
+{"job":0,"iteration":-2,"ms":1358.233,"samples":90000,"npu_runs":1,"duration_only_runs":0,"npu_ms":1019.060,"input_bytes":1521906,"output_bytes":1056044,"segments":[{"begin":0,"end":28,"frames":150,"head_trim":0,"tail_trim":0}],"input_read_ms":0.098,"voice_read_ms":0.480,"pcm_ready_ms":1358.811,"main_to_pcm_ms":2481.985,"write_ms":0.000,"neuron":[{"archive":"generator_200.dla","model_created":true,"library_opened":true,"library_ms":25.889,"create_ms":57.369,"ports_ms":0.005,"input_bind_ms":0.007,"transfer_prep_ms":0.000,"sync_ms":1019.060}]}
+{"job":0,"iteration":-1,"ms":1263.274,"samples":90000,"npu_runs":1,"duration_only_runs":0,"npu_ms":1015.697,"input_bytes":1521906,"output_bytes":1056044,"segments":[{"begin":0,"end":28,"frames":150,"head_trim":0,"tail_trim":0}],"input_read_ms":0.000,"voice_read_ms":0.000,"pcm_ready_ms":1263.274,"main_to_pcm_ms":3745.457,"write_ms":0.000,"neuron":[{"archive":"generator_200.dla","model_created":false,"library_opened":false,"library_ms":0.000,"create_ms":0.000,"ports_ms":0.000,"input_bind_ms":0.008,"transfer_prep_ms":0.000,"sync_ms":1015.697}]}
+{"job":0,"iteration":0,"ms":1305.169,"samples":90000,"npu_runs":1,"duration_only_runs":0,"npu_ms":1074.830,"input_bytes":1521906,"output_bytes":1056044,"segments":[{"begin":0,"end":28,"frames":150,"head_trim":0,"tail_trim":0}],"input_read_ms":0.000,"voice_read_ms":0.000,"pcm_ready_ms":1305.169,"main_to_pcm_ms":5050.841,"write_ms":0.903,"neuron":[{"archive":"generator_200.dla","model_created":false,"library_opened":false,"library_ms":0.000,"create_ms":0.000,"ports_ms":0.000,"input_bind_ms":0.007,"transfer_prep_ms":0.000,"sync_ms":1074.830}]}
+after=330
+Real time (s): 5.369412
+User time (s): 3.234257
+System time (s): 0.935134
+Max RSS (KiB): 466356
+Major faults: 0
+Minor faults: 260999
+File system inputs: 0
+File system outputs: 712
+Voluntary context switches: 6014
+Involuntary context switches: 307

@@ -1,0 +1,102 @@
+{
+  "sin": "fold",
+  "scope": "bucket",
+  "inputs": [
+    "/decoder/decoder/decode.3/Div_4_output_0",
+    "/decoder/decoder/generator/Concat_3_output_0",
+    "/decoder/Slice_output_0"
+  ],
+  "input_shapes": [
+    [
+      1,
+      512,
+      400
+    ],
+    [
+      1,
+      22,
+      24001
+    ],
+    [
+      1,
+      128
+    ]
+  ],
+  "output": "/decoder/decoder/generator/conv_post/Conv_output_0",
+  "shape_out": [
+    1,
+    22,
+    24001
+  ],
+  "ort_version": "1.32.0",
+  "onnx_nodes": 973,
+  "folded_style_terms": 0,
+  "style_guard": null,
+  "rmse": 0.004181107506155968,
+  "peak_error": 0.041595458984375,
+  "relative_l2": 0.0005891022738069296,
+  "runtime_dtype": "float16",
+  "runtime_inputs": [
+    "/decoder/decoder/decode.3/Div_4_output_0",
+    "/decoder/decoder/generator/Concat_3_output_0",
+    "/decoder/Slice_output_0",
+    "bucket_info"
+  ],
+  "runtime_input_shapes": [
+    [
+      1,
+      512,
+      400
+    ],
+    [
+      1,
+      22,
+      24001
+    ],
+    [
+      1,
+      128
+    ],
+    [
+      1,
+      28003
+    ]
+  ],
+  "capacity": 200,
+  "fixture_dir": "D:\\kokora\\experiments\\kokoro-v1.1-zh\\fixtures\\buckets\\d32\\onnx",
+  "fixture_input_shapes": [
+    [
+      1,
+      512,
+      62
+    ],
+    [
+      1,
+      22,
+      3721
+    ],
+    [
+      1,
+      128
+    ]
+  ],
+  "fixture_output_shape": [
+    1,
+    22,
+    3721
+  ],
+  "info_offsets": {
+    "mean_scales": [
+      0,
+      2
+    ],
+    "mask_20d": [
+      2,
+      4002
+    ],
+    "mask_120d_plus_1": [
+      4002,
+      28003
+    ]
+  }
+}

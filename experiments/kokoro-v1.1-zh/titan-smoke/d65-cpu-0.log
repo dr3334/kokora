@@ -1,0 +1,16 @@
+before=330
+{"model":"smart.onnx","init_ms":851.394,"offline_ort":true,"env_ms":26.004,"main_to_session_ms":877.429}
+{"job":0,"iteration":-2,"ms":825.694,"samples":38400,"npu_runs":0,"duration_only_runs":0,"npu_ms":0.000,"input_bytes":0,"output_bytes":0,"segments":[{"begin":0,"end":4,"frames":64,"head_trim":0,"tail_trim":0}],"input_read_ms":0.097,"voice_read_ms":0.431,"pcm_ready_ms":826.222,"main_to_pcm_ms":1703.700,"write_ms":0.000,"neuron":[]}
+{"job":0,"iteration":-1,"ms":865.873,"samples":38400,"npu_runs":0,"duration_only_runs":0,"npu_ms":0.000,"input_bytes":0,"output_bytes":0,"segments":[{"begin":0,"end":4,"frames":64,"head_trim":0,"tail_trim":0}],"input_read_ms":0.000,"voice_read_ms":0.000,"pcm_ready_ms":865.873,"main_to_pcm_ms":2569.661,"write_ms":0.000,"neuron":[]}
+{"job":0,"iteration":0,"ms":889.765,"samples":38400,"npu_runs":0,"duration_only_runs":0,"npu_ms":0.000,"input_bytes":0,"output_bytes":0,"segments":[{"begin":0,"end":4,"frames":64,"head_trim":0,"tail_trim":0}],"input_read_ms":0.000,"voice_read_ms":0.000,"pcm_ready_ms":889.765,"main_to_pcm_ms":3459.522,"write_ms":0.428,"neuron":[]}
+after=330
+Real time (s): 3.737018
+User time (s): 10.517764
+System time (s): 0.667415
+Max RSS (KiB): 435996
+Major faults: 0
+Minor faults: 267085
+File system inputs: 0
+File system outputs: 312
+Voluntary context switches: 3164
+Involuntary context switches: 124
