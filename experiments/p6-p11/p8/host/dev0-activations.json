@@ -1,0 +1,1090 @@
+{
+  "fp32_reciprocal": {
+    "input_quantize_saturation": [],
+    "taps": [
+      {
+        "topological_fp32_op": 12,
+        "name": "12_FULLY_CONNECTED",
+        "shape": [
+          1,
+          512
+        ],
+        "dtype": "float32",
+        "scale": 0.0,
+        "zero_point": 0,
+        "min": -2.4540281295776367,
+        "max": 4.546353340148926
+      },
+      {
+        "topological_fp32_op": 254,
+        "name": "254_CONV_2D",
+        "shape": [
+          1,
+          1,
+          1300,
+          256
+        ],
+        "dtype": "float32",
+        "scale": 0.0,
+        "zero_point": 0,
+        "min": -3.84591007232666,
+        "max": 1.3922436237335205
+      },
+      {
+        "topological_fp32_op": 255,
+        "name": "255_CONV_2D",
+        "shape": [
+          1,
+          1,
+          7801,
+          128
+        ],
+        "dtype": "float32",
+        "scale": 0.0,
+        "zero_point": 0,
+        "min": -0.69510817527771,
+        "max": 1.2773981094360352
+      },
+      {
+        "topological_fp32_op": 257,
+        "name": "257_MEAN",
+        "shape": [
+          1,
+          1,
+          1,
+          256
+        ],
+        "dtype": "float32",
+        "scale": 0.0,
+        "zero_point": 0,
+        "min": -0.7672473788261414,
+        "max": 0.7042566537857056
+      },
+      {
+        "topological_fp32_op": 267,
+        "name": "267_MEAN",
+        "shape": [
+          1,
+          1,
+          1,
+          256
+        ],
+        "dtype": "float32",
+        "scale": 0.0,
+        "zero_point": 0,
+        "min": 0.0008111100178211927,
+        "max": 0.8888403177261353
+      },
+      {
+        "topological_fp32_op": 270,
+        "name": "270_MEAN",
+        "shape": [
+          1,
+          1,
+          1,
+          128
+        ],
+        "dtype": "float32",
+        "scale": 0.0,
+        "zero_point": 0,
+        "min": 1.3938909432908986e-05,
+        "max": 0.014752482064068317
+      },
+      {
+        "topological_fp32_op": 274,
+        "name": "274_SQRT",
+        "shape": [
+          1,
+          1,
+          1,
+          256
+        ],
+        "dtype": "float32",
+        "scale": 0.0,
+        "zero_point": 0,
+        "min": 0.8922953605651855,
+        "max": 29.410064697265625
+      },
+      {
+        "topological_fp32_op": 275,
+        "name": "275_SQRT",
+        "shape": [
+          1,
+          1,
+          1,
+          128
+        ],
+        "dtype": "float32",
+        "scale": 0.0,
+        "zero_point": 0,
+        "min": 6.924637317657471,
+        "max": 183.50865173339844
+      },
+      {
+        "topological_fp32_op": 329,
+        "name": "329_CONV_2D",
+        "shape": [
+          1,
+          1,
+          1300,
+          256
+        ],
+        "dtype": "float32",
+        "scale": 0.0,
+        "zero_point": 0,
+        "min": -16.109088897705078,
+        "max": 12.595954895019531
+      },
+      {
+        "topological_fp32_op": 331,
+        "name": "331_CONV_2D",
+        "shape": [
+          1,
+          1,
+          7801,
+          128
+        ],
+        "dtype": "float32",
+        "scale": 0.0,
+        "zero_point": 0,
+        "min": -26.013004302978516,
+        "max": 31.317716598510742
+      },
+      {
+        "topological_fp32_op": 661,
+        "name": "661_TRANSPOSE_CONV",
+        "shape": [
+          1,
+          1,
+          1300,
+          256
+        ],
+        "dtype": "float32",
+        "scale": 0.0,
+        "zero_point": 0,
+        "min": -19.810579299926758,
+        "max": 15.256967544555664
+      },
+      {
+        "topological_fp32_op": 715,
+        "name": "715_CONV_2D",
+        "shape": [
+          1,
+          1,
+          1300,
+          256
+        ],
+        "dtype": "float32",
+        "scale": 0.0,
+        "zero_point": 0,
+        "min": -2.1768386363983154,
+        "max": 2.202216386795044
+      },
+      {
+        "topological_fp32_op": 810,
+        "name": "810_CONV_2D",
+        "shape": [
+          1,
+          1,
+          1300,
+          256
+        ],
+        "dtype": "float32",
+        "scale": 0.0,
+        "zero_point": 0,
+        "min": -8.856066703796387,
+        "max": 9.339198112487793
+      },
+      {
+        "topological_fp32_op": 1399,
+        "name": "1399_TRANSPOSE_CONV",
+        "shape": [
+          1,
+          1,
+          7800,
+          128
+        ],
+        "dtype": "float32",
+        "scale": 0.0,
+        "zero_point": 0,
+        "min": -7.244492530822754,
+        "max": 7.480236530303955
+      },
+      {
+        "topological_fp32_op": 1492,
+        "name": "1492_CONV_2D",
+        "shape": [
+          1,
+          1,
+          7801,
+          128
+        ],
+        "dtype": "float32",
+        "scale": 0.0,
+        "zero_point": 0,
+        "min": -11.211825370788574,
+        "max": 16.563312530517578
+      },
+      {
+        "topological_fp32_op": 1837,
+        "name": "1837_CONV_2D",
+        "shape": [
+          1,
+          1,
+          7801,
+          128
+        ],
+        "dtype": "float32",
+        "scale": 0.0,
+        "zero_point": 0,
+        "min": -19.211639404296875,
+        "max": 18.75164794921875
+      },
+      {
+        "topological_fp32_op": 2079,
+        "name": "2079_CONV_2D",
+        "shape": [
+          1,
+          1,
+          7801,
+          22
+        ],
+        "dtype": "float32",
+        "scale": 0.0,
+        "zero_point": 0,
+        "min": -50.11137008666992,
+        "max": 18.871288299560547
+      }
+    ]
+  },
+  "strict": {
+    "input_quantize_saturation": [
+      {
+        "tensor": "/decoder/decoder/decode.3/Div_4_output_0",
+        "below_window": 0,
+        "above_window": 0
+      },
+      {
+        "tensor": "/decoder/decoder/generator/Concat_3_output_0",
+        "below_window": 2,
+        "above_window": 0
+      },
+      {
+        "tensor": "/decoder/Slice_output_0",
+        "below_window": 0,
+        "above_window": 0
+      },
+      {
+        "tensor": "bucket_info",
+        "below_window": 0,
+        "above_window": 0
+      }
+    ],
+    "taps": [
+      {
+        "topological_fp32_op": 12,
+        "name": "12_FULLY_CONNECTED",
+        "shape": [
+          1,
+          512
+        ],
+        "dtype": "int8",
+        "scale": 0.027666455134749413,
+        "zero_point": -37,
+        "min": -2.4623146057128906,
+        "max": 4.537298679351807,
+        "qmin_count": 0,
+        "qmax_count": 1,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.006898640699870257,
+        "snr_db": 43.224729474244434,
+        "max_abs": 0.018072903156280518,
+        "cosine": 0.9999764018959997
+      },
+      {
+        "topological_fp32_op": 254,
+        "name": "254_CONV_2D",
+        "shape": [
+          1,
+          1,
+          1300,
+          256
+        ],
+        "dtype": "int8",
+        "scale": 0.024038203060626984,
+        "zero_point": 50,
+        "min": -3.7980360984802246,
+        "max": 1.3701776266098022,
+        "qmin_count": 0,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.041325615948059884,
+        "snr_db": 27.675613293133928,
+        "max_abs": 0.21158385276794434,
+        "cosine": 0.9991513031307788
+      },
+      {
+        "topological_fp32_op": 255,
+        "name": "255_CONV_2D",
+        "shape": [
+          1,
+          1,
+          7801,
+          128
+        ],
+        "dtype": "int8",
+        "scale": 0.007796410005539656,
+        "zero_point": -37,
+        "min": -0.7016769051551819,
+        "max": 1.278611183166504,
+        "qmin_count": 0,
+        "qmax_count": 1,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.018981459329913002,
+        "snr_db": 34.43340802514521,
+        "max_abs": 0.03493041219189763,
+        "cosine": 0.9998221610036196
+      },
+      {
+        "topological_fp32_op": 257,
+        "name": "257_MEAN",
+        "shape": [
+          1,
+          1,
+          1,
+          256
+        ],
+        "dtype": "int8",
+        "scale": 0.007621897384524345,
+        "zero_point": 5,
+        "min": -0.7317021489143372,
+        "max": 0.6935926675796509,
+        "qmin_count": 0,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.03133660874351081,
+        "snr_db": 30.078960095874884,
+        "max_abs": 0.0355452299118042,
+        "cosine": 0.9995482000189049
+      },
+      {
+        "topological_fp32_op": 267,
+        "name": "267_MEAN",
+        "shape": [
+          1,
+          1,
+          1,
+          256
+        ],
+        "dtype": "int8",
+        "scale": 0.004929038230329752,
+        "zero_point": -128,
+        "min": 0.0,
+        "max": 0.9315882325172424,
+        "qmin_count": 17,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.06140272504503794,
+        "snr_db": 24.236247089957963,
+        "max_abs": 0.04274791479110718,
+        "cosine": 0.9986586021626024
+      },
+      {
+        "topological_fp32_op": 270,
+        "name": "270_MEAN",
+        "shape": [
+          1,
+          1,
+          1,
+          128
+        ],
+        "dtype": "int8",
+        "scale": 9.35814023250714e-05,
+        "zero_point": -128,
+        "min": 0.0,
+        "max": 0.01478586159646511,
+        "qmin_count": 42,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.16121254822340564,
+        "snr_db": 15.852023144900526,
+        "max_abs": 0.0010747963096946478,
+        "cosine": 0.9889466246461004
+      },
+      {
+        "topological_fp32_op": 274,
+        "name": "274_SQRT",
+        "shape": [
+          1,
+          1,
+          1,
+          256
+        ],
+        "dtype": "int8",
+        "scale": 0.1387215107679367,
+        "zero_point": -128,
+        "min": 0.8323290348052979,
+        "max": 35.373985290527344,
+        "qmin_count": 0,
+        "qmax_count": 17,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.5793107337614235,
+        "snr_db": 4.741768491984344,
+        "max_abs": 22.6419620513916,
+        "cosine": 0.9486976776068511
+      },
+      {
+        "topological_fp32_op": 275,
+        "name": "275_SQRT",
+        "shape": [
+          1,
+          1,
+          1,
+          128
+        ],
+        "dtype": "int8",
+        "scale": 0.7307642102241516,
+        "zero_point": -128,
+        "min": 6.576878070831299,
+        "max": 186.34487915039062,
+        "qmin_count": 0,
+        "qmax_count": 42,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.9488332452826762,
+        "snr_db": 0.456202137482665,
+        "max_abs": 141.38188934326172,
+        "cosine": 0.9425010021204215
+      },
+      {
+        "topological_fp32_op": 329,
+        "name": "329_CONV_2D",
+        "shape": [
+          1,
+          1,
+          1300,
+          256
+        ],
+        "dtype": "int8",
+        "scale": 0.15249565243721008,
+        "zero_point": -9,
+        "min": -18.146982192993164,
+        "max": 14.792078018188477,
+        "qmin_count": 1,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.18408674129214614,
+        "snr_db": 14.699549802002,
+        "max_abs": 3.3953170776367188,
+        "cosine": 0.9873419105236138
+      },
+      {
+        "topological_fp32_op": 331,
+        "name": "331_CONV_2D",
+        "shape": [
+          1,
+          1,
+          7801,
+          128
+        ],
+        "dtype": "int8",
+        "scale": 0.2544505298137665,
+        "zero_point": -5,
+        "min": -31.297414779663086,
+        "max": 33.58747100830078,
+        "qmin_count": 31,
+        "qmax_count": 2,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.40530219698561165,
+        "snr_db": 7.844420842208234,
+        "max_abs": 12.63345718383789,
+        "cosine": 0.9763909169117251
+      },
+      {
+        "topological_fp32_op": 661,
+        "name": "661_TRANSPOSE_CONV",
+        "shape": [
+          1,
+          1,
+          1300,
+          256
+        ],
+        "dtype": "int8",
+        "scale": 0.14586162567138672,
+        "zero_point": 16,
+        "min": -19.837181091308594,
+        "max": 15.315470695495605,
+        "qmin_count": 0,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.03834629571865368,
+        "snr_db": 28.325531657324156,
+        "max_abs": 0.19809913635253906,
+        "cosine": 0.9992865653090486
+      },
+      {
+        "topological_fp32_op": 715,
+        "name": "715_CONV_2D",
+        "shape": [
+          1,
+          1,
+          1300,
+          256
+        ],
+        "dtype": "int8",
+        "scale": 0.022453270852565765,
+        "zero_point": -17,
+        "min": -2.110607385635376,
+        "max": 2.110607385635376,
+        "qmin_count": 0,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.10187415592128182,
+        "snr_db": 19.83871953171384,
+        "max_abs": 0.49867162108421326,
+        "cosine": 0.9947995332671925
+      },
+      {
+        "topological_fp32_op": 810,
+        "name": "810_CONV_2D",
+        "shape": [
+          1,
+          1,
+          1300,
+          256
+        ],
+        "dtype": "int8",
+        "scale": 0.07513023912906647,
+        "zero_point": -4,
+        "min": -8.940498352050781,
+        "max": 9.316149711608887,
+        "qmin_count": 0,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.06272877678358918,
+        "snr_db": 24.050663623178686,
+        "max_abs": 0.47132739424705505,
+        "cosine": 0.9980445391555032
+      },
+      {
+        "topological_fp32_op": 1399,
+        "name": "1399_TRANSPOSE_CONV",
+        "shape": [
+          1,
+          1,
+          7800,
+          128
+        ],
+        "dtype": "int8",
+        "scale": 0.06496236473321915,
+        "zero_point": 1,
+        "min": -7.535634517669678,
+        "max": 7.665558815002441,
+        "qmin_count": 0,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.07091081916780093,
+        "snr_db": 22.985749951795448,
+        "max_abs": 0.4262816905975342,
+        "cosine": 0.9976549093085167
+      },
+      {
+        "topological_fp32_op": 1492,
+        "name": "1492_CONV_2D",
+        "shape": [
+          1,
+          1,
+          7801,
+          128
+        ],
+        "dtype": "int8",
+        "scale": 0.11645712703466415,
+        "zero_point": -23,
+        "min": -12.227998733520508,
+        "max": 17.00274085998535,
+        "qmin_count": 1,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.24184362588307695,
+        "snr_db": 12.329307090901198,
+        "max_abs": 2.557814598083496,
+        "cosine": 0.9772777421763068
+      },
+      {
+        "topological_fp32_op": 1837,
+        "name": "1837_CONV_2D",
+        "shape": [
+          1,
+          1,
+          7801,
+          128
+        ],
+        "dtype": "int8",
+        "scale": 0.18079553544521332,
+        "zero_point": 3,
+        "min": -20.06830406188965,
+        "max": 16.27159881591797,
+        "qmin_count": 0,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.42210280501479114,
+        "snr_db": 7.491635236068541,
+        "max_abs": 7.600607872009277,
+        "cosine": 0.9112807384578223
+      },
+      {
+        "topological_fp32_op": 2079,
+        "name": "2079_CONV_2D",
+        "shape": [
+          1,
+          1,
+          7801,
+          22
+        ],
+        "dtype": "int8",
+        "scale": 0.28795522451400757,
+        "zero_point": 56,
+        "min": -47.22465515136719,
+        "max": 18.71708869934082,
+        "qmin_count": 0,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.0913860334553602,
+        "snr_db": 20.78240345003838,
+        "max_abs": 5.905548095703125,
+        "cosine": 0.9960265135195304
+      }
+    ]
+  },
+  "strict_recal": {
+    "input_quantize_saturation": [
+      {
+        "tensor": "/decoder/decoder/decode.3/Div_4_output_0",
+        "below_window": 0,
+        "above_window": 0
+      },
+      {
+        "tensor": "/decoder/decoder/generator/Concat_3_output_0",
+        "below_window": 2,
+        "above_window": 0
+      },
+      {
+        "tensor": "/decoder/Slice_output_0",
+        "below_window": 0,
+        "above_window": 0
+      },
+      {
+        "tensor": "bucket_info",
+        "below_window": 0,
+        "above_window": 0
+      }
+    ],
+    "taps": [
+      {
+        "topological_fp32_op": 12,
+        "name": "12_FULLY_CONNECTED",
+        "shape": [
+          1,
+          512
+        ],
+        "dtype": "int8",
+        "scale": 0.027666455134749413,
+        "zero_point": -37,
+        "min": -2.4623146057128906,
+        "max": 4.537298679351807,
+        "qmin_count": 0,
+        "qmax_count": 1,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.006898640699870257,
+        "snr_db": 43.224729474244434,
+        "max_abs": 0.018072903156280518,
+        "cosine": 0.9999764018959997
+      },
+      {
+        "topological_fp32_op": 254,
+        "name": "254_CONV_2D",
+        "shape": [
+          1,
+          1,
+          1300,
+          256
+        ],
+        "dtype": "int8",
+        "scale": 0.024520520120859146,
+        "zero_point": 46,
+        "min": -3.800680637359619,
+        "max": 1.3731491565704346,
+        "qmin_count": 0,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.04156214234551929,
+        "snr_db": 27.626041491374345,
+        "max_abs": 0.214882493019104,
+        "cosine": 0.999138421047513
+      },
+      {
+        "topological_fp32_op": 255,
+        "name": "255_CONV_2D",
+        "shape": [
+          1,
+          1,
+          7801,
+          128
+        ],
+        "dtype": "int8",
+        "scale": 0.007799447979778051,
+        "zero_point": -37,
+        "min": -0.7019503116607666,
+        "max": 1.2791094779968262,
+        "qmin_count": 0,
+        "qmax_count": 1,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.018956813297672532,
+        "snr_db": 34.4446933437085,
+        "max_abs": 0.034927374217659235,
+        "cosine": 0.9998222719542781
+      },
+      {
+        "topological_fp32_op": 257,
+        "name": "257_MEAN",
+        "shape": [
+          1,
+          1,
+          1,
+          256
+        ],
+        "dtype": "int8",
+        "scale": 0.00787592027336359,
+        "zero_point": 5,
+        "min": -0.7324605584144592,
+        "max": 0.7088328003883362,
+        "qmin_count": 0,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.0324290907713292,
+        "snr_db": 29.781304553231926,
+        "max_abs": 0.042097270488739014,
+        "cosine": 0.999491497864686
+      },
+      {
+        "topological_fp32_op": 267,
+        "name": "267_MEAN",
+        "shape": [
+          1,
+          1,
+          1,
+          256
+        ],
+        "dtype": "int8",
+        "scale": 0.004929038230329752,
+        "zero_point": -128,
+        "min": 0.0,
+        "max": 0.9365172386169434,
+        "qmin_count": 18,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.06711362159412765,
+        "snr_db": 23.46378650190163,
+        "max_abs": 0.047676920890808105,
+        "cosine": 0.998522284361941
+      },
+      {
+        "topological_fp32_op": 270,
+        "name": "270_MEAN",
+        "shape": [
+          1,
+          1,
+          1,
+          128
+        ],
+        "dtype": "int8",
+        "scale": 9.35814023250714e-05,
+        "zero_point": -128,
+        "min": 0.0,
+        "max": 0.014879442751407623,
+        "qmin_count": 42,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.16382644285862033,
+        "snr_db": 15.712319968394503,
+        "max_abs": 0.0010747963096946478,
+        "cosine": 0.9882875507423392
+      },
+      {
+        "topological_fp32_op": 274,
+        "name": "274_SQRT",
+        "shape": [
+          1,
+          1,
+          1,
+          256
+        ],
+        "dtype": "int8",
+        "scale": 0.1387215107679367,
+        "zero_point": -128,
+        "min": 0.8323290348052979,
+        "max": 35.373985290527344,
+        "qmin_count": 0,
+        "qmax_count": 18,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.5988993786776128,
+        "snr_db": 4.452922749403626,
+        "max_abs": 22.6419620513916,
+        "cosine": 0.9480570098954045
+      },
+      {
+        "topological_fp32_op": 275,
+        "name": "275_SQRT",
+        "shape": [
+          1,
+          1,
+          1,
+          128
+        ],
+        "dtype": "int8",
+        "scale": 0.7307642102241516,
+        "zero_point": -128,
+        "min": 6.576878070831299,
+        "max": 186.34487915039062,
+        "qmin_count": 0,
+        "qmax_count": 42,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.9522786091382588,
+        "snr_db": 0.4247194207703463,
+        "max_abs": 141.38188934326172,
+        "cosine": 0.9444568425821394
+      },
+      {
+        "topological_fp32_op": 329,
+        "name": "329_CONV_2D",
+        "shape": [
+          1,
+          1,
+          1300,
+          256
+        ],
+        "dtype": "int8",
+        "scale": 0.17102083563804626,
+        "zero_point": -22,
+        "min": -18.12820816040039,
+        "max": 15.904937744140625,
+        "qmin_count": 1,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.20865042192283464,
+        "snr_db": 13.611614654839974,
+        "max_abs": 4.508176803588867,
+        "cosine": 0.9849501012273505
+      },
+      {
+        "topological_fp32_op": 331,
+        "name": "331_CONV_2D",
+        "shape": [
+          1,
+          1,
+          7801,
+          128
+        ],
+        "dtype": "int8",
+        "scale": 0.2544505298137665,
+        "zero_point": -5,
+        "min": -31.297414779663086,
+        "max": 33.58747100830078,
+        "qmin_count": 37,
+        "qmax_count": 3,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.39321987793999547,
+        "snr_db": 8.107290719064341,
+        "max_abs": 12.401254653930664,
+        "cosine": 0.9793945617677787
+      },
+      {
+        "topological_fp32_op": 661,
+        "name": "661_TRANSPOSE_CONV",
+        "shape": [
+          1,
+          1,
+          1300,
+          256
+        ],
+        "dtype": "int8",
+        "scale": 0.14696618914604187,
+        "zero_point": 16,
+        "min": -19.840435028076172,
+        "max": 15.284483909606934,
+        "qmin_count": 0,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.03716599825413958,
+        "snr_db": 28.59708395683476,
+        "max_abs": 0.18130874633789062,
+        "cosine": 0.9993178548886414
+      },
+      {
+        "topological_fp32_op": 715,
+        "name": "715_CONV_2D",
+        "shape": [
+          1,
+          1,
+          1300,
+          256
+        ],
+        "dtype": "int8",
+        "scale": 0.022453270852565765,
+        "zero_point": -17,
+        "min": -2.1779673099517822,
+        "max": 2.0881540775299072,
+        "qmin_count": 0,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.11217995852670104,
+        "snr_db": 19.001694497731364,
+        "max_abs": 0.46047546714544296,
+        "cosine": 0.9937094914787263
+      },
+      {
+        "topological_fp32_op": 810,
+        "name": "810_CONV_2D",
+        "shape": [
+          1,
+          1,
+          1300,
+          256
+        ],
+        "dtype": "int8",
+        "scale": 0.07552152127027512,
+        "zero_point": -3,
+        "min": -8.911539077758789,
+        "max": 9.440190315246582,
+        "qmin_count": 0,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.0663741042885179,
+        "snr_db": 23.56002653257599,
+        "max_abs": 0.5936532765626907,
+        "cosine": 0.9978297596979216
+      },
+      {
+        "topological_fp32_op": 1399,
+        "name": "1399_TRANSPOSE_CONV",
+        "shape": [
+          1,
+          1,
+          7800,
+          128
+        ],
+        "dtype": "int8",
+        "scale": 0.06496236473321915,
+        "zero_point": 1,
+        "min": -7.535634517669678,
+        "max": 7.665558815002441,
+        "qmin_count": 0,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.07178918987750157,
+        "snr_db": 22.878818950810043,
+        "max_abs": 0.37146472930908203,
+        "cosine": 0.9975301035003097
+      },
+      {
+        "topological_fp32_op": 1492,
+        "name": "1492_CONV_2D",
+        "shape": [
+          1,
+          1,
+          7801,
+          128
+        ],
+        "dtype": "int8",
+        "scale": 0.11752694845199585,
+        "zero_point": -23,
+        "min": -12.34032917022705,
+        "max": 17.041406631469727,
+        "qmin_count": 1,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.24325493297094944,
+        "snr_db": 12.278766878101555,
+        "max_abs": 3.3831028938293457,
+        "cosine": 0.9769084748569162
+      },
+      {
+        "topological_fp32_op": 1837,
+        "name": "1837_CONV_2D",
+        "shape": [
+          1,
+          1,
+          7801,
+          128
+        ],
+        "dtype": "int8",
+        "scale": 0.18079553544521332,
+        "zero_point": 3,
+        "min": -19.887508392333984,
+        "max": 18.079553604125977,
+        "qmin_count": 0,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.43466447515437173,
+        "snr_db": 7.236917059301725,
+        "max_abs": 8.47090482711792,
+        "cosine": 0.906239540852624
+      },
+      {
+        "topological_fp32_op": 2079,
+        "name": "2079_CONV_2D",
+        "shape": [
+          1,
+          1,
+          7801,
+          22
+        ],
+        "dtype": "int8",
+        "scale": 0.28795522451400757,
+        "zero_point": 56,
+        "min": -44.921016693115234,
+        "max": 16.98935890197754,
+        "qmin_count": 0,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.08961549171837375,
+        "snr_db": 20.952338158042384,
+        "max_abs": 7.799365997314453,
+        "cosine": 0.9960572128210989
+      }
+    ]
+  }
+}

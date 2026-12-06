@@ -1,0 +1,921 @@
+{
+  "32": {
+    "hot_ms": {
+      "n": 30,
+      "p50": 230.568,
+      "p95": 244.34765000000002
+    },
+    "run_sync_ms": {
+      "n": 30,
+      "p50": 169.21949999999998,
+      "p95": 176.547
+    },
+    "rtf_p50": 0.28821,
+    "samples": 19200,
+    "audio_s": 0.8,
+    "npu_runs": 1,
+    "peak_rss_KiB": 454308,
+    "runs": [
+      {
+        "before_degC": 30.0,
+        "after_degC": 30.0,
+        "peak_rss_KiB": 454308,
+        "init_ms": 785.617,
+        "log": "hot-0-d32.log"
+      },
+      {
+        "before_degC": 33.0,
+        "after_degC": 33.0,
+        "peak_rss_KiB": 453408,
+        "init_ms": 942.539,
+        "log": "hot-1-d32.log"
+      }
+    ],
+    "input_bytes": 487524,
+    "output_bytes": 338008,
+    "shapes": [
+      {
+        "D": 32,
+        "dtype": "float32",
+        "layout": "spectrum",
+        "inputs": [
+          [
+            1,
+            512,
+            64
+          ],
+          [
+            1,
+            22,
+            3841
+          ],
+          [
+            1,
+            128
+          ],
+          [
+            1,
+            4483
+          ]
+        ],
+        "output": [
+          1,
+          22,
+          3841
+        ],
+        "input_bytes": 487524,
+        "output_bytes": 338008
+      }
+    ],
+    "actual_frames": [
+      32
+    ],
+    "segment_onnx_inputs": [
+      {
+        "input_ids": [
+          1,
+          7
+        ],
+        "style": [
+          1,
+          256
+        ],
+        "speed": [
+          1
+        ]
+      }
+    ],
+    "vs_cpu": {
+      "samples": 19200,
+      "seconds": 0.8,
+      "comparison_samples": 19200,
+      "peak": 0.43868693709373474,
+      "waveform_over_full_scale": 0,
+      "pcm_saturated": 0,
+      "float_bitwise": false,
+      "pcm_bitwise": false,
+      "snr_db": 42.321712822647086
+    },
+    "vs_verified_P0": {
+      "samples": 19200,
+      "seconds": 0.8,
+      "comparison_samples": 19200,
+      "peak": 0.43868693709373474,
+      "waveform_over_full_scale": 0,
+      "pcm_saturated": 0,
+      "float_bitwise": true,
+      "pcm_bitwise": true,
+      "snr_db": null
+    }
+  },
+  "33": {
+    "hot_ms": {
+      "n": 30,
+      "p50": 403.9075,
+      "p95": 425.6618
+    },
+    "run_sync_ms": {
+      "n": 30,
+      "p50": 338.60749999999996,
+      "p95": 356.0001
+    },
+    "rtf_p50": 0.48958484848484857,
+    "samples": 19800,
+    "audio_s": 0.825,
+    "npu_runs": 1,
+    "peak_rss_KiB": 454476,
+    "runs": [
+      {
+        "before_degC": 30.0,
+        "after_degC": 30.0,
+        "peak_rss_KiB": 451496,
+        "init_ms": 821.683,
+        "log": "hot-0-d33.log"
+      },
+      {
+        "before_degC": 33.0,
+        "after_degC": 33.0,
+        "peak_rss_KiB": 454476,
+        "init_ms": 993.378,
+        "log": "hot-1-d33.log"
+      }
+    ],
+    "input_bytes": 989652,
+    "output_bytes": 156000,
+    "shapes": [
+      {
+        "D": 65,
+        "dtype": "float32",
+        "layout": "pcm",
+        "inputs": [
+          [
+            1,
+            512,
+            130
+          ],
+          [
+            1,
+            22,
+            7801
+          ],
+          [
+            1,
+            128
+          ],
+          [
+            1,
+            9103
+          ]
+        ],
+        "output": [
+          1,
+          1,
+          7800,
+          5
+        ],
+        "input_bytes": 989652,
+        "output_bytes": 156000
+      }
+    ],
+    "actual_frames": [
+      33
+    ],
+    "segment_onnx_inputs": [
+      {
+        "input_ids": [
+          1,
+          7
+        ],
+        "style": [
+          1,
+          256
+        ],
+        "speed": [
+          1
+        ]
+      }
+    ],
+    "vs_cpu": {
+      "samples": 19800,
+      "seconds": 0.825,
+      "comparison_samples": 19800,
+      "peak": 0.41845703125,
+      "waveform_over_full_scale": 0,
+      "pcm_saturated": 0,
+      "float_bitwise": false,
+      "pcm_bitwise": false,
+      "snr_db": 42.84674911377438
+    },
+    "vs_verified_P0": {
+      "samples": 19800,
+      "seconds": 0.825,
+      "comparison_samples": 19800,
+      "peak": 0.41845703125,
+      "waveform_over_full_scale": 0,
+      "pcm_saturated": 0,
+      "float_bitwise": true,
+      "pcm_bitwise": true,
+      "snr_db": null
+    }
+  },
+  "65": {
+    "hot_ms": {
+      "n": 30,
+      "p50": 450.5605,
+      "p95": 468.60605
+    },
+    "run_sync_ms": {
+      "n": 30,
+      "p50": 341.6225,
+      "p95": 358.65265
+    },
+    "rtf_p50": 0.27726799999999996,
+    "samples": 39000,
+    "audio_s": 1.625,
+    "npu_runs": 1,
+    "peak_rss_KiB": 457852,
+    "runs": [
+      {
+        "before_degC": 30.0,
+        "after_degC": 31.0,
+        "peak_rss_KiB": 457624,
+        "init_ms": 828.793,
+        "log": "hot-0-d65.log"
+      },
+      {
+        "before_degC": 33.0,
+        "after_degC": 33.0,
+        "peak_rss_KiB": 457852,
+        "init_ms": 945.966,
+        "log": "hot-1-d65.log"
+      }
+    ],
+    "input_bytes": 989652,
+    "output_bytes": 156000,
+    "shapes": [
+      {
+        "D": 65,
+        "dtype": "float32",
+        "layout": "pcm",
+        "inputs": [
+          [
+            1,
+            512,
+            130
+          ],
+          [
+            1,
+            22,
+            7801
+          ],
+          [
+            1,
+            128
+          ],
+          [
+            1,
+            9103
+          ]
+        ],
+        "output": [
+          1,
+          1,
+          7800,
+          5
+        ],
+        "input_bytes": 989652,
+        "output_bytes": 156000
+      }
+    ],
+    "actual_frames": [
+      65
+    ],
+    "segment_onnx_inputs": [
+      {
+        "input_ids": [
+          1,
+          16
+        ],
+        "style": [
+          1,
+          256
+        ],
+        "speed": [
+          1
+        ]
+      }
+    ],
+    "vs_cpu": {
+      "samples": 39000,
+      "seconds": 1.625,
+      "comparison_samples": 39000,
+      "peak": 0.38232421875,
+      "waveform_over_full_scale": 0,
+      "pcm_saturated": 0,
+      "float_bitwise": false,
+      "pcm_bitwise": false,
+      "snr_db": 42.89739300354426
+    },
+    "vs_verified_P0": {
+      "samples": 39000,
+      "seconds": 1.625,
+      "comparison_samples": 39000,
+      "peak": 0.38232421875,
+      "waveform_over_full_scale": 0,
+      "pcm_saturated": 0,
+      "float_bitwise": true,
+      "pcm_bitwise": true,
+      "snr_db": null
+    }
+  },
+  "66": {
+    "hot_ms": {
+      "n": 30,
+      "p50": 784.838,
+      "p95": 821.2083
+    },
+    "run_sync_ms": {
+      "n": 30,
+      "p50": 675.8015,
+      "p95": 700.3753
+    },
+    "rtf_p50": 0.47565939393939394,
+    "samples": 39600,
+    "audio_s": 1.65,
+    "npu_runs": 1,
+    "peak_rss_KiB": 458068,
+    "runs": [
+      {
+        "before_degC": 31.0,
+        "after_degC": 30.0,
+        "peak_rss_KiB": 458068,
+        "init_ms": 855.312,
+        "log": "hot-0-d66.log"
+      },
+      {
+        "before_degC": 32.0,
+        "after_degC": 33.0,
+        "peak_rss_KiB": 453632,
+        "init_ms": 994.952,
+        "log": "hot-1-d66.log"
+      }
+    ],
+    "input_bytes": 1948260,
+    "output_bytes": 1351768,
+    "shapes": [
+      {
+        "D": 128,
+        "dtype": "float32",
+        "layout": "spectrum",
+        "inputs": [
+          [
+            1,
+            512,
+            256
+          ],
+          [
+            1,
+            22,
+            15361
+          ],
+          [
+            1,
+            128
+          ],
+          [
+            1,
+            17923
+          ]
+        ],
+        "output": [
+          1,
+          22,
+          15361
+        ],
+        "input_bytes": 1948260,
+        "output_bytes": 1351768
+      }
+    ],
+    "actual_frames": [
+      66
+    ],
+    "segment_onnx_inputs": [
+      {
+        "input_ids": [
+          1,
+          16
+        ],
+        "style": [
+          1,
+          256
+        ],
+        "speed": [
+          1
+        ]
+      }
+    ],
+    "vs_cpu": {
+      "samples": 39600,
+      "seconds": 1.65,
+      "comparison_samples": 39600,
+      "peak": 0.3989066183567047,
+      "waveform_over_full_scale": 0,
+      "pcm_saturated": 0,
+      "float_bitwise": false,
+      "pcm_bitwise": false,
+      "snr_db": 42.66744144022287
+    },
+    "vs_verified_P0": {
+      "samples": 39600,
+      "seconds": 1.65,
+      "comparison_samples": 39600,
+      "peak": 0.3989066183567047,
+      "waveform_over_full_scale": 0,
+      "pcm_saturated": 0,
+      "float_bitwise": true,
+      "pcm_bitwise": true,
+      "snr_db": null
+    }
+  },
+  "128": {
+    "hot_ms": {
+      "n": 30,
+      "p50": 897.093,
+      "p95": 934.77225
+    },
+    "run_sync_ms": {
+      "n": 30,
+      "p50": 671.7049999999999,
+      "p95": 711.0157499999999
+    },
+    "rtf_p50": 0.2803415625,
+    "samples": 76800,
+    "audio_s": 3.2,
+    "npu_runs": 1,
+    "peak_rss_KiB": 461184,
+    "runs": [
+      {
+        "before_degC": 30.0,
+        "after_degC": 31.0,
+        "peak_rss_KiB": 460976,
+        "init_ms": 869.972,
+        "log": "hot-0-d128.log"
+      },
+      {
+        "before_degC": 33.0,
+        "after_degC": 32.0,
+        "peak_rss_KiB": 461184,
+        "init_ms": 957.097,
+        "log": "hot-1-d128.log"
+      }
+    ],
+    "input_bytes": 1948260,
+    "output_bytes": 1351768,
+    "shapes": [
+      {
+        "D": 128,
+        "dtype": "float32",
+        "layout": "spectrum",
+        "inputs": [
+          [
+            1,
+            512,
+            256
+          ],
+          [
+            1,
+            22,
+            15361
+          ],
+          [
+            1,
+            128
+          ],
+          [
+            1,
+            17923
+          ]
+        ],
+        "output": [
+          1,
+          22,
+          15361
+        ],
+        "input_bytes": 1948260,
+        "output_bytes": 1351768
+      }
+    ],
+    "actual_frames": [
+      128
+    ],
+    "segment_onnx_inputs": [
+      {
+        "input_ids": [
+          1,
+          47
+        ],
+        "style": [
+          1,
+          256
+        ],
+        "speed": [
+          1
+        ]
+      }
+    ],
+    "vs_cpu": {
+      "samples": 76800,
+      "seconds": 3.2,
+      "comparison_samples": 76800,
+      "peak": 0.6222483515739441,
+      "waveform_over_full_scale": 0,
+      "pcm_saturated": 0,
+      "float_bitwise": false,
+      "pcm_bitwise": false,
+      "snr_db": 43.01818726976194
+    },
+    "vs_verified_P0": {
+      "samples": 76800,
+      "seconds": 3.2,
+      "comparison_samples": 76800,
+      "peak": 0.6222483515739441,
+      "waveform_over_full_scale": 0,
+      "pcm_saturated": 0,
+      "float_bitwise": true,
+      "pcm_bitwise": true,
+      "snr_db": null
+    }
+  },
+  "129": {
+    "hot_ms": {
+      "n": 30,
+      "p50": 1275.716,
+      "p95": 1322.72805
+    },
+    "run_sync_ms": {
+      "n": 30,
+      "p50": 1043.9499999999998,
+      "p95": 1084.4280999999999
+    },
+    "rtf_p50": 0.3955708527131782,
+    "samples": 77400,
+    "audio_s": 3.225,
+    "npu_runs": 1,
+    "peak_rss_KiB": 461532,
+    "runs": [
+      {
+        "before_degC": 31.0,
+        "after_degC": 31.0,
+        "peak_rss_KiB": 460944,
+        "init_ms": 918.834,
+        "log": "hot-0-d129.log"
+      },
+      {
+        "before_degC": 32.0,
+        "after_degC": 33.0,
+        "peak_rss_KiB": 461532,
+        "init_ms": 969.582,
+        "log": "hot-1-d129.log"
+      }
+    ],
+    "input_bytes": 1521906,
+    "output_bytes": 1056044,
+    "shapes": [
+      {
+        "D": 200,
+        "dtype": "float16",
+        "layout": "spectrum",
+        "inputs": [
+          [
+            1,
+            512,
+            400
+          ],
+          [
+            1,
+            22,
+            24001
+          ],
+          [
+            1,
+            128
+          ],
+          [
+            1,
+            28003
+          ]
+        ],
+        "output": [
+          1,
+          22,
+          24001
+        ],
+        "input_bytes": 1521906,
+        "output_bytes": 1056044
+      }
+    ],
+    "actual_frames": [
+      129
+    ],
+    "segment_onnx_inputs": [
+      {
+        "input_ids": [
+          1,
+          47
+        ],
+        "style": [
+          1,
+          256
+        ],
+        "speed": [
+          1
+        ]
+      }
+    ],
+    "vs_cpu": {
+      "samples": 77400,
+      "seconds": 3.225,
+      "comparison_samples": 77400,
+      "peak": 0.5642064809799194,
+      "waveform_over_full_scale": 0,
+      "pcm_saturated": 0,
+      "float_bitwise": false,
+      "pcm_bitwise": false,
+      "snr_db": 42.78968014904497
+    },
+    "vs_verified_P0": {
+      "samples": 77400,
+      "seconds": 3.225,
+      "comparison_samples": 77400,
+      "peak": 0.5642064809799194,
+      "waveform_over_full_scale": 0,
+      "pcm_saturated": 0,
+      "float_bitwise": true,
+      "pcm_bitwise": true,
+      "snr_db": null
+    }
+  },
+  "200": {
+    "hot_ms": {
+      "n": 30,
+      "p50": 1363.9035,
+      "p95": 1400.4315
+    },
+    "run_sync_ms": {
+      "n": 30,
+      "p50": 1051.3629999999998,
+      "p95": 1086.1514
+    },
+    "rtf_p50": 0.2727807,
+    "samples": 120000,
+    "audio_s": 5.0,
+    "npu_runs": 1,
+    "peak_rss_KiB": 473716,
+    "runs": [
+      {
+        "before_degC": 31.0,
+        "after_degC": 31.0,
+        "peak_rss_KiB": 473716,
+        "init_ms": 891.803,
+        "log": "hot-0-d200.log"
+      },
+      {
+        "before_degC": 32.0,
+        "after_degC": 32.0,
+        "peak_rss_KiB": 470504,
+        "init_ms": 964.694,
+        "log": "hot-1-d200.log"
+      }
+    ],
+    "input_bytes": 1521906,
+    "output_bytes": 1056044,
+    "shapes": [
+      {
+        "D": 200,
+        "dtype": "float16",
+        "layout": "spectrum",
+        "inputs": [
+          [
+            1,
+            512,
+            400
+          ],
+          [
+            1,
+            22,
+            24001
+          ],
+          [
+            1,
+            128
+          ],
+          [
+            1,
+            28003
+          ]
+        ],
+        "output": [
+          1,
+          22,
+          24001
+        ],
+        "input_bytes": 1521906,
+        "output_bytes": 1056044
+      }
+    ],
+    "actual_frames": [
+      200
+    ],
+    "segment_onnx_inputs": [
+      {
+        "input_ids": [
+          1,
+          47
+        ],
+        "style": [
+          1,
+          256
+        ],
+        "speed": [
+          1
+        ]
+      }
+    ],
+    "vs_cpu": {
+      "samples": 120000,
+      "seconds": 5.0,
+      "comparison_samples": 120000,
+      "peak": 0.511644721031189,
+      "waveform_over_full_scale": 0,
+      "pcm_saturated": 0,
+      "float_bitwise": false,
+      "pcm_bitwise": false,
+      "snr_db": 42.806993791810974
+    },
+    "vs_verified_P0": {
+      "samples": 120000,
+      "seconds": 5.0,
+      "comparison_samples": 120000,
+      "peak": 0.511644721031189,
+      "waveform_over_full_scale": 0,
+      "pcm_saturated": 0,
+      "float_bitwise": true,
+      "pcm_bitwise": true,
+      "snr_db": null
+    }
+  },
+  "201": {
+    "hot_ms": {
+      "n": 30,
+      "p50": 2190.594,
+      "p95": 2217.1794
+    },
+    "run_sync_ms": {
+      "n": 30,
+      "p50": 1722.1625,
+      "p95": 1753.5707
+    },
+    "rtf_p50": 0.34633897233201577,
+    "samples": 151800,
+    "audio_s": 6.325,
+    "npu_runs": 2,
+    "peak_rss_KiB": 467108,
+    "runs": [
+      {
+        "before_degC": 31.0,
+        "after_degC": 31.0,
+        "peak_rss_KiB": 466880,
+        "init_ms": 921.585,
+        "log": "hot-0-d201.log"
+      },
+      {
+        "before_degC": 31.0,
+        "after_degC": 32.0,
+        "peak_rss_KiB": 467108,
+        "init_ms": 973.309,
+        "log": "hot-1-d201.log"
+      }
+    ],
+    "input_bytes": 3470166,
+    "output_bytes": 2407812,
+    "shapes": [
+      {
+        "D": 200,
+        "dtype": "float16",
+        "layout": "spectrum",
+        "inputs": [
+          [
+            1,
+            512,
+            400
+          ],
+          [
+            1,
+            22,
+            24001
+          ],
+          [
+            1,
+            128
+          ],
+          [
+            1,
+            28003
+          ]
+        ],
+        "output": [
+          1,
+          22,
+          24001
+        ],
+        "input_bytes": 1521906,
+        "output_bytes": 1056044
+      },
+      {
+        "D": 128,
+        "dtype": "float32",
+        "layout": "spectrum",
+        "inputs": [
+          [
+            1,
+            512,
+            256
+          ],
+          [
+            1,
+            22,
+            15361
+          ],
+          [
+            1,
+            128
+          ],
+          [
+            1,
+            17923
+          ]
+        ],
+        "output": [
+          1,
+          22,
+          15361
+        ],
+        "input_bytes": 1948260,
+        "output_bytes": 1351768
+      }
+    ],
+    "actual_frames": [
+      147,
+      106
+    ],
+    "segment_onnx_inputs": [
+      {
+        "input_ids": [
+          1,
+          30
+        ],
+        "style": [
+          1,
+          256
+        ],
+        "speed": [
+          1
+        ]
+      },
+      {
+        "input_ids": [
+          1,
+          19
+        ],
+        "style": [
+          1,
+          256
+        ],
+        "speed": [
+          1
+        ]
+      }
+    ],
+    "vs_cpu": {
+      "samples": 151800,
+      "seconds": 6.325,
+      "comparison_samples": 120600,
+      "peak": 0.5530518293380737,
+      "waveform_over_full_scale": 0,
+      "pcm_saturated": 0,
+      "float_bitwise": false,
+      "pcm_bitwise": false
+    },
+    "vs_verified_P0": {
+      "samples": 151800,
+      "seconds": 6.325,
+      "comparison_samples": 151800,
+      "peak": 0.5530518293380737,
+      "waveform_over_full_scale": 0,
+      "pcm_saturated": 0,
+      "float_bitwise": true,
+      "pcm_bitwise": true,
+      "snr_db": null
+    }
+  }
+}

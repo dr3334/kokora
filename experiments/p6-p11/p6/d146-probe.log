@@ -1,0 +1,16 @@
+temp_before=290
+{"model":"smart.onnx","init_ms":811.282,"offline_ort":true,"env_ms":19.642,"main_to_session_ms":830.947,"map_ms":0.000}
+{"job":0,"iteration":-1,"ms":1372.080,"samples":87600,"npu_runs":1,"duration_only_runs":0,"npu_ms":1048.268,"input_bytes":1521906,"output_bytes":1056044,"segments":[{"begin":0,"end":45,"frames":146,"head_trim":0,"tail_trim":0}],"input_read_ms":0.098,"voice_read_ms":0.340,"pcm_ready_ms":1372.519,"main_to_pcm_ms":2203.599,"write_ms":0.000,"neuron":[{"archive":"generator_200.dla","model_created":true,"library_opened":true,"library_ms":18.194,"create_ms":53.930,"ports_ms":0.005,"input_bind_ms":0.006,"transfer_prep_ms":0.000,"sync_ms":1048.268,"out_alloc_ms":0.002,"output_conversion_ms":0,"runtime_in_bind_ms":0.001,"runtime_out_bind_ms":0.000,"blocking_runtime_ms":1048.265,"enqueue_ms":0.000,"callback_wait_ms":0.000,"async":false,"input_shapes":[[1,512,400],[1,22,24001],[1,128],[1,28003]],"input_port_bytes":[409600,1056044,256,56006],"output_shape":[1,22,24001]}]}
+{"job":0,"iteration":0,"ms":1283.136,"samples":87600,"npu_runs":1,"duration_only_runs":0,"npu_ms":1038.278,"input_bytes":1521906,"output_bytes":1056044,"segments":[{"begin":0,"end":45,"frames":146,"head_trim":0,"tail_trim":0}],"input_read_ms":0.000,"voice_read_ms":0.000,"pcm_ready_ms":1283.136,"main_to_pcm_ms":3486.844,"write_ms":0.473,"neuron":[{"archive":"generator_200.dla","model_created":false,"library_opened":false,"library_ms":0.000,"create_ms":0.000,"ports_ms":0.000,"input_bind_ms":0.005,"transfer_prep_ms":0.000,"sync_ms":1038.278,"out_alloc_ms":0.001,"output_conversion_ms":0,"runtime_in_bind_ms":0.001,"runtime_out_bind_ms":0.000,"blocking_runtime_ms":1038.275,"enqueue_ms":0.000,"callback_wait_ms":0.000,"async":false,"input_shapes":[[1,512,400],[1,22,24001],[1,128],[1,28003]],"input_port_bytes":[409600,1056044,256,56006],"output_shape":[1,22,24001]}]}
+{"profile":"profile_2026-12-06_09-36-29.json"}
+temp_after=290
+Real time (s): 3.777565
+User time (s): 2.326404
+System time (s): 0.727697
+Max RSS (KiB): 468224
+Major faults: 0
+Minor faults: 261615
+File system inputs: 0
+File system outputs: 5288
+Voluntary context switches: 5112
+Involuntary context switches: 133

@@ -1,0 +1,16 @@
+temp_before=290
+{"model":"smart.onnx","init_ms":795.201,"offline_ort":true,"env_ms":18.351,"main_to_session_ms":813.572}
+{"job":0,"iteration":-1,"ms":534.633,"samples":39000,"npu_runs":1,"duration_only_runs":0,"npu_ms":351.535,"input_bytes":989652,"output_bytes":156000,"segments":[{"begin":0,"end":14,"frames":65,"head_trim":0,"tail_trim":0}],"input_read_ms":0.092,"voice_read_ms":0.336,"pcm_ready_ms":535.062,"main_to_pcm_ms":1348.764,"write_ms":0.000,"neuron":[{"archive":"generator_65.dla","model_created":true,"library_opened":true,"library_ms":27.897,"create_ms":34.062,"ports_ms":0.004,"input_bind_ms":0.006,"transfer_prep_ms":0.000,"sync_ms":351.535}]}
+{"job":0,"iteration":0,"ms":470.565,"samples":39000,"npu_runs":1,"duration_only_runs":0,"npu_ms":351.105,"input_bytes":989652,"output_bytes":156000,"segments":[{"begin":0,"end":14,"frames":65,"head_trim":0,"tail_trim":0}],"input_read_ms":0.000,"voice_read_ms":0.000,"pcm_ready_ms":470.565,"main_to_pcm_ms":1819.685,"write_ms":0.429,"neuron":[{"archive":"generator_65.dla","model_created":false,"library_opened":false,"library_ms":0.000,"create_ms":0.000,"ports_ms":0.000,"input_bind_ms":0.009,"transfer_prep_ms":0.000,"sync_ms":351.105}]}
+{"profile":"profile_2026-12-06_09-36-20.json"}
+temp_after=300
+Real time (s): 2.086390
+User time (s): 1.345841
+System time (s): 0.654556
+Max RSS (KiB): 459348
+Major faults: 0
+Minor faults: 258608
+File system inputs: 0
+File system outputs: 4736
+Voluntary context switches: 1469
+Involuntary context switches: 96

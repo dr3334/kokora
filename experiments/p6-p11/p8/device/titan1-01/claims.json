@@ -1,0 +1,5 @@
+{
+  "strict_reproduced_clipping": true,
+  "strict_recal_clips": true,
+  "mixed_release_gates_pass": false
+}

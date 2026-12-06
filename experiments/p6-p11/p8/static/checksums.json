@@ -1,0 +1,82 @@
+[
+  {
+    "path": "hybrid/build/jni/arm64-v8a/libonnxruntime.so",
+    "bytes": 25831632,
+    "sha256": "4d2318b3849abb8862133d3068fc7e807ed8b2671cc6d83657fff2fcb9e1caad"
+  },
+  {
+    "path": "experiments/p6-p11/p8/stage/p8_runner",
+    "bytes": 5925576,
+    "sha256": "b59de0b4cdcefd4dae177a8c00ec2a10c723fa4ae0e08f068928dcc741eb4f86"
+  },
+  {
+    "path": "device/bin/dla_run",
+    "bytes": 713096,
+    "sha256": "0b87289f70927c57781ce44db1cad54dd40b400c5ea4f502f5d6405d58e8b270"
+  },
+  {
+    "path": "experiments/p6-p11/p8/stage/weights.data",
+    "bytes": 324646840,
+    "sha256": "47cd05732825616216d41c28658e6821dc59e69300f784dd11faafd3c361ccd7"
+  },
+  {
+    "path": "experiments/p6-p11/p8/stage/cpu.onnx",
+    "bytes": 980045,
+    "sha256": "56692765f70daa4d47b297f43d424b065232b81ff108b55f114f62bf14f244e1"
+  },
+  {
+    "path": "experiments/p6-p11/p8/stage/float.onnx",
+    "bytes": 943176,
+    "sha256": "de95e161a5aa8967e629327a1d4cb20d49dea5efdfe038a97cb456efc328dc2c"
+  },
+  {
+    "path": "vocoder/bucket-fold/late.dla",
+    "bytes": 40828791,
+    "sha256": "0494b4f8d692f8cdeaa0f90c8abbaa045c7f7c438841b5be0e3e92dadb307562"
+  },
+  {
+    "path": "vocoder/bucket-fold/late.tflite",
+    "bytes": 78925308,
+    "sha256": "8254614e1bc04b6a8563a7a19cdc43f0a66fee1f387784031d18c2cec5229024"
+  },
+  {
+    "path": "experiments/p6-p11/p8/stage/strict.onnx",
+    "bytes": 943923,
+    "sha256": "ef68e6b776829013045e1dc4ca6b8ca72c35f11a341fd2f0b9c9f1d606c6b8ad"
+  },
+  {
+    "path": "quant/generator/reciprocal-strict.dla",
+    "bytes": 21845367,
+    "sha256": "fbb85b9bf3d25357b294ea4c1b5b266ceda0bc1cbcce267effaa45f42d65fb05"
+  },
+  {
+    "path": "quant/generator/reciprocal-strict.tflite",
+    "bytes": 21129616,
+    "sha256": "f623b513d1f296e43ed8864753ed7498332820fed6d1398f0c79d83da4645e24"
+  },
+  {
+    "path": "experiments/p6-p11/p8/stage/strict_recal.onnx",
+    "bytes": 943923,
+    "sha256": "204ddb42c8302b4323eb8045e53559fcae572f01615f49dedb5be62c7f2f0e68"
+  },
+  {
+    "path": "experiments/p6-p11/p8/models/strict_recal.dla",
+    "bytes": 21843603,
+    "sha256": "c44bc779d58078eb112440e7bb0595aef98d25da307547675429f813300fa75c"
+  },
+  {
+    "path": "experiments/p6-p11/p8/models/strict_recal.tflite",
+    "bytes": 21129616,
+    "sha256": "b7d76e19385ed1b9eccf7539c6bffa41af18fe7d182beb794d1fb3c4c8eb58fc"
+  },
+  {
+    "path": "experiments/p6-p11/p8/models/original/fc_noise0/model.dla",
+    "bytes": 40458172,
+    "sha256": "eedc9bbd023acc713bf8e72b486f10f0dc9e9420df3faba519dd05dfa5ea9359"
+  },
+  {
+    "path": "experiments/p6-p11/p8/models/original/fc_noise0/model.tflite",
+    "bytes": 77814640,
+    "sha256": "e214892f11c5d423fc2cabebb9227b0d7e3ffcce7d7a1d85b40f2107476e1b18"
+  }
+]

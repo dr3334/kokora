@@ -1,0 +1,12 @@
+{"model":"smart.onnx","init_ms":1036.376,"offline_ort":true,"env_ms":23.651,"main_to_session_ms":1060.062}
+{"job":0,"iteration":0,"ms":1061.837,"samples":76800,"npu_runs":1,"duration_only_runs":0,"npu_ms":744.120,"input_bytes":1948260,"output_bytes":1351768,"segments":[{"begin":0,"end":45,"frames":128,"head_trim":0,"tail_trim":0}],"input_read_ms":0.103,"voice_read_ms":0.351,"pcm_ready_ms":1062.292,"main_to_pcm_ms":2122.489,"write_ms":0.409,"neuron":[{"archive":"generator_128.dla","model_created":true,"library_opened":true,"library_ms":25.586,"create_ms":46.228,"ports_ms":0.005,"input_bind_ms":0.009,"transfer_prep_ms":0.000,"sync_ms":744.120}]}
+Real time (s): 2.438303
+User time (s): 1.529111
+System time (s): 0.747983
+Max RSS (KiB): 462664
+Major faults: 0
+Minor faults: 259973
+File system inputs: 0
+File system outputs: 600
+Voluntary context switches: 1259
+Involuntary context switches: 211

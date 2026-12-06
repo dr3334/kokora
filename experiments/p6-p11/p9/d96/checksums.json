@@ -1,0 +1,14 @@
+{
+  "smart.onnx": {
+    "bytes": 326156897,
+    "sha256": "8ea433287344e24a4dc398f7a0ec9f51fc1d73edc825b4584aeb4d892c89eb97"
+  },
+  "generator_96.dla": {
+    "bytes": 40847939,
+    "sha256": "5fa77ff16507e484ab74c611622e6abe38b1b3bfcf94e57985ae7a58b97ef74c"
+  },
+  "bucket96-fold/late.tflite": {
+    "bytes": 78925312,
+    "sha256": "25efe93150aa84a704baa621d4058f4cd28eaaf9157950af11f875b90a00f66a"
+  }
+}

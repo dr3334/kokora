@@ -1,0 +1,1782 @@
+{
+  "selection": {
+    "candidate": "noise6_old",
+    "relative_model": "models/original/fc_noise0/model.tflite",
+    "criterion": "highest minimax waveform SNR on dev0-2; tie: smaller TFLite; exact tie: retain original calibration",
+    "finalists": [
+      "noise12_old",
+      "noise6_old",
+      "noise12_recal",
+      "noise6_recal"
+    ],
+    "test_data_used_in_selection": false
+  },
+  "timing_fixture": {
+    "id": "test0",
+    "split": "test",
+    "text": "Hello world.",
+    "phonemes": "həlˈoʊ wˈɜɹld.",
+    "voice": "af_heart",
+    "speed": 1.0,
+    "d": 65,
+    "tokens": 16,
+    "samples": 39000
+  },
+  "gates": {
+    "mixed_six_snr_ge35_db": false,
+    "mixed_zero_pcm16_clipping": true,
+    "mixed_no_more_raw_clipping_than_float": true,
+    "mixed_gain_p50_pct": -0.13414271046685577,
+    "mixed_gain_ge5_pct": false,
+    "mixed_p95_no_regression": false
+  },
+  "conditions": {
+    "cpu": {
+      "hot_ms": {
+        "n": 32,
+        "p50": 1085.7415,
+        "p95": 1134.74695,
+        "max": 1145.406
+      },
+      "npu_sync_ms": {
+        "n": 32,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "rtf": {
+        "n": 32,
+        "p50": 0.6681486153846153,
+        "p95": 0.6983058153846154,
+        "max": 0.7048652307692307
+      },
+      "process_memory_kib": {
+        "pss_kib": {
+          "n": 4,
+          "p50": 410023.0,
+          "p95": 410052.9,
+          "max": 410055.0
+        },
+        "vmhwm_kib": {
+          "n": 4,
+          "p50": 441662.0,
+          "p95": 441884.8,
+          "max": 441916.0
+        },
+        "rss_kib": {
+          "n": 4,
+          "p50": 441402.0,
+          "p95": 441624.8,
+          "max": 441656.0
+        }
+      },
+      "memory_observations": [
+        {
+          "pss_kib": 410041,
+          "vmhwm_kib": 441616,
+          "rss_kib": 441356
+        },
+        {
+          "pss_kib": 410055,
+          "vmhwm_kib": 441580,
+          "rss_kib": 441320
+        },
+        {
+          "pss_kib": 409996,
+          "vmhwm_kib": 441916,
+          "rss_kib": 441656
+        },
+        {
+          "pss_kib": 410005,
+          "vmhwm_kib": 441708,
+          "rss_kib": 441448
+        }
+      ],
+      "init_and_first_warmup": [
+        {
+          "batch": 0,
+          "init": {
+            "model": "cpu.onnx",
+            "init_ms": 828.886,
+            "env_ms": 24.851,
+            "main_to_session_ms": 853.819
+          },
+          "first_warmup": {
+            "job": 0,
+            "tokens": 16,
+            "iteration": -2,
+            "ms": 940.318,
+            "samples": 39000,
+            "last_archive": "",
+            "npu_runs": 0,
+            "npu_ms": 0.0,
+            "input_bytes": 0,
+            "output_bytes": 0,
+            "input_read_ms": 0.142,
+            "voice_read_ms": 0.0,
+            "pcm_ready_ms": 940.46,
+            "main_to_pcm_ms": 1794.351,
+            "write_ms": 0.0,
+            "neuron": []
+          }
+        },
+        {
+          "batch": 9,
+          "init": {
+            "model": "cpu.onnx",
+            "init_ms": 823.724,
+            "env_ms": 21.937,
+            "main_to_session_ms": 845.749
+          },
+          "first_warmup": {
+            "job": 0,
+            "tokens": 16,
+            "iteration": -2,
+            "ms": 918.413,
+            "samples": 39000,
+            "last_archive": "",
+            "npu_runs": 0,
+            "npu_ms": 0.0,
+            "input_bytes": 0,
+            "output_bytes": 0,
+            "input_read_ms": 0.128,
+            "voice_read_ms": 0.0,
+            "pcm_ready_ms": 918.541,
+            "main_to_pcm_ms": 1764.358,
+            "write_ms": 0.0,
+            "neuron": []
+          }
+        },
+        {
+          "batch": 12,
+          "init": {
+            "model": "cpu.onnx",
+            "init_ms": 828.265,
+            "env_ms": 21.455,
+            "main_to_session_ms": 849.817
+          },
+          "first_warmup": {
+            "job": 0,
+            "tokens": 16,
+            "iteration": -2,
+            "ms": 927.087,
+            "samples": 39000,
+            "last_archive": "",
+            "npu_runs": 0,
+            "npu_ms": 0.0,
+            "input_bytes": 0,
+            "output_bytes": 0,
+            "input_read_ms": 0.14,
+            "voice_read_ms": 0.0,
+            "pcm_ready_ms": 927.228,
+            "main_to_pcm_ms": 1777.125,
+            "write_ms": 0.0,
+            "neuron": []
+          }
+        },
+        {
+          "batch": 17,
+          "init": {
+            "model": "cpu.onnx",
+            "init_ms": 833.182,
+            "env_ms": 20.753,
+            "main_to_session_ms": 854.01
+          },
+          "first_warmup": {
+            "job": 0,
+            "tokens": 16,
+            "iteration": -2,
+            "ms": 935.386,
+            "samples": 39000,
+            "last_archive": "",
+            "npu_runs": 0,
+            "npu_ms": 0.0,
+            "input_bytes": 0,
+            "output_bytes": 0,
+            "input_read_ms": 0.132,
+            "voice_read_ms": 0.0,
+            "pcm_ready_ms": 935.519,
+            "main_to_pcm_ms": 1789.619,
+            "write_ms": 0.0,
+            "neuron": []
+          }
+        }
+      ],
+      "logical_npu_input_bytes": [
+        0
+      ],
+      "logical_npu_output_bytes": [
+        0
+      ],
+      "quality_vs_same_phone_cpu": {
+        "test0": {
+          "id": "test0",
+          "split": "test",
+          "text": "Hello world.",
+          "phonemes": "həlˈoʊ wˈɜɹld.",
+          "voice": "af_heart",
+          "speed": 1.0,
+          "d": 65,
+          "tokens": 16,
+          "samples": 39000,
+          "audio_seconds": 1.625,
+          "peak_fs": 0.38350793719291687,
+          "rms_fs": 0.0665541455639805,
+          "outside_unit_interval": 0,
+          "pcm16_clamped": 0,
+          "pcm16_fullscale_counts": 0,
+          "finite": true,
+          "rel_l2": 0.0,
+          "snr_db": 280.0,
+          "max_abs": 0.0,
+          "cosine": 1.0
+        },
+        "test1": {
+          "id": "test1",
+          "split": "test",
+          "text": "Blue sky.",
+          "phonemes": "blˈu skˈaɪ.",
+          "voice": "am_adam",
+          "speed": 1.3,
+          "d": 51,
+          "tokens": 13,
+          "samples": 30600,
+          "audio_seconds": 1.275,
+          "peak_fs": 0.9457767009735107,
+          "rms_fs": 0.10762163292114639,
+          "outside_unit_interval": 0,
+          "pcm16_clamped": 0,
+          "pcm16_fullscale_counts": 0,
+          "finite": true,
+          "rel_l2": 0.0,
+          "snr_db": 280.0,
+          "max_abs": 0.0,
+          "cosine": 1.0000000000000002
+        },
+        "test2": {
+          "id": "test2",
+          "split": "test",
+          "text": "It's ready.",
+          "phonemes": "ɪts ɹˈɛdi.",
+          "voice": "af_bella",
+          "speed": 1.15,
+          "d": 55,
+          "tokens": 12,
+          "samples": 33000,
+          "audio_seconds": 1.375,
+          "peak_fs": 0.4677649140357971,
+          "rms_fs": 0.05989822780832582,
+          "outside_unit_interval": 0,
+          "pcm16_clamped": 0,
+          "pcm16_fullscale_counts": 0,
+          "finite": true,
+          "rel_l2": 0.0,
+          "snr_db": 280.0,
+          "max_abs": 0.0,
+          "cosine": 0.9999999999999999
+        },
+        "test3": {
+          "id": "test3",
+          "split": "test",
+          "text": "Hi.",
+          "phonemes": "hˈaɪ.",
+          "voice": "am_michael",
+          "speed": 1.7,
+          "d": 31,
+          "tokens": 7,
+          "samples": 18600,
+          "audio_seconds": 0.775,
+          "peak_fs": 0.5599781274795532,
+          "rms_fs": 0.049666086290517,
+          "outside_unit_interval": 0,
+          "pcm16_clamped": 0,
+          "pcm16_fullscale_counts": 0,
+          "finite": true,
+          "rel_l2": 0.0,
+          "snr_db": 280.0,
+          "max_abs": 0.0,
+          "cosine": 1.0000000000000002
+        },
+        "new0": {
+          "id": "new0",
+          "text": "Take care.",
+          "phonemes": "tˈeɪk kˈɛɹ.",
+          "speed": 1.25,
+          "voice": "af_nicole",
+          "d": 56,
+          "samples": 33600,
+          "tokens": 13,
+          "audio_seconds": 1.4,
+          "peak_fs": 0.5759084224700928,
+          "rms_fs": 0.07287588739658664,
+          "outside_unit_interval": 0,
+          "pcm16_clamped": 0,
+          "pcm16_fullscale_counts": 0,
+          "finite": true,
+          "rel_l2": 0.0,
+          "snr_db": 280.0,
+          "max_abs": 0.0,
+          "cosine": 1.0
+        },
+        "new1": {
+          "id": "new1",
+          "text": "Is that so?",
+          "phonemes": "ɪz ðæt sˈoʊ?",
+          "speed": 1.35,
+          "voice": "am_fenrir",
+          "d": 41,
+          "samples": 24600,
+          "tokens": 14,
+          "audio_seconds": 1.025,
+          "peak_fs": 0.7165088653564453,
+          "rms_fs": 0.09631683879964531,
+          "outside_unit_interval": 0,
+          "pcm16_clamped": 0,
+          "pcm16_fullscale_counts": 0,
+          "finite": true,
+          "rel_l2": 0.0,
+          "snr_db": 280.0,
+          "max_abs": 0.0,
+          "cosine": 1.0000000000000002
+        }
+      },
+      "archive_size_bytes": null
+    },
+    "float": {
+      "hot_ms": {
+        "n": 32,
+        "p50": 471.8855,
+        "p95": 488.44585,
+        "max": 493.305
+      },
+      "npu_sync_ms": {
+        "n": 32,
+        "p50": 337.334,
+        "p95": 352.0522,
+        "max": 355.365
+      },
+      "rtf": {
+        "n": 32,
+        "p50": 0.2903910769230769,
+        "p95": 0.3005820615384615,
+        "max": 0.3035723076923077
+      },
+      "process_memory_kib": {
+        "pss_kib": {
+          "n": 4,
+          "p50": 324658.0,
+          "p95": 324697.55,
+          "max": 324701.0
+        },
+        "vmhwm_kib": {
+          "n": 4,
+          "p50": 390296.0,
+          "p95": 390887.0,
+          "max": 390968.0
+        },
+        "rss_kib": {
+          "n": 4,
+          "p50": 355624.0,
+          "p95": 355781.2,
+          "max": 355792.0
+        }
+      },
+      "memory_observations": [
+        {
+          "pss_kib": 324701,
+          "vmhwm_kib": 390164,
+          "rss_kib": 355720
+        },
+        {
+          "pss_kib": 324638,
+          "vmhwm_kib": 390428,
+          "rss_kib": 355792
+        },
+        {
+          "pss_kib": 324512,
+          "vmhwm_kib": 389672,
+          "rss_kib": 355528
+        },
+        {
+          "pss_kib": 324678,
+          "vmhwm_kib": 390968,
+          "rss_kib": 355468
+        }
+      ],
+      "init_and_first_warmup": [
+        {
+          "batch": 1,
+          "init": {
+            "model": "bucket.onnx",
+            "init_ms": 877.611,
+            "env_ms": 21.877,
+            "main_to_session_ms": 899.575
+          },
+          "first_warmup": {
+            "job": 0,
+            "tokens": 16,
+            "iteration": -2,
+            "ms": 569.271,
+            "samples": 39000,
+            "last_archive": "bucket.dla",
+            "npu_runs": 1,
+            "npu_ms": 337.57,
+            "input_bytes": 989652,
+            "output_bytes": 686488,
+            "input_read_ms": 0.139,
+            "voice_read_ms": 0.0,
+            "pcm_ready_ms": 569.41,
+            "main_to_pcm_ms": 1469.036,
+            "write_ms": 0.0,
+            "neuron": [
+              {
+                "archive": "bucket.dla",
+                "model_created": true,
+                "library_opened": true,
+                "library_ms": 40.866,
+                "create_ms": 45.11,
+                "ports_ms": 0.005,
+                "input_bind_ms": 0.014,
+                "transfer_prep_ms": 0.0,
+                "sync_ms": 337.57
+              }
+            ]
+          }
+        },
+        {
+          "batch": 8,
+          "init": {
+            "model": "bucket.onnx",
+            "init_ms": 862.475,
+            "env_ms": 20.463,
+            "main_to_session_ms": 883.038
+          },
+          "first_warmup": {
+            "job": 0,
+            "tokens": 16,
+            "iteration": -2,
+            "ms": 573.932,
+            "samples": 39000,
+            "last_archive": "bucket.dla",
+            "npu_runs": 1,
+            "npu_ms": 353.043,
+            "input_bytes": 989652,
+            "output_bytes": 686488,
+            "input_read_ms": 0.147,
+            "voice_read_ms": 0.0,
+            "pcm_ready_ms": 574.079,
+            "main_to_pcm_ms": 1457.159,
+            "write_ms": 0.0,
+            "neuron": [
+              {
+                "archive": "bucket.dla",
+                "model_created": true,
+                "library_opened": true,
+                "library_ms": 21.142,
+                "create_ms": 54.121,
+                "ports_ms": 0.005,
+                "input_bind_ms": 0.014,
+                "transfer_prep_ms": 0.0,
+                "sync_ms": 353.043
+              }
+            ]
+          }
+        },
+        {
+          "batch": 13,
+          "init": {
+            "model": "bucket.onnx",
+            "init_ms": 886.257,
+            "env_ms": 26.958,
+            "main_to_session_ms": 913.297
+          },
+          "first_warmup": {
+            "job": 0,
+            "tokens": 16,
+            "iteration": -2,
+            "ms": 583.761,
+            "samples": 39000,
+            "last_archive": "bucket.dla",
+            "npu_runs": 1,
+            "npu_ms": 342.647,
+            "input_bytes": 989652,
+            "output_bytes": 686488,
+            "input_read_ms": 0.139,
+            "voice_read_ms": 0.0,
+            "pcm_ready_ms": 583.901,
+            "main_to_pcm_ms": 1497.265,
+            "write_ms": 0.0,
+            "neuron": [
+              {
+                "archive": "bucket.dla",
+                "model_created": true,
+                "library_opened": true,
+                "library_ms": 19.52,
+                "create_ms": 73.258,
+                "ports_ms": 0.004,
+                "input_bind_ms": 0.012,
+                "transfer_prep_ms": 0.0,
+                "sync_ms": 342.647
+              }
+            ]
+          }
+        },
+        {
+          "batch": 16,
+          "init": {
+            "model": "bucket.onnx",
+            "init_ms": 863.309,
+            "env_ms": 21.764,
+            "main_to_session_ms": 885.148
+          },
+          "first_warmup": {
+            "job": 0,
+            "tokens": 16,
+            "iteration": -2,
+            "ms": 566.062,
+            "samples": 39000,
+            "last_archive": "bucket.dla",
+            "npu_runs": 1,
+            "npu_ms": 347.935,
+            "input_bytes": 989652,
+            "output_bytes": 686488,
+            "input_read_ms": 0.129,
+            "voice_read_ms": 0.0,
+            "pcm_ready_ms": 566.191,
+            "main_to_pcm_ms": 1451.42,
+            "write_ms": 0.0,
+            "neuron": [
+              {
+                "archive": "bucket.dla",
+                "model_created": true,
+                "library_opened": true,
+                "library_ms": 19.677,
+                "create_ms": 54.786,
+                "ports_ms": 0.008,
+                "input_bind_ms": 0.016,
+                "transfer_prep_ms": 0.0,
+                "sync_ms": 347.935
+              }
+            ]
+          }
+        }
+      ],
+      "logical_npu_input_bytes": [
+        989652
+      ],
+      "logical_npu_output_bytes": [
+        686488
+      ],
+      "quality_vs_same_phone_cpu": {
+        "test0": {
+          "id": "test0",
+          "split": "test",
+          "text": "Hello world.",
+          "phonemes": "həlˈoʊ wˈɜɹld.",
+          "voice": "af_heart",
+          "speed": 1.0,
+          "d": 65,
+          "tokens": 16,
+          "samples": 39000,
+          "audio_seconds": 1.625,
+          "peak_fs": 0.38258999586105347,
+          "rms_fs": 0.06646973279040505,
+          "outside_unit_interval": 0,
+          "pcm16_clamped": 0,
+          "pcm16_fullscale_counts": 0,
+          "finite": true,
+          "rel_l2": 0.006783677365151395,
+          "snr_db": 43.3706963101519,
+          "max_abs": 0.004263877868652344,
+          "cosine": 0.9999777669952963
+        },
+        "test1": {
+          "id": "test1",
+          "split": "test",
+          "text": "Blue sky.",
+          "phonemes": "blˈu skˈaɪ.",
+          "voice": "am_adam",
+          "speed": 1.3,
+          "d": 51,
+          "tokens": 13,
+          "samples": 30600,
+          "audio_seconds": 1.275,
+          "peak_fs": 0.9448988437652588,
+          "rms_fs": 0.10747599824931166,
+          "outside_unit_interval": 0,
+          "pcm16_clamped": 0,
+          "pcm16_fullscale_counts": 0,
+          "finite": true,
+          "rel_l2": 0.008992202767684457,
+          "snr_db": 40.9226781727476,
+          "max_abs": 0.014786981046199799,
+          "cosine": 0.9999604321898121
+        },
+        "test2": {
+          "id": "test2",
+          "split": "test",
+          "text": "It's ready.",
+          "phonemes": "ɪts ɹˈɛdi.",
+          "voice": "af_bella",
+          "speed": 1.15,
+          "d": 55,
+          "tokens": 12,
+          "samples": 33000,
+          "audio_seconds": 1.375,
+          "peak_fs": 0.4689781963825226,
+          "rms_fs": 0.05985558350156801,
+          "outside_unit_interval": 0,
+          "pcm16_clamped": 0,
+          "pcm16_fullscale_counts": 0,
+          "finite": true,
+          "rel_l2": 0.007043397055165225,
+          "snr_db": 43.04435657147822,
+          "max_abs": 0.006685130298137665,
+          "cosine": 0.9999754312209062
+        },
+        "test3": {
+          "id": "test3",
+          "split": "test",
+          "text": "Hi.",
+          "phonemes": "hˈaɪ.",
+          "voice": "am_michael",
+          "speed": 1.7,
+          "d": 31,
+          "tokens": 7,
+          "samples": 18600,
+          "audio_seconds": 0.775,
+          "peak_fs": 0.55824875831604,
+          "rms_fs": 0.04962762917386026,
+          "outside_unit_interval": 0,
+          "pcm16_clamped": 0,
+          "pcm16_fullscale_counts": 0,
+          "finite": true,
+          "rel_l2": 0.00877381697731665,
+          "snr_db": 41.13622858524212,
+          "max_abs": 0.007123775780200958,
+          "cosine": 0.9999617802543914
+        },
+        "new0": {
+          "id": "new0",
+          "text": "Take care.",
+          "phonemes": "tˈeɪk kˈɛɹ.",
+          "speed": 1.25,
+          "voice": "af_nicole",
+          "d": 56,
+          "samples": 33600,
+          "tokens": 13,
+          "audio_seconds": 1.4,
+          "peak_fs": 0.5748982429504395,
+          "rms_fs": 0.07280006069548277,
+          "outside_unit_interval": 0,
+          "pcm16_clamped": 0,
+          "pcm16_fullscale_counts": 0,
+          "finite": true,
+          "rel_l2": 0.005148471110211963,
+          "snr_db": 45.76643439773001,
+          "max_abs": 0.004074752330780029,
+          "cosine": 0.9999872746927522
+        },
+        "new1": {
+          "id": "new1",
+          "text": "Is that so?",
+          "phonemes": "ɪz ðæt sˈoʊ?",
+          "speed": 1.35,
+          "voice": "am_fenrir",
+          "d": 41,
+          "samples": 24600,
+          "tokens": 14,
+          "audio_seconds": 1.025,
+          "peak_fs": 0.7130720615386963,
+          "rms_fs": 0.09617752376148092,
+          "outside_unit_interval": 0,
+          "pcm16_clamped": 0,
+          "pcm16_fullscale_counts": 0,
+          "finite": true,
+          "rel_l2": 0.009128369943689102,
+          "snr_db": 40.79213535328864,
+          "max_abs": 0.013681985437870026,
+          "cosine": 0.9999593236677997
+        }
+      },
+      "archive_size_bytes": 40828791
+    },
+    "strict": {
+      "hot_ms": {
+        "n": 32,
+        "p50": 303.91949999999997,
+        "p95": 309.5596,
+        "max": 314.644
+      },
+      "npu_sync_ms": {
+        "n": 32,
+        "p50": 165.96550000000002,
+        "p95": 170.87335000000002,
+        "max": 174.626
+      },
+      "rtf": {
+        "n": 32,
+        "p50": 0.1870273846153846,
+        "p95": 0.19049821538461537,
+        "max": 0.1936270769230769
+      },
+      "process_memory_kib": {
+        "pss_kib": {
+          "n": 4,
+          "p50": 325106.0,
+          "p95": 325396.7,
+          "max": 325442.0
+        },
+        "vmhwm_kib": {
+          "n": 4,
+          "p50": 373248.0,
+          "p95": 375014.8,
+          "max": 375028.0
+        },
+        "rss_kib": {
+          "n": 4,
+          "p50": 356424.0,
+          "p95": 356575.2,
+          "max": 356580.0
+        }
+      },
+      "memory_observations": [
+        {
+          "pss_kib": 325140,
+          "vmhwm_kib": 371316,
+          "rss_kib": 356120
+        },
+        {
+          "pss_kib": 325442,
+          "vmhwm_kib": 374940,
+          "rss_kib": 356548
+        },
+        {
+          "pss_kib": 325072,
+          "vmhwm_kib": 371556,
+          "rss_kib": 356580
+        },
+        {
+          "pss_kib": 325039,
+          "vmhwm_kib": 375028,
+          "rss_kib": 356300
+        }
+      ],
+      "init_and_first_warmup": [
+        {
+          "batch": 2,
+          "init": {
+            "model": "bucket.onnx",
+            "init_ms": 935.25,
+            "env_ms": 21.543,
+            "main_to_session_ms": 956.872
+          },
+          "first_warmup": {
+            "job": 0,
+            "tokens": 16,
+            "iteration": -2,
+            "ms": 381.355,
+            "samples": 39000,
+            "last_archive": "bucket.dla",
+            "npu_runs": 1,
+            "npu_ms": 167.503,
+            "input_bytes": 247413,
+            "output_bytes": 171622,
+            "input_read_ms": 0.135,
+            "voice_read_ms": 0.0,
+            "pcm_ready_ms": 381.489,
+            "main_to_pcm_ms": 1338.431,
+            "write_ms": 0.0,
+            "neuron": [
+              {
+                "archive": "bucket.dla",
+                "model_created": true,
+                "library_opened": true,
+                "library_ms": 21.126,
+                "create_ms": 49.289,
+                "ports_ms": 0.024,
+                "input_bind_ms": 0.011,
+                "transfer_prep_ms": 0.0,
+                "sync_ms": 167.503
+              }
+            ]
+          }
+        },
+        {
+          "batch": 7,
+          "init": {
+            "model": "bucket.onnx",
+            "init_ms": 925.857,
+            "env_ms": 19.543,
+            "main_to_session_ms": 945.484
+          },
+          "first_warmup": {
+            "job": 0,
+            "tokens": 16,
+            "iteration": -2,
+            "ms": 383.758,
+            "samples": 39000,
+            "last_archive": "bucket.dla",
+            "npu_runs": 1,
+            "npu_ms": 175.522,
+            "input_bytes": 247413,
+            "output_bytes": 171622,
+            "input_read_ms": 0.136,
+            "voice_read_ms": 0.0,
+            "pcm_ready_ms": 383.895,
+            "main_to_pcm_ms": 1329.44,
+            "write_ms": 0.0,
+            "neuron": [
+              {
+                "archive": "bucket.dla",
+                "model_created": true,
+                "library_opened": true,
+                "library_ms": 17.7,
+                "create_ms": 45.849,
+                "ports_ms": 0.008,
+                "input_bind_ms": 0.011,
+                "transfer_prep_ms": 0.0,
+                "sync_ms": 175.522
+              }
+            ]
+          }
+        },
+        {
+          "batch": 10,
+          "init": {
+            "model": "bucket.onnx",
+            "init_ms": 937.975,
+            "env_ms": 28.979,
+            "main_to_session_ms": 967.043
+          },
+          "first_warmup": {
+            "job": 0,
+            "tokens": 16,
+            "iteration": -2,
+            "ms": 394.303,
+            "samples": 39000,
+            "last_archive": "bucket.dla",
+            "npu_runs": 1,
+            "npu_ms": 169.65,
+            "input_bytes": 247413,
+            "output_bytes": 171622,
+            "input_read_ms": 0.143,
+            "voice_read_ms": 0.0,
+            "pcm_ready_ms": 394.446,
+            "main_to_pcm_ms": 1361.552,
+            "write_ms": 0.0,
+            "neuron": [
+              {
+                "archive": "bucket.dla",
+                "model_created": true,
+                "library_opened": true,
+                "library_ms": 22.115,
+                "create_ms": 49.989,
+                "ports_ms": 0.004,
+                "input_bind_ms": 0.011,
+                "transfer_prep_ms": 0.0,
+                "sync_ms": 169.65
+              }
+            ]
+          }
+        },
+        {
+          "batch": 19,
+          "init": {
+            "model": "bucket.onnx",
+            "init_ms": 938.918,
+            "env_ms": 25.243,
+            "main_to_session_ms": 964.251
+          },
+          "first_warmup": {
+            "job": 0,
+            "tokens": 16,
+            "iteration": -2,
+            "ms": 385.278,
+            "samples": 39000,
+            "last_archive": "bucket.dla",
+            "npu_runs": 1,
+            "npu_ms": 171.184,
+            "input_bytes": 247413,
+            "output_bytes": 171622,
+            "input_read_ms": 0.135,
+            "voice_read_ms": 0.0,
+            "pcm_ready_ms": 385.413,
+            "main_to_pcm_ms": 1349.735,
+            "write_ms": 0.0,
+            "neuron": [
+              {
+                "archive": "bucket.dla",
+                "model_created": true,
+                "library_opened": true,
+                "library_ms": 32.0,
+                "create_ms": 39.89,
+                "ports_ms": 0.004,
+                "input_bind_ms": 0.011,
+                "transfer_prep_ms": 0.0,
+                "sync_ms": 171.184
+              }
+            ]
+          }
+        }
+      ],
+      "logical_npu_input_bytes": [
+        247413
+      ],
+      "logical_npu_output_bytes": [
+        171622
+      ],
+      "quality_vs_same_phone_cpu": {
+        "test0": {
+          "id": "test0",
+          "split": "test",
+          "text": "Hello world.",
+          "phonemes": "həlˈoʊ wˈɜɹld.",
+          "voice": "af_heart",
+          "speed": 1.0,
+          "d": 65,
+          "tokens": 16,
+          "samples": 39000,
+          "audio_seconds": 1.625,
+          "peak_fs": 1.6534268856048584,
+          "rms_fs": 0.11926042682439372,
+          "outside_unit_interval": 28,
+          "pcm16_clamped": 28,
+          "pcm16_fullscale_counts": 28,
+          "finite": true,
+          "rel_l2": 2.0182826100803797,
+          "snr_db": -6.099639565123703,
+          "max_abs": 1.672956183552742,
+          "cosine": 0.03838080224863047
+        },
+        "test1": {
+          "id": "test1",
+          "split": "test",
+          "text": "Blue sky.",
+          "phonemes": "blˈu skˈaɪ.",
+          "voice": "am_adam",
+          "speed": 1.3,
+          "d": 51,
+          "tokens": 13,
+          "samples": 30600,
+          "audio_seconds": 1.275,
+          "peak_fs": 3.806696653366089,
+          "rms_fs": 0.32202126710253887,
+          "outside_unit_interval": 636,
+          "pcm16_clamped": 636,
+          "pcm16_fullscale_counts": 636,
+          "finite": true,
+          "rel_l2": 3.0536318956974435,
+          "snr_db": -9.696333664869131,
+          "max_abs": 3.984311491250992,
+          "cosine": 0.1050011118721353
+        },
+        "test2": {
+          "id": "test2",
+          "split": "test",
+          "text": "It's ready.",
+          "phonemes": "ɪts ɹˈɛdi.",
+          "voice": "af_bella",
+          "speed": 1.15,
+          "d": 55,
+          "tokens": 12,
+          "samples": 33000,
+          "audio_seconds": 1.375,
+          "peak_fs": 1.537813663482666,
+          "rms_fs": 0.12330507399558678,
+          "outside_unit_interval": 18,
+          "pcm16_clamped": 18,
+          "pcm16_fullscale_counts": 18,
+          "finite": true,
+          "rel_l2": 2.19105019491256,
+          "snr_db": -6.8130465391085915,
+          "max_abs": 1.5012144148349762,
+          "cosine": 0.10614995051970606
+        },
+        "test3": {
+          "id": "test3",
+          "split": "test",
+          "text": "Hi.",
+          "phonemes": "hˈaɪ.",
+          "voice": "am_michael",
+          "speed": 1.7,
+          "d": 31,
+          "tokens": 7,
+          "samples": 18600,
+          "audio_seconds": 0.775,
+          "peak_fs": 1.4324640035629272,
+          "rms_fs": 0.13477597160914404,
+          "outside_unit_interval": 16,
+          "pcm16_clamped": 16,
+          "pcm16_fullscale_counts": 16,
+          "finite": true,
+          "rel_l2": 2.895124160435282,
+          "snr_db": -9.233343872741585,
+          "max_abs": 1.36472949385643,
+          "cosine": -0.0032966158090565207
+        },
+        "new0": {
+          "id": "new0",
+          "text": "Take care.",
+          "phonemes": "tˈeɪk kˈɛɹ.",
+          "speed": 1.25,
+          "voice": "af_nicole",
+          "d": 56,
+          "samples": 33600,
+          "tokens": 13,
+          "audio_seconds": 1.4,
+          "peak_fs": 1.844791054725647,
+          "rms_fs": 0.14580925301744802,
+          "outside_unit_interval": 63,
+          "pcm16_clamped": 63,
+          "pcm16_fullscale_counts": 63,
+          "finite": true,
+          "rel_l2": 2.1344268651166467,
+          "snr_db": -6.585625570989303,
+          "max_abs": 2.015863299369812,
+          "cosine": 0.11180026955704946
+        },
+        "new1": {
+          "id": "new1",
+          "text": "Is that so?",
+          "phonemes": "ɪz ðæt sˈoʊ?",
+          "speed": 1.35,
+          "voice": "am_fenrir",
+          "d": 41,
+          "samples": 24600,
+          "tokens": 14,
+          "audio_seconds": 1.025,
+          "peak_fs": 1.794250249862671,
+          "rms_fs": 0.20375406399777934,
+          "outside_unit_interval": 98,
+          "pcm16_clamped": 98,
+          "pcm16_fullscale_counts": 98,
+          "finite": true,
+          "rel_l2": 2.29010678681852,
+          "snr_db": -7.197114676009438,
+          "max_abs": 1.8149441927671432,
+          "cosine": 0.054495639137203504
+        }
+      },
+      "archive_size_bytes": 21845367
+    },
+    "strict_recal": {
+      "hot_ms": {
+        "n": 32,
+        "p50": 302.9995,
+        "p95": 311.4499,
+        "max": 315.459
+      },
+      "npu_sync_ms": {
+        "n": 32,
+        "p50": 164.3185,
+        "p95": 171.01475,
+        "max": 179.146
+      },
+      "rtf": {
+        "n": 32,
+        "p50": 0.18646123076923077,
+        "p95": 0.19166147692307692,
+        "max": 0.19412861538461537
+      },
+      "process_memory_kib": {
+        "pss_kib": {
+          "n": 4,
+          "p50": 325083.5,
+          "p95": 325461.35,
+          "max": 325520.0
+        },
+        "vmhwm_kib": {
+          "n": 4,
+          "p50": 372200.0,
+          "p95": 374465.0,
+          "max": 374744.0
+        },
+        "rss_kib": {
+          "n": 4,
+          "p50": 356048.0,
+          "p95": 356461.4,
+          "max": 356468.0
+        }
+      },
+      "memory_observations": [
+        {
+          "pss_kib": 325038,
+          "vmhwm_kib": 371516,
+          "rss_kib": 355672
+        },
+        {
+          "pss_kib": 324756,
+          "vmhwm_kib": 371344,
+          "rss_kib": 355616
+        },
+        {
+          "pss_kib": 325520,
+          "vmhwm_kib": 374744,
+          "rss_kib": 356424
+        },
+        {
+          "pss_kib": 325129,
+          "vmhwm_kib": 372884,
+          "rss_kib": 356468
+        }
+      ],
+      "init_and_first_warmup": [
+        {
+          "batch": 3,
+          "init": {
+            "model": "bucket.onnx",
+            "init_ms": 927.793,
+            "env_ms": 21.892,
+            "main_to_session_ms": 949.77
+          },
+          "first_warmup": {
+            "job": 0,
+            "tokens": 16,
+            "iteration": -2,
+            "ms": 373.681,
+            "samples": 39000,
+            "last_archive": "bucket.dla",
+            "npu_runs": 1,
+            "npu_ms": 171.094,
+            "input_bytes": 247413,
+            "output_bytes": 171622,
+            "input_read_ms": 0.129,
+            "voice_read_ms": 0.0,
+            "pcm_ready_ms": 373.81,
+            "main_to_pcm_ms": 1323.639,
+            "write_ms": 0.0,
+            "neuron": [
+              {
+                "archive": "bucket.dla",
+                "model_created": true,
+                "library_opened": true,
+                "library_ms": 18.653,
+                "create_ms": 43.33,
+                "ports_ms": 0.004,
+                "input_bind_ms": 0.012,
+                "transfer_prep_ms": 0.0,
+                "sync_ms": 171.094
+              }
+            ]
+          }
+        },
+        {
+          "batch": 6,
+          "init": {
+            "model": "bucket.onnx",
+            "init_ms": 915.452,
+            "env_ms": 26.622,
+            "main_to_session_ms": 942.153
+          },
+          "first_warmup": {
+            "job": 0,
+            "tokens": 16,
+            "iteration": -2,
+            "ms": 376.695,
+            "samples": 39000,
+            "last_archive": "bucket.dla",
+            "npu_runs": 1,
+            "npu_ms": 166.822,
+            "input_bytes": 247413,
+            "output_bytes": 171622,
+            "input_read_ms": 0.136,
+            "voice_read_ms": 0.0,
+            "pcm_ready_ms": 376.832,
+            "main_to_pcm_ms": 1319.056,
+            "write_ms": 0.0,
+            "neuron": [
+              {
+                "archive": "bucket.dla",
+                "model_created": true,
+                "library_opened": true,
+                "library_ms": 18.345,
+                "create_ms": 46.026,
+                "ports_ms": 0.005,
+                "input_bind_ms": 0.011,
+                "transfer_prep_ms": 0.0,
+                "sync_ms": 166.822
+              }
+            ]
+          }
+        },
+        {
+          "batch": 14,
+          "init": {
+            "model": "bucket.onnx",
+            "init_ms": 927.043,
+            "env_ms": 19.941,
+            "main_to_session_ms": 947.065
+          },
+          "first_warmup": {
+            "job": 0,
+            "tokens": 16,
+            "iteration": -2,
+            "ms": 402.09,
+            "samples": 39000,
+            "last_archive": "bucket.dla",
+            "npu_runs": 1,
+            "npu_ms": 172.801,
+            "input_bytes": 247413,
+            "output_bytes": 171622,
+            "input_read_ms": 0.139,
+            "voice_read_ms": 0.0,
+            "pcm_ready_ms": 402.229,
+            "main_to_pcm_ms": 1349.368,
+            "write_ms": 0.0,
+            "neuron": [
+              {
+                "archive": "bucket.dla",
+                "model_created": true,
+                "library_opened": true,
+                "library_ms": 19.242,
+                "create_ms": 56.878,
+                "ports_ms": 0.004,
+                "input_bind_ms": 0.011,
+                "transfer_prep_ms": 0.0,
+                "sync_ms": 172.801
+              }
+            ]
+          }
+        },
+        {
+          "batch": 15,
+          "init": {
+            "model": "bucket.onnx",
+            "init_ms": 934.335,
+            "env_ms": 21.891,
+            "main_to_session_ms": 956.306
+          },
+          "first_warmup": {
+            "job": 0,
+            "tokens": 16,
+            "iteration": -2,
+            "ms": 369.593,
+            "samples": 39000,
+            "last_archive": "bucket.dla",
+            "npu_runs": 1,
+            "npu_ms": 165.52,
+            "input_bytes": 247413,
+            "output_bytes": 171622,
+            "input_read_ms": 0.134,
+            "voice_read_ms": 0.0,
+            "pcm_ready_ms": 369.727,
+            "main_to_pcm_ms": 1326.154,
+            "write_ms": 0.0,
+            "neuron": [
+              {
+                "archive": "bucket.dla",
+                "model_created": true,
+                "library_opened": true,
+                "library_ms": 18.037,
+                "create_ms": 38.625,
+                "ports_ms": 0.005,
+                "input_bind_ms": 0.014,
+                "transfer_prep_ms": 0.0,
+                "sync_ms": 165.52
+              }
+            ]
+          }
+        }
+      ],
+      "logical_npu_input_bytes": [
+        247413
+      ],
+      "logical_npu_output_bytes": [
+        171622
+      ],
+      "quality_vs_same_phone_cpu": {
+        "test0": {
+          "id": "test0",
+          "split": "test",
+          "text": "Hello world.",
+          "phonemes": "həlˈoʊ wˈɜɹld.",
+          "voice": "af_heart",
+          "speed": 1.0,
+          "d": 65,
+          "tokens": 16,
+          "samples": 39000,
+          "audio_seconds": 1.625,
+          "peak_fs": 2.0521533489227295,
+          "rms_fs": 0.13288554554928164,
+          "outside_unit_interval": 56,
+          "pcm16_clamped": 56,
+          "pcm16_fullscale_counts": 56,
+          "finite": true,
+          "rel_l2": 2.190916803611384,
+          "snr_db": -6.812517725394825,
+          "max_abs": 1.9826158583164215,
+          "cosine": 0.04670501464674488
+        },
+        "test1": {
+          "id": "test1",
+          "split": "test",
+          "text": "Blue sky.",
+          "phonemes": "blˈu skˈaɪ.",
+          "voice": "am_adam",
+          "speed": 1.3,
+          "d": 51,
+          "tokens": 13,
+          "samples": 30600,
+          "audio_seconds": 1.275,
+          "peak_fs": 4.136441230773926,
+          "rms_fs": 0.31050915347266017,
+          "outside_unit_interval": 575,
+          "pcm16_clamped": 575,
+          "pcm16_fullscale_counts": 575,
+          "finite": true,
+          "rel_l2": 2.981042244802154,
+          "snr_db": -9.487362610585304,
+          "max_abs": 4.221964977681637,
+          "cosine": 0.07585702153724884
+        },
+        "test2": {
+          "id": "test2",
+          "split": "test",
+          "text": "It's ready.",
+          "phonemes": "ɪts ɹˈɛdi.",
+          "voice": "af_bella",
+          "speed": 1.15,
+          "d": 55,
+          "tokens": 12,
+          "samples": 33000,
+          "audio_seconds": 1.375,
+          "peak_fs": 1.7135248184204102,
+          "rms_fs": 0.12296022648815551,
+          "outside_unit_interval": 22,
+          "pcm16_clamped": 22,
+          "pcm16_fullscale_counts": 22,
+          "finite": true,
+          "rel_l2": 2.185193111448606,
+          "snr_db": -6.789796455699752,
+          "max_abs": 1.650935173034668,
+          "cosine": 0.10692548314456958
+        },
+        "test3": {
+          "id": "test3",
+          "split": "test",
+          "text": "Hi.",
+          "phonemes": "hˈaɪ.",
+          "voice": "am_michael",
+          "speed": 1.7,
+          "d": 31,
+          "tokens": 7,
+          "samples": 18600,
+          "audio_seconds": 0.775,
+          "peak_fs": 1.3231960535049438,
+          "rms_fs": 0.12096869160580652,
+          "outside_unit_interval": 5,
+          "pcm16_clamped": 5,
+          "pcm16_fullscale_counts": 5,
+          "finite": true,
+          "rel_l2": 2.644094757834007,
+          "snr_db": -8.445540302709345,
+          "max_abs": 1.253294438123703,
+          "cosine": -0.012090526160878629
+        },
+        "new0": {
+          "id": "new0",
+          "text": "Take care.",
+          "phonemes": "tˈeɪk kˈɛɹ.",
+          "speed": 1.25,
+          "voice": "af_nicole",
+          "d": 56,
+          "samples": 33600,
+          "tokens": 13,
+          "audio_seconds": 1.4,
+          "peak_fs": 1.7854640483856201,
+          "rms_fs": 0.15607053369744536,
+          "outside_unit_interval": 50,
+          "pcm16_clamped": 50,
+          "pcm16_fullscale_counts": 50,
+          "finite": true,
+          "rel_l2": 2.309824593753052,
+          "snr_db": -7.271580023318949,
+          "max_abs": 2.0444836914539337,
+          "cosine": 0.05863238335918348
+        },
+        "new1": {
+          "id": "new1",
+          "text": "Is that so?",
+          "phonemes": "ɪz ðæt sˈoʊ?",
+          "speed": 1.35,
+          "voice": "am_fenrir",
+          "d": 41,
+          "samples": 24600,
+          "tokens": 14,
+          "audio_seconds": 1.025,
+          "peak_fs": 1.6660659313201904,
+          "rms_fs": 0.18176831570442223,
+          "outside_unit_interval": 44,
+          "pcm16_clamped": 44,
+          "pcm16_fullscale_counts": 44,
+          "finite": true,
+          "rel_l2": 2.0663995076185673,
+          "snr_db": -6.304285793632697,
+          "max_abs": 1.5990033894777298,
+          "cosine": 0.07722710978908254
+        }
+      },
+      "archive_size_bytes": 21843603
+    },
+    "mixed": {
+      "hot_ms": {
+        "n": 32,
+        "p50": 472.5185,
+        "p95": 494.9409,
+        "max": 499.643
+      },
+      "npu_sync_ms": {
+        "n": 32,
+        "p50": 338.1495,
+        "p95": 355.93915,
+        "max": 361.551
+      },
+      "rtf": {
+        "n": 32,
+        "p50": 0.2907806153846154,
+        "p95": 0.3045790153846154,
+        "max": 0.30747261538461534
+      },
+      "process_memory_kib": {
+        "pss_kib": {
+          "n": 4,
+          "p50": 324773.5,
+          "p95": 324809.6,
+          "max": 324812.0
+        },
+        "vmhwm_kib": {
+          "n": 4,
+          "p50": 389930.0,
+          "p95": 390332.4,
+          "max": 390360.0
+        },
+        "rss_kib": {
+          "n": 4,
+          "p50": 355672.0,
+          "p95": 355735.2,
+          "max": 355740.0
+        }
+      },
+      "memory_observations": [
+        {
+          "pss_kib": 324812,
+          "vmhwm_kib": 390176,
+          "rss_kib": 355708
+        },
+        {
+          "pss_kib": 324796,
+          "vmhwm_kib": 389684,
+          "rss_kib": 355740
+        },
+        {
+          "pss_kib": 324270,
+          "vmhwm_kib": 389516,
+          "rss_kib": 355260
+        },
+        {
+          "pss_kib": 324751,
+          "vmhwm_kib": 390360,
+          "rss_kib": 355636
+        }
+      ],
+      "init_and_first_warmup": [
+        {
+          "batch": 4,
+          "init": {
+            "model": "bucket.onnx",
+            "init_ms": 869.908,
+            "env_ms": 21.563,
+            "main_to_session_ms": 891.547
+          },
+          "first_warmup": {
+            "job": 0,
+            "tokens": 16,
+            "iteration": -2,
+            "ms": 550.314,
+            "samples": 39000,
+            "last_archive": "bucket.dla",
+            "npu_runs": 1,
+            "npu_ms": 341.726,
+            "input_bytes": 989652,
+            "output_bytes": 686488,
+            "input_read_ms": 0.132,
+            "voice_read_ms": 0.0,
+            "pcm_ready_ms": 550.446,
+            "main_to_pcm_ms": 1442.067,
+            "write_ms": 0.0,
+            "neuron": [
+              {
+                "archive": "bucket.dla",
+                "model_created": true,
+                "library_opened": true,
+                "library_ms": 18.05,
+                "create_ms": 47.414,
+                "ports_ms": 0.005,
+                "input_bind_ms": 0.012,
+                "transfer_prep_ms": 0.0,
+                "sync_ms": 341.726
+              }
+            ]
+          }
+        },
+        {
+          "batch": 5,
+          "init": {
+            "model": "bucket.onnx",
+            "init_ms": 861.346,
+            "env_ms": 25.73,
+            "main_to_session_ms": 887.16
+          },
+          "first_warmup": {
+            "job": 0,
+            "tokens": 16,
+            "iteration": -2,
+            "ms": 557.62,
+            "samples": 39000,
+            "last_archive": "bucket.dla",
+            "npu_runs": 1,
+            "npu_ms": 334.771,
+            "input_bytes": 989652,
+            "output_bytes": 686488,
+            "input_read_ms": 0.142,
+            "voice_read_ms": 0.0,
+            "pcm_ready_ms": 557.762,
+            "main_to_pcm_ms": 1444.993,
+            "write_ms": 0.0,
+            "neuron": [
+              {
+                "archive": "bucket.dla",
+                "model_created": true,
+                "library_opened": true,
+                "library_ms": 31.096,
+                "create_ms": 50.614,
+                "ports_ms": 0.007,
+                "input_bind_ms": 0.013,
+                "transfer_prep_ms": 0.0,
+                "sync_ms": 334.771
+              }
+            ]
+          }
+        },
+        {
+          "batch": 11,
+          "init": {
+            "model": "bucket.onnx",
+            "init_ms": 868.272,
+            "env_ms": 20.396,
+            "main_to_session_ms": 888.757
+          },
+          "first_warmup": {
+            "job": 0,
+            "tokens": 16,
+            "iteration": -2,
+            "ms": 576.816,
+            "samples": 39000,
+            "last_archive": "bucket.dla",
+            "npu_runs": 1,
+            "npu_ms": 338.35,
+            "input_bytes": 989652,
+            "output_bytes": 686488,
+            "input_read_ms": 0.133,
+            "voice_read_ms": 0.0,
+            "pcm_ready_ms": 576.949,
+            "main_to_pcm_ms": 1465.787,
+            "write_ms": 0.0,
+            "neuron": [
+              {
+                "archive": "bucket.dla",
+                "model_created": true,
+                "library_opened": true,
+                "library_ms": 33.519,
+                "create_ms": 61.366,
+                "ports_ms": 0.004,
+                "input_bind_ms": 0.014,
+                "transfer_prep_ms": 0.0,
+                "sync_ms": 338.35
+              }
+            ]
+          }
+        },
+        {
+          "batch": 18,
+          "init": {
+            "model": "bucket.onnx",
+            "init_ms": 891.948,
+            "env_ms": 19.214,
+            "main_to_session_ms": 911.243
+          },
+          "first_warmup": {
+            "job": 0,
+            "tokens": 16,
+            "iteration": -2,
+            "ms": 565.405,
+            "samples": 39000,
+            "last_archive": "bucket.dla",
+            "npu_runs": 1,
+            "npu_ms": 331.234,
+            "input_bytes": 989652,
+            "output_bytes": 686488,
+            "input_read_ms": 0.138,
+            "voice_read_ms": 0.0,
+            "pcm_ready_ms": 565.543,
+            "main_to_pcm_ms": 1476.841,
+            "write_ms": 0.0,
+            "neuron": [
+              {
+                "archive": "bucket.dla",
+                "model_created": true,
+                "library_opened": true,
+                "library_ms": 45.447,
+                "create_ms": 41.037,
+                "ports_ms": 0.005,
+                "input_bind_ms": 0.017,
+                "transfer_prep_ms": 0.0,
+                "sync_ms": 331.234
+              }
+            ]
+          }
+        }
+      ],
+      "logical_npu_input_bytes": [
+        989652
+      ],
+      "logical_npu_output_bytes": [
+        686488
+      ],
+      "quality_vs_same_phone_cpu": {
+        "test0": {
+          "id": "test0",
+          "split": "test",
+          "text": "Hello world.",
+          "phonemes": "həlˈoʊ wˈɜɹld.",
+          "voice": "af_heart",
+          "speed": 1.0,
+          "d": 65,
+          "tokens": 16,
+          "samples": 39000,
+          "audio_seconds": 1.625,
+          "peak_fs": 0.38417723774909973,
+          "rms_fs": 0.06648163412022072,
+          "outside_unit_interval": 0,
+          "pcm16_clamped": 0,
+          "pcm16_fullscale_counts": 0,
+          "finite": true,
+          "rel_l2": 0.006964990329479261,
+          "snr_db": 43.141589644690406,
+          "max_abs": 0.006687626242637634,
+          "cosine": 0.9999763121633266
+        },
+        "test1": {
+          "id": "test1",
+          "split": "test",
+          "text": "Blue sky.",
+          "phonemes": "blˈu skˈaɪ.",
+          "voice": "am_adam",
+          "speed": 1.3,
+          "d": 51,
+          "tokens": 13,
+          "samples": 30600,
+          "audio_seconds": 1.275,
+          "peak_fs": 0.9425650835037231,
+          "rms_fs": 0.10745575864387467,
+          "outside_unit_interval": 0,
+          "pcm16_clamped": 0,
+          "pcm16_fullscale_counts": 0,
+          "finite": true,
+          "rel_l2": 0.017944335944615884,
+          "snr_db": 34.92145217422717,
+          "max_abs": 0.04523595795035362,
+          "cosine": 0.9998399414705839
+        },
+        "test2": {
+          "id": "test2",
+          "split": "test",
+          "text": "It's ready.",
+          "phonemes": "ɪts ɹˈɛdi.",
+          "voice": "af_bella",
+          "speed": 1.15,
+          "d": 55,
+          "tokens": 12,
+          "samples": 33000,
+          "audio_seconds": 1.375,
+          "peak_fs": 0.4687547981739044,
+          "rms_fs": 0.05985534730364743,
+          "outside_unit_interval": 0,
+          "pcm16_clamped": 0,
+          "pcm16_fullscale_counts": 0,
+          "finite": true,
+          "rel_l2": 0.006895282108876524,
+          "snr_db": 43.22895921391921,
+          "max_abs": 0.0061124227941036224,
+          "cosine": 0.9999764669440513
+        },
+        "test3": {
+          "id": "test3",
+          "split": "test",
+          "text": "Hi.",
+          "phonemes": "hˈaɪ.",
+          "voice": "am_michael",
+          "speed": 1.7,
+          "d": 31,
+          "tokens": 7,
+          "samples": 18600,
+          "audio_seconds": 0.775,
+          "peak_fs": 0.5598819851875305,
+          "rms_fs": 0.04963775077613017,
+          "outside_unit_interval": 0,
+          "pcm16_clamped": 0,
+          "pcm16_fullscale_counts": 0,
+          "finite": true,
+          "rel_l2": 0.00931586378040337,
+          "snr_db": 40.61553740972796,
+          "max_abs": 0.007571801543235779,
+          "cosine": 0.9999567454101392
+        },
+        "new0": {
+          "id": "new0",
+          "text": "Take care.",
+          "phonemes": "tˈeɪk kˈɛɹ.",
+          "speed": 1.25,
+          "voice": "af_nicole",
+          "d": 56,
+          "samples": 33600,
+          "tokens": 13,
+          "audio_seconds": 1.4,
+          "peak_fs": 0.5770613551139832,
+          "rms_fs": 0.07281509893873428,
+          "outside_unit_interval": 0,
+          "pcm16_clamped": 0,
+          "pcm16_fullscale_counts": 0,
+          "finite": true,
+          "rel_l2": 0.03165332688411802,
+          "snr_db": 29.991612745171214,
+          "max_abs": 0.03208000957965851,
+          "cosine": 0.9994989634076169
+        },
+        "new1": {
+          "id": "new1",
+          "text": "Is that so?",
+          "phonemes": "ɪz ðæt sˈoʊ?",
+          "speed": 1.35,
+          "voice": "am_fenrir",
+          "d": 41,
+          "samples": 24600,
+          "tokens": 14,
+          "audio_seconds": 1.025,
+          "peak_fs": 0.714572548866272,
+          "rms_fs": 0.09616204409612177,
+          "outside_unit_interval": 0,
+          "pcm16_clamped": 0,
+          "pcm16_fullscale_counts": 0,
+          "finite": true,
+          "rel_l2": 0.011019952329213533,
+          "snr_db": 39.15640568355816,
+          "max_abs": 0.0117291659116745,
+          "cosine": 0.999940476112552
+        }
+      },
+      "archive_size_bytes": 40458172
+    }
+  }
+}

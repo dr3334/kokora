@@ -1,0 +1,41 @@
+{
+  "host": {
+    "smart-verified.onnx": {
+      "bytes": 325991750,
+      "sha256": "c493039d28aedc6c29c696144b9e8de41f125dadb06f4815c4a7541ae5326448"
+    },
+    "native": {
+      "bytes": 5922552,
+      "sha256": "aa8f010358d2e168f3cab2e030fdd612173d4eaad0b38d25bac1e83227ee1692"
+    },
+    "cpu.onnx": {
+      "bytes": 325532232,
+      "sha256": "8fbea51ea711f2af382e88c833d9e288c6dc82ce5e98421ea61c058ce21a34cb"
+    },
+    "generator_32.dla": {
+      "bytes": 40751725,
+      "sha256": "6859ed815de997d931f8ad6ae2eb6a04a5b903205791442ce5d9890477c071f7"
+    },
+    "generator_65.dla": {
+      "bytes": 41000087,
+      "sha256": "71e92794790fb25c88b51e5184ced0e0e62730530e891f166f1d0824c0f1b5f3"
+    },
+    "generator_128.dla": {
+      "bytes": 40876666,
+      "sha256": "e579b124838f419114d636f1d3073fff870b81bfd72dd3ff010a8da1e7bd74da"
+    },
+    "generator_200.dla": {
+      "bytes": 40900379,
+      "sha256": "85ae58d73433ff13fc6d8d16c06fc9b1b7ffa1e51ed48636354952c7833ffba8"
+    }
+  },
+  "device_sha256": {
+    "native": "aa8f010358d2e168f3cab2e030fdd612173d4eaad0b38d25bac1e83227ee1692",
+    "smart-verified.onnx": "c493039d28aedc6c29c696144b9e8de41f125dadb06f4815c4a7541ae5326448",
+    "cpu.onnx": "8fbea51ea711f2af382e88c833d9e288c6dc82ce5e98421ea61c058ce21a34cb",
+    "generator_128.dla": "e579b124838f419114d636f1d3073fff870b81bfd72dd3ff010a8da1e7bd74da",
+    "generator_200.dla": "85ae58d73433ff13fc6d8d16c06fc9b1b7ffa1e51ed48636354952c7833ffba8",
+    "generator_32.dla": "6859ed815de997d931f8ad6ae2eb6a04a5b903205791442ce5d9890477c071f7",
+    "generator_65.dla": "71e92794790fb25c88b51e5184ced0e0e62730530e891f166f1d0824c0f1b5f3"
+  }
+}

@@ -1,0 +1,588 @@
+{
+  "packaged_cpu_host_reference_exact": true,
+  "host_cpu_samples": 39000,
+  "execution_plans": {
+    "float": {
+      "path": "vocoder/bucket-fold/compile.log",
+      "status": "compiled",
+      "final_targets_ordered": [
+        "EDPA_1_0",
+        "EDPA_1_0",
+        "EDPA_1_0",
+        "EDPA_1_0",
+        "MDLA_5_0"
+      ],
+      "final_target_counts": {
+        "EDPA_1_0": 4,
+        "MDLA_5_0": 1
+      },
+      "memory_lines": [
+        "DRAM Usage:",
+        "DRAM: 65M"
+      ]
+    },
+    "strict": {
+      "path": "quant/generator/reciprocal-strict.compile.log",
+      "status": "compiled",
+      "final_targets_ordered": [
+        "EDPA_1_0",
+        "EDPA_1_0",
+        "EDPA_1_0",
+        "MDLA_5_0"
+      ],
+      "final_target_counts": {
+        "EDPA_1_0": 3,
+        "MDLA_5_0": 1
+      },
+      "memory_lines": [
+        "DRAM Usage:",
+        "DRAM: 33M"
+      ]
+    },
+    "strict_recal": {
+      "path": "experiments/p6-p11/p8/static/strict_recal.compile.log",
+      "status": "compiled",
+      "final_targets_ordered": [
+        "EDPA_1_0",
+        "EDPA_1_0",
+        "EDPA_1_0",
+        "MDLA_5_0"
+      ],
+      "final_target_counts": {
+        "EDPA_1_0": 3,
+        "MDLA_5_0": 1
+      },
+      "memory_lines": [
+        "DRAM Usage:",
+        "DRAM: 33M"
+      ]
+    },
+    "mixed": {
+      "path": "experiments/p6-p11/p8/static/mixed.compile.log",
+      "status": "compiled",
+      "final_targets_ordered": [
+        "EDPA_1_0",
+        "EDPA_1_0",
+        "EDPA_1_0",
+        "EDPA_1_0",
+        "MDLA_5_0"
+      ],
+      "final_target_counts": {
+        "EDPA_1_0": 4,
+        "MDLA_5_0": 1
+      },
+      "memory_lines": [
+        "DRAM Usage:",
+        "DRAM: 64M"
+      ]
+    }
+  },
+  "mixed_old_vs_recal_all_qparams_exact": {
+    "noise6": true,
+    "noise12": true
+  },
+  "early_probe": {
+    "strict": [
+      {
+        "topological_fp32_op": 12,
+        "name": "12_FULLY_CONNECTED",
+        "shape": [
+          1,
+          512
+        ],
+        "dtype": "int8",
+        "scale": 0.027666455134749413,
+        "zero_point": -37,
+        "min": -2.4623146057128906,
+        "max": 4.537298679351807,
+        "qmin_count": 0,
+        "qmax_count": 1,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.006898640699870257,
+        "snr_db": 43.224729474244434,
+        "max_abs": 0.018072903156280518,
+        "cosine": 0.9999764018959997
+      },
+      {
+        "topological_fp32_op": 254,
+        "name": "254_CONV_2D",
+        "shape": [
+          1,
+          1,
+          1300,
+          256
+        ],
+        "dtype": "int8",
+        "scale": 0.024038203060626984,
+        "zero_point": 50,
+        "min": -3.7980360984802246,
+        "max": 1.3701776266098022,
+        "qmin_count": 0,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.041325615948059884,
+        "snr_db": 27.675613293133928,
+        "max_abs": 0.21158385276794434,
+        "cosine": 0.9991513031307788
+      },
+      {
+        "topological_fp32_op": 255,
+        "name": "255_CONV_2D",
+        "shape": [
+          1,
+          1,
+          7801,
+          128
+        ],
+        "dtype": "int8",
+        "scale": 0.007796410005539656,
+        "zero_point": -37,
+        "min": -0.7016769051551819,
+        "max": 1.278611183166504,
+        "qmin_count": 0,
+        "qmax_count": 1,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.018981459329913002,
+        "snr_db": 34.43340802514521,
+        "max_abs": 0.03493041219189763,
+        "cosine": 0.9998221610036196
+      },
+      {
+        "topological_fp32_op": 257,
+        "name": "257_MEAN",
+        "shape": [
+          1,
+          1,
+          1,
+          256
+        ],
+        "dtype": "int8",
+        "scale": 0.007621897384524345,
+        "zero_point": 5,
+        "min": -0.7317021489143372,
+        "max": 0.6935926675796509,
+        "qmin_count": 0,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.03133660874351081,
+        "snr_db": 30.078960095874884,
+        "max_abs": 0.0355452299118042,
+        "cosine": 0.9995482000189049
+      },
+      {
+        "topological_fp32_op": 267,
+        "name": "267_MEAN",
+        "shape": [
+          1,
+          1,
+          1,
+          256
+        ],
+        "dtype": "int8",
+        "scale": 0.004929038230329752,
+        "zero_point": -128,
+        "min": 0.0,
+        "max": 0.9315882325172424,
+        "qmin_count": 17,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.06140272504503794,
+        "snr_db": 24.236247089957963,
+        "max_abs": 0.04274791479110718,
+        "cosine": 0.9986586021626024
+      },
+      {
+        "topological_fp32_op": 270,
+        "name": "270_MEAN",
+        "shape": [
+          1,
+          1,
+          1,
+          128
+        ],
+        "dtype": "int8",
+        "scale": 9.35814023250714e-05,
+        "zero_point": -128,
+        "min": 0.0,
+        "max": 0.01478586159646511,
+        "qmin_count": 42,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.16121254822340564,
+        "snr_db": 15.852023144900526,
+        "max_abs": 0.0010747963096946478,
+        "cosine": 0.9889466246461004
+      },
+      {
+        "topological_fp32_op": 274,
+        "name": "274_SQRT",
+        "shape": [
+          1,
+          1,
+          1,
+          256
+        ],
+        "dtype": "int8",
+        "scale": 0.1387215107679367,
+        "zero_point": -128,
+        "min": 0.8323290348052979,
+        "max": 35.373985290527344,
+        "qmin_count": 0,
+        "qmax_count": 17,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.5793107337614235,
+        "snr_db": 4.741768491984344,
+        "max_abs": 22.6419620513916,
+        "cosine": 0.9486976776068511
+      },
+      {
+        "topological_fp32_op": 275,
+        "name": "275_SQRT",
+        "shape": [
+          1,
+          1,
+          1,
+          128
+        ],
+        "dtype": "int8",
+        "scale": 0.7307642102241516,
+        "zero_point": -128,
+        "min": 6.576878070831299,
+        "max": 186.34487915039062,
+        "qmin_count": 0,
+        "qmax_count": 42,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.9488332452826762,
+        "snr_db": 0.456202137482665,
+        "max_abs": 141.38188934326172,
+        "cosine": 0.9425010021204215
+      },
+      {
+        "topological_fp32_op": 329,
+        "name": "329_CONV_2D",
+        "shape": [
+          1,
+          1,
+          1300,
+          256
+        ],
+        "dtype": "int8",
+        "scale": 0.15249565243721008,
+        "zero_point": -9,
+        "min": -18.146982192993164,
+        "max": 14.792078018188477,
+        "qmin_count": 1,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.18408674129214614,
+        "snr_db": 14.699549802002,
+        "max_abs": 3.3953170776367188,
+        "cosine": 0.9873419105236138
+      },
+      {
+        "topological_fp32_op": 331,
+        "name": "331_CONV_2D",
+        "shape": [
+          1,
+          1,
+          7801,
+          128
+        ],
+        "dtype": "int8",
+        "scale": 0.2544505298137665,
+        "zero_point": -5,
+        "min": -31.297414779663086,
+        "max": 33.58747100830078,
+        "qmin_count": 31,
+        "qmax_count": 2,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.40530219698561165,
+        "snr_db": 7.844420842208234,
+        "max_abs": 12.63345718383789,
+        "cosine": 0.9763909169117251
+      }
+    ],
+    "strict_recal": [
+      {
+        "topological_fp32_op": 12,
+        "name": "12_FULLY_CONNECTED",
+        "shape": [
+          1,
+          512
+        ],
+        "dtype": "int8",
+        "scale": 0.027666455134749413,
+        "zero_point": -37,
+        "min": -2.4623146057128906,
+        "max": 4.537298679351807,
+        "qmin_count": 0,
+        "qmax_count": 1,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.006898640699870257,
+        "snr_db": 43.224729474244434,
+        "max_abs": 0.018072903156280518,
+        "cosine": 0.9999764018959997
+      },
+      {
+        "topological_fp32_op": 254,
+        "name": "254_CONV_2D",
+        "shape": [
+          1,
+          1,
+          1300,
+          256
+        ],
+        "dtype": "int8",
+        "scale": 0.024520520120859146,
+        "zero_point": 46,
+        "min": -3.800680637359619,
+        "max": 1.3731491565704346,
+        "qmin_count": 0,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.04156214234551929,
+        "snr_db": 27.626041491374345,
+        "max_abs": 0.214882493019104,
+        "cosine": 0.999138421047513
+      },
+      {
+        "topological_fp32_op": 255,
+        "name": "255_CONV_2D",
+        "shape": [
+          1,
+          1,
+          7801,
+          128
+        ],
+        "dtype": "int8",
+        "scale": 0.007799447979778051,
+        "zero_point": -37,
+        "min": -0.7019503116607666,
+        "max": 1.2791094779968262,
+        "qmin_count": 0,
+        "qmax_count": 1,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.018956813297672532,
+        "snr_db": 34.4446933437085,
+        "max_abs": 0.034927374217659235,
+        "cosine": 0.9998222719542781
+      },
+      {
+        "topological_fp32_op": 257,
+        "name": "257_MEAN",
+        "shape": [
+          1,
+          1,
+          1,
+          256
+        ],
+        "dtype": "int8",
+        "scale": 0.00787592027336359,
+        "zero_point": 5,
+        "min": -0.7324605584144592,
+        "max": 0.7088328003883362,
+        "qmin_count": 0,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.0324290907713292,
+        "snr_db": 29.781304553231926,
+        "max_abs": 0.042097270488739014,
+        "cosine": 0.999491497864686
+      },
+      {
+        "topological_fp32_op": 267,
+        "name": "267_MEAN",
+        "shape": [
+          1,
+          1,
+          1,
+          256
+        ],
+        "dtype": "int8",
+        "scale": 0.004929038230329752,
+        "zero_point": -128,
+        "min": 0.0,
+        "max": 0.9365172386169434,
+        "qmin_count": 18,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.06711362159412765,
+        "snr_db": 23.46378650190163,
+        "max_abs": 0.047676920890808105,
+        "cosine": 0.998522284361941
+      },
+      {
+        "topological_fp32_op": 270,
+        "name": "270_MEAN",
+        "shape": [
+          1,
+          1,
+          1,
+          128
+        ],
+        "dtype": "int8",
+        "scale": 9.35814023250714e-05,
+        "zero_point": -128,
+        "min": 0.0,
+        "max": 0.014879442751407623,
+        "qmin_count": 42,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.16382644285862033,
+        "snr_db": 15.712319968394503,
+        "max_abs": 0.0010747963096946478,
+        "cosine": 0.9882875507423392
+      },
+      {
+        "topological_fp32_op": 274,
+        "name": "274_SQRT",
+        "shape": [
+          1,
+          1,
+          1,
+          256
+        ],
+        "dtype": "int8",
+        "scale": 0.1387215107679367,
+        "zero_point": -128,
+        "min": 0.8323290348052979,
+        "max": 35.373985290527344,
+        "qmin_count": 0,
+        "qmax_count": 18,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.5988993786776128,
+        "snr_db": 4.452922749403626,
+        "max_abs": 22.6419620513916,
+        "cosine": 0.9480570098954045
+      },
+      {
+        "topological_fp32_op": 275,
+        "name": "275_SQRT",
+        "shape": [
+          1,
+          1,
+          1,
+          128
+        ],
+        "dtype": "int8",
+        "scale": 0.7307642102241516,
+        "zero_point": -128,
+        "min": 6.576878070831299,
+        "max": 186.34487915039062,
+        "qmin_count": 0,
+        "qmax_count": 42,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.9522786091382588,
+        "snr_db": 0.4247194207703463,
+        "max_abs": 141.38188934326172,
+        "cosine": 0.9444568425821394
+      },
+      {
+        "topological_fp32_op": 329,
+        "name": "329_CONV_2D",
+        "shape": [
+          1,
+          1,
+          1300,
+          256
+        ],
+        "dtype": "int8",
+        "scale": 0.17102083563804626,
+        "zero_point": -22,
+        "min": -18.12820816040039,
+        "max": 15.904937744140625,
+        "qmin_count": 1,
+        "qmax_count": 0,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.20865042192283464,
+        "snr_db": 13.611614654839974,
+        "max_abs": 4.508176803588867,
+        "cosine": 0.9849501012273505
+      },
+      {
+        "topological_fp32_op": 331,
+        "name": "331_CONV_2D",
+        "shape": [
+          1,
+          1,
+          7801,
+          128
+        ],
+        "dtype": "int8",
+        "scale": 0.2544505298137665,
+        "zero_point": -5,
+        "min": -31.297414779663086,
+        "max": 33.58747100830078,
+        "qmin_count": 37,
+        "qmax_count": 3,
+        "float_ref_outside_window": 0,
+        "finite": true,
+        "rel_l2": 0.39321987793999547,
+        "snr_db": 8.107290719064341,
+        "max_abs": 12.401254653930664,
+        "cosine": 0.9793945617677787
+      }
+    ]
+  },
+  "host_dev_end_to_end_snr_by_variant": {
+    "noise12_old": {
+      "dev0": 45.0963475223823,
+      "dev1": 43.13096372980109,
+      "dev2": 45.291598726793566
+    },
+    "noise6_old": {
+      "dev0": 50.938772189816035,
+      "dev1": 47.19914927223222,
+      "dev2": 47.01859284601068
+    },
+    "noise12_recal": {
+      "dev0": 45.0963475223823,
+      "dev1": 43.13096372980109,
+      "dev2": 45.291598726793566
+    },
+    "noise6_recal": {
+      "dev0": 50.938772189816035,
+      "dev1": 47.19914927223222,
+      "dev2": 47.01859284601068
+    },
+    "float": {
+      "dev0": 52.11576283384166,
+      "dev1": 51.83922930275652,
+      "dev2": 49.64505978493399
+    },
+    "strict": {
+      "dev0": -1.5927509524441044,
+      "dev1": 3.3010386148046695,
+      "dev2": -2.7992898763949348
+    },
+    "strict_recal": {
+      "dev0": -0.9341749541867651,
+      "dev1": 2.064208734331143,
+      "dev2": -2.867593984724622
+    },
+    "affine_float_nonlinears": {
+      "dev0": 5.566882827599898,
+      "dev1": 8.250687078440556,
+      "dev2": 5.378679474441139
+    }
+  }
+}

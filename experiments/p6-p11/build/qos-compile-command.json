@@ -1,0 +1,13 @@
+[
+  "C:\\Users\\local\\AppData\\Local/Android/Sdk/ndk/28.1.13356709/toolchains/llvm/prebuilt/windows-x86_64/bin/clang++.exe",
+  "--target=aarch64-linux-android29",
+  "-O2",
+  "-std=c++17",
+  "-static-libstdc++",
+  "-ID:/np7/neuropilot-sdk-basic-7.0.8-build20240807/neuron_sdk/mt6897/include",
+  "-ID:/kokora/device",
+  "experiments/p6-p11/qos_probe.cc",
+  "-ldl",
+  "-o",
+  "experiments/p6-p11/build/qos_probe"
+]

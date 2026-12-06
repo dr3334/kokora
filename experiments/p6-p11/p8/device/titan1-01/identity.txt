@@ -1,0 +1,7 @@
+Titan 1
+mt6897
+36
+HEADWOLF/F8/F8:16/BP2A.250605.031.A3/1766461355:userdebug/release-keys
+aarch64
+Filesystem       1K-blocks      Used Available Use% Mounted on
+/dev/block/dm-55 202930144 200168684   2761460  99% /mnt/pass_through/0/emulated

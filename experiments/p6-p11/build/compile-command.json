@@ -1,0 +1,18 @@
+[
+  "C:\\Users\\local\\AppData\\Local\\Android\\Sdk\\ndk\\28.1.13356709\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe",
+  "--target=aarch64-linux-android29",
+  "-O2",
+  "-std=c++17",
+  "-static-libstdc++",
+  "-ID:\\kokora\\experiments\\p6-p11",
+  "-ID:\\kokora\\hybrid\\build\\headers",
+  "-ID:\\kokora\\experiments\\p6-p11\\native\\device",
+  "-ID:\\np7\\neuropilot-sdk-basic-7.0.8-build20240807\\neuron_sdk\\mt6897\\include",
+  "D:\\kokora\\experiments\\p6-p11\\native\\hybrid\\kokora.cc",
+  "D:\\kokora\\experiments\\p6-p11\\native\\device\\neuron_session.cpp",
+  "-LD:\\kokora\\hybrid\\build\\jni\\arm64-v8a",
+  "-lonnxruntime",
+  "-ldl",
+  "-o",
+  "D:\\kokora\\experiments\\p6-p11\\build\\lab"
+]

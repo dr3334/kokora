@@ -1,0 +1,210 @@
+{
+  "onnx": {
+    "n": 30,
+    "peak_rss_kib": 457848,
+    "battery_temp_c": [
+      {
+        "temp_before": 37.0,
+        "temp_after": 37.0
+      },
+      {
+        "temp_before": 37.0,
+        "temp_after": 37.0
+      }
+    ],
+    "ms": {
+      "n": 30,
+      "p50": 467.528,
+      "p95": 483.41165
+    },
+    "npu_ms": {
+      "n": 30,
+      "p50": 341.7185,
+      "p95": 360.77029999999996
+    },
+    "rtf": {
+      "n": 30,
+      "p50": 0.28770953846153846,
+      "p95": 0.2974840923076923
+    },
+    "samples": [
+      39000
+    ],
+    "interface_bytes": [
+      [
+        989652,
+        156000
+      ]
+    ],
+    "npu_runs": [
+      1
+    ],
+    "shapes": [
+      [
+        {
+          "d": 65,
+          "capacity": 65,
+          "logical_input0": [
+            1,
+            512,
+            130
+          ],
+          "physical_inputs": [
+            [
+              1,
+              512,
+              130
+            ],
+            [
+              1,
+              22,
+              7801
+            ],
+            [
+              1,
+              128
+            ],
+            [
+              1,
+              9103
+            ]
+          ],
+          "output": [
+            1,
+            1,
+            7800,
+            5
+          ],
+          "dtype": "FP32"
+        }
+      ]
+    ],
+    "config": {
+      "graph": "smart-verified.onnx",
+      "env": {}
+    },
+    "audio": [
+      {
+        "samples": 39000,
+        "duration_s": 1.625,
+        "exact": true,
+        "snr_db": null,
+        "clipped": 0,
+        "peak": 0.38232421875
+      },
+      {
+        "samples": 39000,
+        "duration_s": 1.625,
+        "exact": true,
+        "snr_db": null,
+        "clipped": 0,
+        "peak": 0.38232421875
+      }
+    ]
+  },
+  "ort_mmap": {
+    "n": 30,
+    "peak_rss_kib": 458460,
+    "battery_temp_c": [
+      {
+        "temp_before": 37.0,
+        "temp_after": 37.0
+      },
+      {
+        "temp_before": 37.0,
+        "temp_after": 37.0
+      }
+    ],
+    "ms": {
+      "n": 30,
+      "p50": 468.0285,
+      "p95": 487.0013
+    },
+    "npu_ms": {
+      "n": 30,
+      "p50": 340.2575,
+      "p95": 356.00165
+    },
+    "rtf": {
+      "n": 30,
+      "p50": 0.28801753846153844,
+      "p95": 0.29969310769230767
+    },
+    "samples": [
+      39000
+    ],
+    "interface_bytes": [
+      [
+        989652,
+        156000
+      ]
+    ],
+    "npu_runs": [
+      1
+    ],
+    "shapes": [
+      [
+        {
+          "d": 65,
+          "capacity": 65,
+          "logical_input0": [
+            1,
+            512,
+            130
+          ],
+          "physical_inputs": [
+            [
+              1,
+              512,
+              130
+            ],
+            [
+              1,
+              22,
+              7801
+            ],
+            [
+              1,
+              128
+            ],
+            [
+              1,
+              9103
+            ]
+          ],
+          "output": [
+            1,
+            1,
+            7800,
+            5
+          ],
+          "dtype": "FP32"
+        }
+      ]
+    ],
+    "config": {
+      "graph": "smart-lab.ort",
+      "env": {
+        "KLAB_MMAP_ORT": "1"
+      }
+    },
+    "audio": [
+      {
+        "samples": 39000,
+        "duration_s": 1.625,
+        "exact": true,
+        "snr_db": null,
+        "clipped": 0,
+        "peak": 0.38232421875
+      },
+      {
+        "samples": 39000,
+        "duration_s": 1.625,
+        "exact": true,
+        "snr_db": null,
+        "clipped": 0,
+        "peak": 0.38232421875
+      }
+    ]
+  }
+}

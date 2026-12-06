@@ -1,0 +1,202 @@
+{
+  "cpu": {
+    "serialized": "models/kokoro-v1.0/onnx/model.onnx",
+    "externalized_tensor_count": 394,
+    "new_weight_bytes": 324574032,
+    "ports": null
+  },
+  "float": {
+    "serialized": "quant/generator/phone/bucket.onnx",
+    "externalized_tensor_count": 396,
+    "new_weight_bytes": 72808,
+    "ports": null
+  },
+  "strict": {
+    "serialized": "quant/generator/phone/bucket.onnx",
+    "externalized_tensor_count": 396,
+    "new_weight_bytes": 0,
+    "ports": {
+      "inputs": [
+        {
+          "name": "/decoder/decoder/decode.3/Div_4_output_0",
+          "index": 0,
+          "shape": [
+            1,
+            512,
+            130
+          ],
+          "dtype": "int8",
+          "scale": [
+            0.22316716611385345
+          ],
+          "zero_point": [
+            13
+          ],
+          "axis": 0
+        },
+        {
+          "name": "/decoder/decoder/generator/Concat_3_output_0",
+          "index": 5,
+          "shape": [
+            1,
+            22,
+            7801
+          ],
+          "dtype": "int8",
+          "scale": [
+            0.02463994361460209
+          ],
+          "zero_point": [
+            -1
+          ],
+          "axis": 0
+        },
+        {
+          "name": "/decoder/Slice_output_0",
+          "index": 9,
+          "shape": [
+            1,
+            128
+          ],
+          "dtype": "int8",
+          "scale": [
+            0.0036255992017686367
+          ],
+          "zero_point": [
+            -14
+          ],
+          "axis": 0
+        },
+        {
+          "name": "bucket_info",
+          "index": 10,
+          "shape": [
+            1,
+            9103
+          ],
+          "dtype": "int8",
+          "scale": [
+            0.007497116457670927
+          ],
+          "zero_point": [
+            -128
+          ],
+          "axis": 0
+        }
+      ],
+      "outputs": [
+        {
+          "name": "2081_TRANSPOSE",
+          "index": 2423,
+          "shape": [
+            1,
+            22,
+            7801
+          ],
+          "dtype": "int8",
+          "scale": [
+            0.28795522451400757
+          ],
+          "zero_point": [
+            56
+          ],
+          "axis": 0
+        }
+      ]
+    }
+  },
+  "strict_recal": {
+    "serialized": "quant/generator/phone/bucket.onnx",
+    "externalized_tensor_count": 396,
+    "new_weight_bytes": 0,
+    "ports": {
+      "inputs": [
+        {
+          "name": "/decoder/decoder/decode.3/Div_4_output_0",
+          "index": 0,
+          "shape": [
+            1,
+            512,
+            130
+          ],
+          "dtype": "int8",
+          "scale": [
+            0.22665506601333618
+          ],
+          "zero_point": [
+            11
+          ],
+          "axis": 0
+        },
+        {
+          "name": "/decoder/decoder/generator/Concat_3_output_0",
+          "index": 5,
+          "shape": [
+            1,
+            22,
+            7801
+          ],
+          "dtype": "int8",
+          "scale": [
+            0.02463994361460209
+          ],
+          "zero_point": [
+            -1
+          ],
+          "axis": 0
+        },
+        {
+          "name": "/decoder/Slice_output_0",
+          "index": 9,
+          "shape": [
+            1,
+            128
+          ],
+          "dtype": "int8",
+          "scale": [
+            0.0036255992017686367
+          ],
+          "zero_point": [
+            -14
+          ],
+          "axis": 0
+        },
+        {
+          "name": "bucket_info",
+          "index": 10,
+          "shape": [
+            1,
+            9103
+          ],
+          "dtype": "int8",
+          "scale": [
+            0.007497116457670927
+          ],
+          "zero_point": [
+            -128
+          ],
+          "axis": 0
+        }
+      ],
+      "outputs": [
+        {
+          "name": "2081_TRANSPOSE",
+          "index": 2423,
+          "shape": [
+            1,
+            22,
+            7801
+          ],
+          "dtype": "int8",
+          "scale": [
+            0.28795522451400757
+          ],
+          "zero_point": [
+            56
+          ],
+          "axis": 0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "archived_train": [
+    {
+      "id": "train0",
+      "split": "train",
+      "text": "Good morning.",
+      "phonemes": "ɡʊd mˈɔɹnɪŋ.",
+      "voice": "af_heart",
+      "speed": 1.15,
+      "d": 55
+    },
+    {
+      "id": "train1",
+      "split": "train",
+      "text": "Thank you.",
+      "phonemes": "θˈæŋk jˈu.",
+      "voice": "af_bella",
+      "speed": 1.3,
+      "d": 50
+    },
+    {
+      "id": "train2",
+      "split": "train",
+      "text": "Come here.",
+      "phonemes": "kˈʌm hˈɪɹ.",
+      "voice": "am_michael",
+      "speed": 1.0,
+      "d": 59
+    },
+    {
+      "id": "train3",
+      "split": "train",
+      "text": "See you.",
+      "phonemes": "sˈi jˈu.",
+      "voice": "af_heart",
+      "speed": 1.45,
+      "d": 38
+    },
+    {
+      "id": "train4",
+      "split": "train",
+      "text": "Open it.",
+      "phonemes": "ˈoʊpən ɪt.",
+      "voice": "am_michael",
+      "speed": 1.3,
+      "d": 47
+    },
+    {
+      "id": "train5",
+      "split": "train",
+      "text": "Please wait.",
+      "phonemes": "plˈiz wˈeɪt.",
+      "voice": "af_bella",
+      "speed": 1.1,
+      "d": 61
+    },
+    {
+      "id": "train6",
+      "split": "train",
+      "text": "Quiet now.",
+      "phonemes": "kwˈaɪət nˈaʊ.",
+      "voice": "af_heart",
+      "speed": 1.55,
+      "d": 38
+    },
+    {
+      "id": "train7",
+      "split": "train",
+      "text": "Yes!",
+      "phonemes": "jˈɛs!",
+      "voice": "am_michael",
+      "speed": 1.65,
+      "d": 34
+    }
+  ],
+  "added_train": [
+    {
+      "id": "cal8",
+      "text": "Go.",
+      "phonemes": "ɡˈoʊ.",
+      "speed": 1.6,
+      "voice": "am_michael",
+      "d": 34
+    },
+    {
+      "id": "cal9",
+      "text": "Please speak.",
+      "phonemes": "plˈiz spˈik.",
+      "speed": 1.2,
+      "voice": "af_bella",
+      "d": 55
+    },
+    {
+      "id": "cal10",
+      "text": "Well done!",
+      "phonemes": "wˈɛl dˈʌn!",
+      "speed": 1.2,
+      "voice": "af_heart",
+      "d": 53
+    },
+    {
+      "id": "cal11",
+      "text": "Right here.",
+      "phonemes": "ɹˈaɪt hˈɪɹ.",
+      "speed": 0.92,
+      "voice": "af_bella",
+      "d": 63
+    }
+  ]
+}

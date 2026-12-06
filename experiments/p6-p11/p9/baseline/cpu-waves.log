@@ -1,0 +1,19 @@
+{"model":"cpu.onnx","init_ms":1148.582}
+{"job":0,"tokens":7,"iteration":0,"ms":437.809,"samples":19200,"last_archive":"","npu_runs":0,"npu_ms":0.000,"input_bytes":0,"output_bytes":0}
+{"job":1,"tokens":7,"iteration":0,"ms":469.583,"samples":19800,"last_archive":"","npu_runs":0,"npu_ms":0.000,"input_bytes":0,"output_bytes":0}
+{"job":2,"tokens":16,"iteration":0,"ms":983.111,"samples":39000,"last_archive":"","npu_runs":0,"npu_ms":0.000,"input_bytes":0,"output_bytes":0}
+{"job":3,"tokens":16,"iteration":0,"ms":1035.170,"samples":39600,"last_archive":"","npu_runs":0,"npu_ms":0.000,"input_bytes":0,"output_bytes":0}
+{"job":4,"tokens":47,"iteration":0,"ms":2053.462,"samples":76800,"last_archive":"","npu_runs":0,"npu_ms":0.000,"input_bytes":0,"output_bytes":0}
+{"job":5,"tokens":47,"iteration":0,"ms":2226.437,"samples":77400,"last_archive":"","npu_runs":0,"npu_ms":0.000,"input_bytes":0,"output_bytes":0}
+{"job":6,"tokens":47,"iteration":0,"ms":3380.404,"samples":120000,"last_archive":"","npu_runs":0,"npu_ms":0.000,"input_bytes":0,"output_bytes":0}
+{"job":7,"tokens":47,"iteration":0,"ms":3435.771,"samples":120600,"last_archive":"","npu_runs":0,"npu_ms":0.000,"input_bytes":0,"output_bytes":0}
+Real time (s): 15.491805
+User time (s): 51.621758
+System time (s): 0.776546
+Max RSS (KiB): 517168
+Major faults: 0
+Minor faults: 289335
+File system inputs: 0
+File system outputs: 4096
+Voluntary context switches: 506
+Involuntary context switches: 338

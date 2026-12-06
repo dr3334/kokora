@@ -1,0 +1,262 @@
+{
+  "noise12_old": {
+    "dev0": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.0003561345169555325,
+        "snr_db": 68.96771863958163,
+        "max_abs": 0.03762245178222656,
+        "cosine": 0.9999999381281799
+      },
+      "waveform": {
+        "samples": 27600,
+        "peak_fs": 0.34076136350631714,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.005561380680723276,
+        "snr_db": 45.0963475223823,
+        "max_abs": 0.0037494897842407227,
+        "cosine": 0.999984721923252
+      }
+    },
+    "dev1": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.00037723617704235395,
+        "snr_db": 68.46773329979312,
+        "max_abs": 0.051113128662109375,
+        "cosine": 0.9999999290620813
+      },
+      "waveform": {
+        "samples": 36600,
+        "peak_fs": 0.545075535774231,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.006973516189906868,
+        "snr_db": 43.13096372980109,
+        "max_abs": 0.006670251488685608,
+        "cosine": 0.9999757572740003
+      }
+    },
+    "dev2": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.0003674727986728158,
+        "snr_db": 68.69549606076662,
+        "max_abs": 0.0344240665435791,
+        "cosine": 0.999999939607222
+      },
+      "waveform": {
+        "samples": 27000,
+        "peak_fs": 0.407218873500824,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.005437760349699018,
+        "snr_db": 45.291598726793566,
+        "max_abs": 0.0045098066329956055,
+        "cosine": 0.9999854434061857
+      }
+    }
+  },
+  "noise6_old": {
+    "dev0": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.0003302724950384762,
+        "snr_db": 69.6225518534741,
+        "max_abs": 0.034595489501953125,
+        "cosine": 0.9999999483739038
+      },
+      "waveform": {
+        "samples": 27600,
+        "peak_fs": 0.3404051959514618,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.0028383202161511582,
+        "snr_db": 50.938772189816035,
+        "max_abs": 0.0014098882675170898,
+        "cosine": 0.99999611715908
+      }
+    },
+    "dev1": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.00033962581711248274,
+        "snr_db": 69.37998607390193,
+        "max_abs": 0.033351898193359375,
+        "cosine": 0.9999999423344604
+      },
+      "waveform": {
+        "samples": 36600,
+        "peak_fs": 0.5438528656959534,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.004365585882895309,
+        "snr_db": 47.19914927223222,
+        "max_abs": 0.0054747723042964935,
+        "cosine": 0.9999904747717148
+      }
+    },
+    "dev2": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.0003534148779597237,
+        "snr_db": 69.03430343275926,
+        "max_abs": 0.028375864028930664,
+        "cosine": 0.9999999405600165
+      },
+      "waveform": {
+        "samples": 27000,
+        "peak_fs": 0.40701568126678467,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.004457284526038399,
+        "snr_db": 47.01859284601068,
+        "max_abs": 0.004364028573036194,
+        "cosine": 0.9999903122608951
+      }
+    }
+  },
+  "noise12_recal": {
+    "dev0": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.0003561345169555325,
+        "snr_db": 68.96771863958163,
+        "max_abs": 0.03762245178222656,
+        "cosine": 0.9999999381281799
+      },
+      "waveform": {
+        "samples": 27600,
+        "peak_fs": 0.34076136350631714,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.005561380680723276,
+        "snr_db": 45.0963475223823,
+        "max_abs": 0.0037494897842407227,
+        "cosine": 0.999984721923252
+      }
+    },
+    "dev1": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.00037723617704235395,
+        "snr_db": 68.46773329979312,
+        "max_abs": 0.051113128662109375,
+        "cosine": 0.9999999290620813
+      },
+      "waveform": {
+        "samples": 36600,
+        "peak_fs": 0.545075535774231,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.006973516189906868,
+        "snr_db": 43.13096372980109,
+        "max_abs": 0.006670251488685608,
+        "cosine": 0.9999757572740003
+      }
+    },
+    "dev2": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.0003674727986728158,
+        "snr_db": 68.69549606076662,
+        "max_abs": 0.0344240665435791,
+        "cosine": 0.999999939607222
+      },
+      "waveform": {
+        "samples": 27000,
+        "peak_fs": 0.407218873500824,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.005437760349699018,
+        "snr_db": 45.291598726793566,
+        "max_abs": 0.0045098066329956055,
+        "cosine": 0.9999854434061857
+      }
+    }
+  },
+  "noise6_recal": {
+    "dev0": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.0003302724950384762,
+        "snr_db": 69.6225518534741,
+        "max_abs": 0.034595489501953125,
+        "cosine": 0.9999999483739038
+      },
+      "waveform": {
+        "samples": 27600,
+        "peak_fs": 0.3404051959514618,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.0028383202161511582,
+        "snr_db": 50.938772189816035,
+        "max_abs": 0.0014098882675170898,
+        "cosine": 0.99999611715908
+      }
+    },
+    "dev1": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.00033962581711248274,
+        "snr_db": 69.37998607390193,
+        "max_abs": 0.033351898193359375,
+        "cosine": 0.9999999423344604
+      },
+      "waveform": {
+        "samples": 36600,
+        "peak_fs": 0.5438528656959534,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.004365585882895309,
+        "snr_db": 47.19914927223222,
+        "max_abs": 0.0054747723042964935,
+        "cosine": 0.9999904747717148
+      }
+    },
+    "dev2": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.0003534148779597237,
+        "snr_db": 69.03430343275926,
+        "max_abs": 0.028375864028930664,
+        "cosine": 0.9999999405600165
+      },
+      "waveform": {
+        "samples": 27000,
+        "peak_fs": 0.40701568126678467,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.004457284526038399,
+        "snr_db": 47.01859284601068,
+        "max_abs": 0.004364028573036194,
+        "cosine": 0.9999903122608951
+      }
+    }
+  }
+}

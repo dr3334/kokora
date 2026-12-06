@@ -1,0 +1,648 @@
+{
+  "noise12_old": {
+    "dev0": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.0003561345169555325,
+        "snr_db": 68.96771863958163,
+        "max_abs": 0.03762245178222656,
+        "cosine": 0.9999999381281799
+      },
+      "waveform": {
+        "samples": 27600,
+        "peak_fs": 0.34076136350631714,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.005561380680723276,
+        "snr_db": 45.0963475223823,
+        "max_abs": 0.0037494897842407227,
+        "cosine": 0.999984721923252
+      }
+    },
+    "dev1": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.00037723617704235395,
+        "snr_db": 68.46773329979312,
+        "max_abs": 0.051113128662109375,
+        "cosine": 0.9999999290620813
+      },
+      "waveform": {
+        "samples": 36600,
+        "peak_fs": 0.545075535774231,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.006973516189906868,
+        "snr_db": 43.13096372980109,
+        "max_abs": 0.006670251488685608,
+        "cosine": 0.9999757572740003
+      }
+    },
+    "dev2": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.0003674727986728158,
+        "snr_db": 68.69549606076662,
+        "max_abs": 0.0344240665435791,
+        "cosine": 0.999999939607222
+      },
+      "waveform": {
+        "samples": 27000,
+        "peak_fs": 0.407218873500824,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.005437760349699018,
+        "snr_db": 45.291598726793566,
+        "max_abs": 0.0045098066329956055,
+        "cosine": 0.9999854434061857
+      }
+    }
+  },
+  "noise6_old": {
+    "dev0": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.0003302724950384762,
+        "snr_db": 69.6225518534741,
+        "max_abs": 0.034595489501953125,
+        "cosine": 0.9999999483739038
+      },
+      "waveform": {
+        "samples": 27600,
+        "peak_fs": 0.3404051959514618,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.0028383202161511582,
+        "snr_db": 50.938772189816035,
+        "max_abs": 0.0014098882675170898,
+        "cosine": 0.99999611715908
+      }
+    },
+    "dev1": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.00033962581711248274,
+        "snr_db": 69.37998607390193,
+        "max_abs": 0.033351898193359375,
+        "cosine": 0.9999999423344604
+      },
+      "waveform": {
+        "samples": 36600,
+        "peak_fs": 0.5438528656959534,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.004365585882895309,
+        "snr_db": 47.19914927223222,
+        "max_abs": 0.0054747723042964935,
+        "cosine": 0.9999904747717148
+      }
+    },
+    "dev2": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.0003534148779597237,
+        "snr_db": 69.03430343275926,
+        "max_abs": 0.028375864028930664,
+        "cosine": 0.9999999405600165
+      },
+      "waveform": {
+        "samples": 27000,
+        "peak_fs": 0.40701568126678467,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.004457284526038399,
+        "snr_db": 47.01859284601068,
+        "max_abs": 0.004364028573036194,
+        "cosine": 0.9999903122608951
+      }
+    }
+  },
+  "noise12_recal": {
+    "dev0": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.0003561345169555325,
+        "snr_db": 68.96771863958163,
+        "max_abs": 0.03762245178222656,
+        "cosine": 0.9999999381281799
+      },
+      "waveform": {
+        "samples": 27600,
+        "peak_fs": 0.34076136350631714,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.005561380680723276,
+        "snr_db": 45.0963475223823,
+        "max_abs": 0.0037494897842407227,
+        "cosine": 0.999984721923252
+      }
+    },
+    "dev1": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.00037723617704235395,
+        "snr_db": 68.46773329979312,
+        "max_abs": 0.051113128662109375,
+        "cosine": 0.9999999290620813
+      },
+      "waveform": {
+        "samples": 36600,
+        "peak_fs": 0.545075535774231,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.006973516189906868,
+        "snr_db": 43.13096372980109,
+        "max_abs": 0.006670251488685608,
+        "cosine": 0.9999757572740003
+      }
+    },
+    "dev2": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.0003674727986728158,
+        "snr_db": 68.69549606076662,
+        "max_abs": 0.0344240665435791,
+        "cosine": 0.999999939607222
+      },
+      "waveform": {
+        "samples": 27000,
+        "peak_fs": 0.407218873500824,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.005437760349699018,
+        "snr_db": 45.291598726793566,
+        "max_abs": 0.0045098066329956055,
+        "cosine": 0.9999854434061857
+      }
+    }
+  },
+  "noise6_recal": {
+    "dev0": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.0003302724950384762,
+        "snr_db": 69.6225518534741,
+        "max_abs": 0.034595489501953125,
+        "cosine": 0.9999999483739038
+      },
+      "waveform": {
+        "samples": 27600,
+        "peak_fs": 0.3404051959514618,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.0028383202161511582,
+        "snr_db": 50.938772189816035,
+        "max_abs": 0.0014098882675170898,
+        "cosine": 0.99999611715908
+      }
+    },
+    "dev1": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.00033962581711248274,
+        "snr_db": 69.37998607390193,
+        "max_abs": 0.033351898193359375,
+        "cosine": 0.9999999423344604
+      },
+      "waveform": {
+        "samples": 36600,
+        "peak_fs": 0.5438528656959534,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.004365585882895309,
+        "snr_db": 47.19914927223222,
+        "max_abs": 0.0054747723042964935,
+        "cosine": 0.9999904747717148
+      }
+    },
+    "dev2": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.0003534148779597237,
+        "snr_db": 69.03430343275926,
+        "max_abs": 0.028375864028930664,
+        "cosine": 0.9999999405600165
+      },
+      "waveform": {
+        "samples": 27000,
+        "peak_fs": 0.40701568126678467,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.004457284526038399,
+        "snr_db": 47.01859284601068,
+        "max_abs": 0.004364028573036194,
+        "cosine": 0.9999903122608951
+      }
+    }
+  },
+  "float": {
+    "dev0": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.00029155546198955163,
+        "snr_db": 70.70557636219004,
+        "max_abs": 0.01950836181640625,
+        "cosine": 0.9999999603995553
+      },
+      "waveform": {
+        "samples": 27600,
+        "peak_fs": 0.33995839953422546,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.002478630892899422,
+        "snr_db": 52.11576283384166,
+        "max_abs": 0.001027807593345642,
+        "cosine": 0.9999973735986596
+      }
+    },
+    "dev1": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.0002937608713998885,
+        "snr_db": 70.64012104408127,
+        "max_abs": 0.0210723876953125,
+        "cosine": 0.9999999569158896
+      },
+      "waveform": {
+        "samples": 36600,
+        "peak_fs": 0.5438246130943298,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.0025588129197897757,
+        "snr_db": 51.83922930275652,
+        "max_abs": 0.002662479877471924,
+        "cosine": 0.9999967295004839
+      }
+    },
+    "dev2": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.0003058417549672799,
+        "snr_db": 70.2900644586598,
+        "max_abs": 0.02322554588317871,
+        "cosine": 0.9999999532309388
+      },
+      "waveform": {
+        "samples": 27000,
+        "peak_fs": 0.4068249464035034,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.003294177607871313,
+        "snr_db": 49.64505978493399,
+        "max_abs": 0.0033622384071350098,
+        "cosine": 0.9999947374391446
+      }
+    }
+  },
+  "strict": {
+    "dev0": {
+      "input_saturation": [
+        {
+          "tensor": "/decoder/decoder/decode.3/Div_4_output_0",
+          "below_window": 0,
+          "above_window": 0
+        },
+        {
+          "tensor": "/decoder/decoder/generator/Concat_3_output_0",
+          "below_window": 2,
+          "above_window": 0
+        },
+        {
+          "tensor": "/decoder/Slice_output_0",
+          "below_window": 0,
+          "above_window": 0
+        },
+        {
+          "tensor": "bucket_info",
+          "below_window": 0,
+          "above_window": 0
+        }
+      ],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.09254444148106167,
+        "snr_db": 20.67299322522281,
+        "max_abs": 5.600959777832031,
+        "cosine": 0.9959705786478543
+      },
+      "waveform": {
+        "samples": 27600,
+        "peak_fs": 0.6412137746810913,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 1.2012614704247861,
+        "snr_db": -1.5927509524441044,
+        "max_abs": 0.631852388381958,
+        "cosine": 0.6168713709603396
+      }
+    },
+    "dev1": {
+      "input_saturation": [
+        {
+          "tensor": "/decoder/decoder/decode.3/Div_4_output_0",
+          "below_window": 2,
+          "above_window": 1
+        },
+        {
+          "tensor": "/decoder/decoder/generator/Concat_3_output_0",
+          "below_window": 0,
+          "above_window": 0
+        },
+        {
+          "tensor": "/decoder/Slice_output_0",
+          "below_window": 0,
+          "above_window": 0
+        },
+        {
+          "tensor": "bucket_info",
+          "below_window": 0,
+          "above_window": 0
+        }
+      ],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.06358497406465695,
+        "snr_db": 23.932910030363402,
+        "max_abs": 6.595142364501953,
+        "cosine": 0.9979977006437349
+      },
+      "waveform": {
+        "samples": 36600,
+        "peak_fs": 0.7360824942588806,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.6838298734706906,
+        "snr_db": 3.3010386148046695,
+        "max_abs": 0.5178739726543427,
+        "cosine": 0.7863837324371279
+      }
+    },
+    "dev2": {
+      "input_saturation": [
+        {
+          "tensor": "/decoder/decoder/decode.3/Div_4_output_0",
+          "below_window": 3,
+          "above_window": 0
+        },
+        {
+          "tensor": "/decoder/decoder/generator/Concat_3_output_0",
+          "below_window": 1,
+          "above_window": 0
+        },
+        {
+          "tensor": "/decoder/Slice_output_0",
+          "below_window": 0,
+          "above_window": 0
+        },
+        {
+          "tensor": "bucket_info",
+          "below_window": 0,
+          "above_window": 0
+        }
+      ],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.0904853356934618,
+        "snr_db": 20.868435961407844,
+        "max_abs": 5.983791351318359,
+        "cosine": 0.9965252591466832
+      },
+      "waveform": {
+        "samples": 27000,
+        "peak_fs": 0.8135311007499695,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 1.3802714145182189,
+        "snr_db": -2.7992898763949348,
+        "max_abs": 0.6306691616773605,
+        "cosine": 0.6030693720782443
+      }
+    }
+  },
+  "strict_recal": {
+    "dev0": {
+      "input_saturation": [
+        {
+          "tensor": "/decoder/decoder/decode.3/Div_4_output_0",
+          "below_window": 0,
+          "above_window": 0
+        },
+        {
+          "tensor": "/decoder/decoder/generator/Concat_3_output_0",
+          "below_window": 2,
+          "above_window": 0
+        },
+        {
+          "tensor": "/decoder/Slice_output_0",
+          "below_window": 0,
+          "above_window": 0
+        },
+        {
+          "tensor": "bucket_info",
+          "below_window": 0,
+          "above_window": 0
+        }
+      ],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.08580619494465735,
+        "snr_db": 21.329627125739734,
+        "max_abs": 6.052120208740234,
+        "cosine": 0.9964071071722264
+      },
+      "waveform": {
+        "samples": 27600,
+        "peak_fs": 0.6624647378921509,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 1.113547501222461,
+        "snr_db": -0.9341749541867651,
+        "max_abs": 0.5173902995884418,
+        "cosine": 0.671923644106396
+      }
+    },
+    "dev1": {
+      "input_saturation": [
+        {
+          "tensor": "/decoder/decoder/decode.3/Div_4_output_0",
+          "below_window": 2,
+          "above_window": 0
+        },
+        {
+          "tensor": "/decoder/decoder/generator/Concat_3_output_0",
+          "below_window": 0,
+          "above_window": 0
+        },
+        {
+          "tensor": "/decoder/Slice_output_0",
+          "below_window": 0,
+          "above_window": 0
+        },
+        {
+          "tensor": "bucket_info",
+          "below_window": 0,
+          "above_window": 0
+        }
+      ],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.07068209500494123,
+        "snr_db": 23.013811731239393,
+        "max_abs": 7.459007263183594,
+        "cosine": 0.9975753485764336
+      },
+      "waveform": {
+        "samples": 36600,
+        "peak_fs": 0.734727144241333,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.788477969266179,
+        "snr_db": 2.064208734331143,
+        "max_abs": 0.5259640291333199,
+        "cosine": 0.7478433674996938
+      }
+    },
+    "dev2": {
+      "input_saturation": [
+        {
+          "tensor": "/decoder/decoder/decode.3/Div_4_output_0",
+          "below_window": 3,
+          "above_window": 0
+        },
+        {
+          "tensor": "/decoder/decoder/generator/Concat_3_output_0",
+          "below_window": 1,
+          "above_window": 0
+        },
+        {
+          "tensor": "/decoder/Slice_output_0",
+          "below_window": 0,
+          "above_window": 0
+        },
+        {
+          "tensor": "bucket_info",
+          "below_window": 0,
+          "above_window": 0
+        }
+      ],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.08592698320139971,
+        "snr_db": 21.317408710498484,
+        "max_abs": 8.40884780883789,
+        "cosine": 0.9963151162669212
+      },
+      "waveform": {
+        "samples": 27000,
+        "peak_fs": 1.1591928005218506,
+        "outside_fs": 5,
+        "pcm16_would_clamp": 5,
+        "finite": true,
+        "rel_l2": 1.3911683840056202,
+        "snr_db": -2.867593984724622,
+        "max_abs": 1.0542473196983337,
+        "cosine": 0.6102355702134856
+      }
+    }
+  },
+  "affine_float_nonlinears": {
+    "dev0": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.028862841332474572,
+        "snr_db": 30.79321836140273,
+        "max_abs": 1.1362698078155518,
+        "cosine": 0.9996134141043537
+      },
+      "waveform": {
+        "samples": 27600,
+        "peak_fs": 0.5202500820159912,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.5268122421572865,
+        "snr_db": 5.566882827599898,
+        "max_abs": 0.3595810830593109,
+        "cosine": 0.868957950350879
+      }
+    },
+    "dev1": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.0287133248281767,
+        "snr_db": 30.838330318703374,
+        "max_abs": 1.1417760848999023,
+        "cosine": 0.9996345818681387
+      },
+      "waveform": {
+        "samples": 36600,
+        "peak_fs": 0.5402323603630066,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.38678145791549656,
+        "snr_db": 8.250687078440556,
+        "max_abs": 0.2929910719394684,
+        "cosine": 0.9226657157930332
+      }
+    },
+    "dev2": {
+      "input_saturation": [],
+      "spectral": {
+        "finite": true,
+        "rel_l2": 0.028717713486547003,
+        "snr_db": 30.83700283435148,
+        "max_abs": 1.0254669189453125,
+        "cosine": 0.9996240166426213
+      },
+      "waveform": {
+        "samples": 27000,
+        "peak_fs": 0.4731605350971222,
+        "outside_fs": 0,
+        "pcm16_would_clamp": 0,
+        "finite": true,
+        "rel_l2": 0.5383516224969374,
+        "snr_db": 5.378679474441139,
+        "max_abs": 0.3703939951956272,
+        "cosine": 0.860576829691022
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+[
+  "C:\\Users\\local\\AppData\\Local/Android/Sdk/ndk/28.1.13356709/toolchains/llvm/prebuilt/windows-x86_64/bin/clang++.exe",
+  "--target=aarch64-linux-android29",
+  "-O2",
+  "-std=c++17",
+  "-static-libstdc++",
+  "experiments/p6-p11/ipc_probe.cc",
+  "-o",
+  "experiments/p6-p11/build/ipc_probe"
+]

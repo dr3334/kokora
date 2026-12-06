@@ -1,0 +1,68 @@
+{
+  "p0-cli": {
+    "local": "experiments\\p0-ort-offline-20261206\\kokora",
+    "bytes": 5922552,
+    "sha256": "aa8f010358d2e168f3cab2e030fdd612173d4eaad0b38d25bac1e83227ee1692",
+    "read_only_device_link": "/data/local/tmp/kokora.p0p5.V3IhLD/offline/native"
+  },
+  "verified.onnx": {
+    "local": "experiments\\p0-ort-offline-20261206\\smart-optimized.onnx",
+    "bytes": 325991750,
+    "sha256": "c493039d28aedc6c29c696144b9e8de41f125dadb06f4815c4a7541ae5326448",
+    "read_only_device_link": "/data/local/tmp/kokora.p0p5.V3IhLD/offline/smart-verified.onnx"
+  },
+  "libonnxruntime.so": {
+    "local": "hybrid\\build\\jni\\arm64-v8a\\libonnxruntime.so",
+    "bytes": 25831632,
+    "sha256": "4d2318b3849abb8862133d3068fc7e807ed8b2671cc6d83657fff2fcb9e1caad",
+    "read_only_device_link": "/data/local/tmp/kokora.p0p5.V3IhLD/offline/libonnxruntime.so"
+  },
+  "generator_32.dla": {
+    "local": "vocoder\\bucket32-fold\\late.dla",
+    "bytes": 40751725,
+    "sha256": "6859ed815de997d931f8ad6ae2eb6a04a5b903205791442ce5d9890477c071f7",
+    "read_only_device_link": "/data/local/tmp/kokora.p0p5.V3IhLD/offline/generator_32.dla"
+  },
+  "generator_65.dla": {
+    "local": "waveopt\\release65\\wave.dla",
+    "bytes": 41000087,
+    "sha256": "71e92794790fb25c88b51e5184ced0e0e62730530e891f166f1d0824c0f1b5f3",
+    "read_only_device_link": "/data/local/tmp/kokora.p0p5.V3IhLD/offline/generator_65.dla"
+  },
+  "generator_128.dla": {
+    "local": "vocoder\\bucket128-fold\\late.dla",
+    "bytes": 40876666,
+    "sha256": "e579b124838f419114d636f1d3073fff870b81bfd72dd3ff010a8da1e7bd74da",
+    "read_only_device_link": "/data/local/tmp/kokora.p0p5.V3IhLD/offline/generator_128.dla"
+  },
+  "generator_200.dla": {
+    "local": "vocoder\\bucket200-fold-fp16io\\late.dla",
+    "bytes": 40900379,
+    "sha256": "85ae58d73433ff13fc6d8d16c06fc9b1b7ffa1e51ed48636354952c7833ffba8",
+    "read_only_device_link": "/data/local/tmp/kokora.p0p5.V3IhLD/offline/generator_200.dla"
+  },
+  "af_heart.bin": {
+    "local": "models\\kokoro-v1.0\\voices\\af_heart.bin",
+    "bytes": 522240,
+    "sha256": "d583ccff3cdca2f7fae535cb998ac07e9fcb90f09737b9a41fa2734ec44a8f0b",
+    "read_only_device_link": "/data/local/tmp/kokora.p0p5.V3IhLD/offline/../af_heart.bin"
+  },
+  "p11-stream": {
+    "local": "experiments\\p6-p11\\p11\\build\\p11-stream",
+    "bytes": 6189880,
+    "sha256": "49888a063437ece4b24acdfb8ca2d22814c59876b212fb507ee2225158cb557e",
+    "read_only_device_link": null
+  },
+  "fixture\\cuts.bin": {
+    "bytes": 91,
+    "sha256": "ded1b85069c983c3b9aae8914c29b9528dadc387b60919c56e972a41a74ff41e"
+  },
+  "fixture\\input_ids.bin": {
+    "bytes": 728,
+    "sha256": "4b82132c26a9f19fd0c3f35e9160aa83902ee24f764bab839d3407e2efc37135"
+  },
+  "fixture\\speed.bin": {
+    "bytes": 4,
+    "sha256": "e00e5eb9444182f352323374ef4e08ebcb784725fdd4fd612d7730540b3e0c8c"
+  }
+}

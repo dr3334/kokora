@@ -1,0 +1,30 @@
+temp_before=370
+{"model":"smart.onnx","init_ms":1142.374,"offline_ort":true}
+{"job":0,"iteration":-2,"ms":586.772,"samples":39000,"npu_runs":1,"duration_only_runs":0,"npu_ms":337.488,"input_bytes":989652,"output_bytes":156000,"segments":[{"begin":0,"end":14,"frames":65,"head_trim":0,"tail_trim":0}]}
+{"job":0,"iteration":-1,"ms":466.619,"samples":39000,"npu_runs":1,"duration_only_runs":0,"npu_ms":339.868,"input_bytes":989652,"output_bytes":156000,"segments":[{"begin":0,"end":14,"frames":65,"head_trim":0,"tail_trim":0}]}
+{"job":0,"iteration":0,"ms":458.630,"samples":39000,"npu_runs":1,"duration_only_runs":0,"npu_ms":335.879,"input_bytes":989652,"output_bytes":156000,"segments":[{"begin":0,"end":14,"frames":65,"head_trim":0,"tail_trim":0}]}
+{"job":0,"iteration":1,"ms":457.284,"samples":39000,"npu_runs":1,"duration_only_runs":0,"npu_ms":332.695,"input_bytes":989652,"output_bytes":156000,"segments":[{"begin":0,"end":14,"frames":65,"head_trim":0,"tail_trim":0}]}
+{"job":0,"iteration":2,"ms":470.317,"samples":39000,"npu_runs":1,"duration_only_runs":0,"npu_ms":339.753,"input_bytes":989652,"output_bytes":156000,"segments":[{"begin":0,"end":14,"frames":65,"head_trim":0,"tail_trim":0}]}
+{"job":0,"iteration":3,"ms":485.969,"samples":39000,"npu_runs":1,"duration_only_runs":0,"npu_ms":361.866,"input_bytes":989652,"output_bytes":156000,"segments":[{"begin":0,"end":14,"frames":65,"head_trim":0,"tail_trim":0}]}
+{"job":0,"iteration":4,"ms":469.786,"samples":39000,"npu_runs":1,"duration_only_runs":0,"npu_ms":340.603,"input_bytes":989652,"output_bytes":156000,"segments":[{"begin":0,"end":14,"frames":65,"head_trim":0,"tail_trim":0}]}
+{"job":0,"iteration":5,"ms":471.431,"samples":39000,"npu_runs":1,"duration_only_runs":0,"npu_ms":351.923,"input_bytes":989652,"output_bytes":156000,"segments":[{"begin":0,"end":14,"frames":65,"head_trim":0,"tail_trim":0}]}
+{"job":0,"iteration":6,"ms":465.204,"samples":39000,"npu_runs":1,"duration_only_runs":0,"npu_ms":334.420,"input_bytes":989652,"output_bytes":156000,"segments":[{"begin":0,"end":14,"frames":65,"head_trim":0,"tail_trim":0}]}
+{"job":0,"iteration":7,"ms":485.546,"samples":39000,"npu_runs":1,"duration_only_runs":0,"npu_ms":354.381,"input_bytes":989652,"output_bytes":156000,"segments":[{"begin":0,"end":14,"frames":65,"head_trim":0,"tail_trim":0}]}
+{"job":0,"iteration":8,"ms":459.045,"samples":39000,"npu_runs":1,"duration_only_runs":0,"npu_ms":330.569,"input_bytes":989652,"output_bytes":156000,"segments":[{"begin":0,"end":14,"frames":65,"head_trim":0,"tail_trim":0}]}
+{"job":0,"iteration":9,"ms":471.462,"samples":39000,"npu_runs":1,"duration_only_runs":0,"npu_ms":348.809,"input_bytes":989652,"output_bytes":156000,"segments":[{"begin":0,"end":14,"frames":65,"head_trim":0,"tail_trim":0}]}
+{"job":0,"iteration":10,"ms":475.421,"samples":39000,"npu_runs":1,"duration_only_runs":0,"npu_ms":339.791,"input_bytes":989652,"output_bytes":156000,"segments":[{"begin":0,"end":14,"frames":65,"head_trim":0,"tail_trim":0}]}
+{"job":0,"iteration":11,"ms":476.707,"samples":39000,"npu_runs":1,"duration_only_runs":0,"npu_ms":340.090,"input_bytes":989652,"output_bytes":156000,"segments":[{"begin":0,"end":14,"frames":65,"head_trim":0,"tail_trim":0}]}
+{"job":0,"iteration":12,"ms":471.514,"samples":39000,"npu_runs":1,"duration_only_runs":0,"npu_ms":342.601,"input_bytes":989652,"output_bytes":156000,"segments":[{"begin":0,"end":14,"frames":65,"head_trim":0,"tail_trim":0}]}
+{"job":0,"iteration":13,"ms":475.150,"samples":39000,"npu_runs":1,"duration_only_runs":0,"npu_ms":344.004,"input_bytes":989652,"output_bytes":156000,"segments":[{"begin":0,"end":14,"frames":65,"head_trim":0,"tail_trim":0}]}
+{"job":0,"iteration":14,"ms":480.534,"samples":39000,"npu_runs":1,"duration_only_runs":0,"npu_ms":344.855,"input_bytes":989652,"output_bytes":156000,"segments":[{"begin":0,"end":14,"frames":65,"head_trim":0,"tail_trim":0}]}
+temp_after=370
+Real time (s): 9.636341
+User time (s): 8.715420
+System time (s): 1.043420
+Max RSS (KiB): 457600
+Major faults: 0
+Minor faults: 259802
+File system inputs: 0
+File system outputs: 320
+Voluntary context switches: 12954
+Involuntary context switches: 701

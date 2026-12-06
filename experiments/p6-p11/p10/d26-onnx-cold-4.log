@@ -1,0 +1,62 @@
+temp_before=370
+{"model":"smart.onnx","init_ms":1025.457,"offline_ort":true,"env_ms":21.101,"main_to_session_ms":1046.582,"map_ms":0.000}
+{"job":0,"iteration":0,"ms":343.006,"samples":15600,"npu_runs":1,"duration_only_runs":0,"npu_ms":168.679,"input_bytes":487524,"output_bytes":338008,"segments":[{"begin":0,"end":5,"frames":26,"head_trim":0,"tail_trim":0}],"input_read_ms":0.101,"voice_read_ms":0.361,"pcm_ready_ms":343.468,"main_to_pcm_ms":1390.196,"write_ms":0.352,"neuron":[{"archive":"generator_32.dla","model_created":true,"library_opened":true,"library_ms":46.207,"create_ms":55.248,"ports_ms":0.026,"input_bind_ms":0.006,"transfer_prep_ms":0.000,"sync_ms":168.679,"out_alloc_ms":0.002,"output_conversion_ms":0,"runtime_in_bind_ms":0.002,"runtime_out_bind_ms":0.002,"blocking_runtime_ms":168.672,"enqueue_ms":0.000,"callback_wait_ms":0.000,"async":false,"input_shapes":[[1,512,64],[1,22,3841],[1,128],[1,4483]],"input_port_bytes":[131072,338008,512,17932],"output_shape":[1,22,3841]}]}
+{"model":"smart.onnx","init_ms":1004.909,"offline_ort":true,"env_ms":33.432,"main_to_session_ms":1038.385,"map_ms":0.000}
+{"job":0,"iteration":0,"ms":298.401,"samples":15600,"npu_runs":1,"duration_only_runs":0,"npu_ms":169.654,"input_bytes":487524,"output_bytes":338008,"segments":[{"begin":0,"end":5,"frames":26,"head_trim":0,"tail_trim":0}],"input_read_ms":0.095,"voice_read_ms":0.390,"pcm_ready_ms":298.888,"main_to_pcm_ms":1337.387,"write_ms":0.287,"neuron":[{"archive":"generator_32.dla","model_created":true,"library_opened":true,"library_ms":35.368,"create_ms":29.611,"ports_ms":0.005,"input_bind_ms":0.004,"transfer_prep_ms":0.000,"sync_ms":169.654,"out_alloc_ms":0.001,"output_conversion_ms":0,"runtime_in_bind_ms":0.001,"runtime_out_bind_ms":0.000,"blocking_runtime_ms":169.650,"enqueue_ms":0.000,"callback_wait_ms":0.000,"async":false,"input_shapes":[[1,512,64],[1,22,3841],[1,128],[1,4483]],"input_port_bytes":[131072,338008,512,17932],"output_shape":[1,22,3841]}]}
+{"model":"smart.onnx","init_ms":993.179,"offline_ort":true,"env_ms":26.288,"main_to_session_ms":1019.504,"map_ms":0.000}
+{"job":0,"iteration":0,"ms":310.941,"samples":15600,"npu_runs":1,"duration_only_runs":0,"npu_ms":171.182,"input_bytes":487524,"output_bytes":338008,"segments":[{"begin":0,"end":5,"frames":26,"head_trim":0,"tail_trim":0}],"input_read_ms":0.106,"voice_read_ms":0.387,"pcm_ready_ms":311.435,"main_to_pcm_ms":1331.072,"write_ms":0.348,"neuron":[{"archive":"generator_32.dla","model_created":true,"library_opened":true,"library_ms":22.148,"create_ms":51.963,"ports_ms":0.025,"input_bind_ms":0.005,"transfer_prep_ms":0.000,"sync_ms":171.182,"out_alloc_ms":0.002,"output_conversion_ms":0,"runtime_in_bind_ms":0.001,"runtime_out_bind_ms":0.001,"blocking_runtime_ms":171.177,"enqueue_ms":0.000,"callback_wait_ms":0.000,"async":false,"input_shapes":[[1,512,64],[1,22,3841],[1,128],[1,4483]],"input_port_bytes":[131072,338008,512,17932],"output_shape":[1,22,3841]}]}
+{"model":"smart.onnx","init_ms":1079.158,"offline_ort":true,"env_ms":28.297,"main_to_session_ms":1107.502,"map_ms":0.000}
+{"job":0,"iteration":0,"ms":301.509,"samples":15600,"npu_runs":1,"duration_only_runs":0,"npu_ms":178.041,"input_bytes":487524,"output_bytes":338008,"segments":[{"begin":0,"end":5,"frames":26,"head_trim":0,"tail_trim":0}],"input_read_ms":0.091,"voice_read_ms":0.322,"pcm_ready_ms":301.922,"main_to_pcm_ms":1409.533,"write_ms":0.218,"neuron":[{"archive":"generator_32.dla","model_created":true,"library_opened":true,"library_ms":25.029,"create_ms":34.028,"ports_ms":0.005,"input_bind_ms":0.005,"transfer_prep_ms":0.000,"sync_ms":178.041,"out_alloc_ms":0.001,"output_conversion_ms":0,"runtime_in_bind_ms":0.001,"runtime_out_bind_ms":0.001,"blocking_runtime_ms":178.038,"enqueue_ms":0.000,"callback_wait_ms":0.000,"async":false,"input_shapes":[[1,512,64],[1,22,3841],[1,128],[1,4483]],"input_port_bytes":[131072,338008,512,17932],"output_shape":[1,22,3841]}]}
+{"model":"smart.onnx","init_ms":1064.296,"offline_ort":true,"env_ms":23.345,"main_to_session_ms":1087.671,"map_ms":0.000}
+{"job":0,"iteration":0,"ms":292.306,"samples":15600,"npu_runs":1,"duration_only_runs":0,"npu_ms":169.691,"input_bytes":487524,"output_bytes":338008,"segments":[{"begin":0,"end":5,"frames":26,"head_trim":0,"tail_trim":0}],"input_read_ms":0.167,"voice_read_ms":0.497,"pcm_ready_ms":292.971,"main_to_pcm_ms":1380.805,"write_ms":0.249,"neuron":[{"archive":"generator_32.dla","model_created":true,"library_opened":true,"library_ms":21.543,"create_ms":34.808,"ports_ms":0.005,"input_bind_ms":0.005,"transfer_prep_ms":0.000,"sync_ms":169.691,"out_alloc_ms":0.002,"output_conversion_ms":0,"runtime_in_bind_ms":0.001,"runtime_out_bind_ms":0.000,"blocking_runtime_ms":169.689,"enqueue_ms":0.000,"callback_wait_ms":0.000,"async":false,"input_shapes":[[1,512,64],[1,22,3841],[1,128],[1,4483]],"input_port_bytes":[131072,338008,512,17932],"output_shape":[1,22,3841]}]}
+temp_after=370
+Real time (s): 1.691647
+User time (s): 0.843450
+System time (s): 0.778705
+Max RSS (KiB): 452840
+Major faults: 0
+Minor faults: 255791
+File system inputs: 0
+File system outputs: 128
+Voluntary context switches: 187
+Involuntary context switches: 152
+Real time (s): 1.649261
+User time (s): 0.805229
+System time (s): 0.782636
+Max RSS (KiB): 453308
+Major faults: 0
+Minor faults: 255798
+File system inputs: 0
+File system outputs: 128
+Voluntary context switches: 200
+Involuntary context switches: 173
+Real time (s): 1.641761
+User time (s): 0.873949
+System time (s): 0.718850
+Max RSS (KiB): 449844
+Major faults: 0
+Minor faults: 255809
+File system inputs: 0
+File system outputs: 128
+Voluntary context switches: 362
+Involuntary context switches: 173
+Real time (s): 1.723224
+User time (s): 0.875802
+System time (s): 0.759432
+Max RSS (KiB): 453368
+Major faults: 0
+Minor faults: 255836
+File system inputs: 0
+File system outputs: 128
+Voluntary context switches: 475
+Involuntary context switches: 201
+Real time (s): 1.693886
+User time (s): 0.859368
+System time (s): 0.769323
+Max RSS (KiB): 453396
+Major faults: 0
+Minor faults: 255806
+File system inputs: 0
+File system outputs: 128
+Voluntary context switches: 358
+Involuntary context switches: 180

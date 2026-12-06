@@ -1,0 +1,15 @@
+{"model":"smart.onnx","init_ms":1014.352,"offline_ort":true,"env_ms":22.165,"main_to_session_ms":1036.609}
+{"job":0,"iteration":0,"ms":298.638,"samples":19200,"npu_runs":1,"duration_only_runs":0,"npu_ms":167.775,"input_bytes":487524,"output_bytes":338008,"segments":[{"begin":0,"end":5,"frames":32,"head_trim":0,"tail_trim":0}],"input_read_ms":0.103,"voice_read_ms":0.365,"pcm_ready_ms":299.107,"main_to_pcm_ms":1335.847,"write_ms":0.370,"neuron":[{"archive":"generator_32.dla","model_created":true,"library_opened":true,"library_ms":23.454,"create_ms":30.338,"ports_ms":0.004,"input_bind_ms":0.006,"transfer_prep_ms":0.000,"sync_ms":167.775}]}
+{"job":1,"iteration":0,"ms":682.796,"samples":39600,"npu_runs":1,"duration_only_runs":0,"npu_ms":526.008,"input_bytes":1461348,"output_bytes":1013848,"segments":[{"begin":0,"end":14,"frames":66,"head_trim":0,"tail_trim":0}],"input_read_ms":0.102,"voice_read_ms":0.000,"pcm_ready_ms":682.900,"main_to_pcm_ms":2019.373,"write_ms":0.275,"neuron":[{"archive":"generator_96.dla","model_created":true,"library_opened":false,"library_ms":0.000,"create_ms":35.333,"ports_ms":0.005,"input_bind_ms":0.006,"transfer_prep_ms":0.000,"sync_ms":526.008}]}
+{"job":2,"iteration":0,"ms":638.907,"samples":39600,"npu_runs":1,"duration_only_runs":0,"npu_ms":523.973,"input_bytes":1461348,"output_bytes":1013848,"segments":[{"begin":0,"end":14,"frames":66,"head_trim":0,"tail_trim":0}],"input_read_ms":0.065,"voice_read_ms":0.000,"pcm_ready_ms":638.974,"main_to_pcm_ms":2658.775,"write_ms":0.316,"neuron":[{"archive":"generator_96.dla","model_created":false,"library_opened":false,"library_ms":0.000,"create_ms":0.000,"ports_ms":0.000,"input_bind_ms":0.007,"transfer_prep_ms":0.000,"sync_ms":523.973}]}
+{"job":3,"iteration":0,"ms":639.365,"samples":39600,"npu_runs":1,"duration_only_runs":0,"npu_ms":519.426,"input_bytes":1461348,"output_bytes":1013848,"segments":[{"begin":0,"end":14,"frames":66,"head_trim":0,"tail_trim":0}],"input_read_ms":0.064,"voice_read_ms":0.000,"pcm_ready_ms":639.431,"main_to_pcm_ms":3298.688,"write_ms":0.270,"neuron":[{"archive":"generator_96.dla","model_created":false,"library_opened":false,"library_ms":0.000,"create_ms":0.000,"ports_ms":0.000,"input_bind_ms":0.007,"transfer_prep_ms":0.000,"sync_ms":519.426}]}
+Real time (s): 3.609953
+User time (s): 2.270027
+System time (s): 0.729240
+Max RSS (KiB): 459520
+Major faults: 0
+Minor faults: 258726
+File system inputs: 0
+File system outputs: 1088
+Voluntary context switches: 3167
+Involuntary context switches: 245

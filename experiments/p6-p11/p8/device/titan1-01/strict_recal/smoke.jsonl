@@ -1,0 +1,3 @@
+{"model":"bucket.onnx","init_ms":944.130,"env_ms":22.862,"main_to_session_ms":967.074}
+{"job":0,"tokens":16,"iteration":0,"ms":360.825,"samples":39000,"last_archive":"bucket.dla","npu_runs":1,"npu_ms":165.436,"input_bytes":247413,"output_bytes":171622,"input_read_ms":0.139,"voice_read_ms":0.000,"pcm_ready_ms":360.964,"main_to_pcm_ms":1328.105,"write_ms":0.318,"neuron":[{"archive":"bucket.dla","model_created":true,"library_opened":true,"library_ms":19.333,"create_ms":34.987,"ports_ms":0.004,"input_bind_ms":0.013,"transfer_prep_ms":0.000,"sync_ms":165.436}]}
+{"memory":{"pss_kib":322485,"vmhwm_kib":371764,"rss_kib":353648}}

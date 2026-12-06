@@ -1,0 +1,584 @@
+{
+  "base": {
+    "model_run_us": 478802,
+    "cpu_node_work_us": 134012,
+    "cpu_node_wall_union_us": 134012,
+    "neuron_count": 1,
+    "neuron_spans": [
+      {
+        "us": 334082,
+        "name": "kokora_bucket_65/raw_output_kernel_time",
+        "op": "NeuronRun4",
+        "args": {
+          "op_name": "NeuronRun4",
+          "provider": "CPUExecutionProvider",
+          "node_index": "23",
+          "activation_size": "989652",
+          "output_size": "156000",
+          "thread_scheduling_stats": {
+            "main_thread": {
+              "thread_pool_name": "session-1-intra-op",
+              "thread_id": "501709455504",
+              "block_size": [],
+              "core": 5,
+              "Distribution": 0,
+              "DistributionEnqueue": 0,
+              "Run": 0,
+              "Wait": 0,
+              "WaitRevoke": 0
+            },
+            "sub_threads": {
+              "501682447424": {
+                "num_run": 1203,
+                "core": 6
+              },
+              "501681353792": {
+                "num_run": 1189,
+                "core": 7
+              },
+              "489705116736": {
+                "num_run": 1171,
+                "core": 4
+              }
+            }
+          },
+          "parameter_size": "0",
+          "output_type_shape": [
+            {
+              "float": [
+                1,
+                1,
+                7800,
+                5
+              ]
+            }
+          ],
+          "input_type_shape": [
+            {
+              "float": [
+                1,
+                512,
+                130
+              ]
+            },
+            {
+              "float": [
+                1,
+                22,
+                7801
+              ]
+            },
+            {
+              "float": [
+                1,
+                128
+              ]
+            },
+            {
+              "float": [
+                1,
+                9103
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "cpu_top20": [
+      {
+        "name": "ParallelStft20",
+        "op": "ParallelStft20",
+        "us": 22972
+      },
+      {
+        "name": "/decoder/decoder/decode.3/conv1/Conv",
+        "op": "Conv",
+        "us": 5263
+      },
+      {
+        "name": "/decoder/decoder/decode.0/conv1/Conv",
+        "op": "Conv",
+        "us": 4135
+      },
+      {
+        "name": "/decoder/decoder/decode.2/conv2/Conv",
+        "op": "Conv",
+        "us": 4114
+      },
+      {
+        "name": "/decoder/decoder/decode.0/conv2/Conv",
+        "op": "Conv",
+        "us": 4067
+      },
+      {
+        "name": "/decoder/decoder/decode.2/conv1/Conv",
+        "op": "Conv",
+        "us": 4050
+      },
+      {
+        "name": "/decoder/decoder/decode.1/conv1/Conv",
+        "op": "Conv",
+        "us": 3844
+      },
+      {
+        "name": "/decoder/decoder/encode/conv2/Conv",
+        "op": "Conv",
+        "us": 3820
+      },
+      {
+        "name": "/decoder/decoder/decode.1/conv2/Conv",
+        "op": "Conv",
+        "us": 3702
+      },
+      {
+        "name": "/encoder/shared/LSTM",
+        "op": "LSTM",
+        "us": 3342
+      },
+      {
+        "name": "/decoder/decoder/generator/m_source/l_sin_gen/Resize_1",
+        "op": "Resize",
+        "us": 3031
+      },
+      {
+        "name": "/decoder/decoder/decode.3/conv2/Conv",
+        "op": "Conv",
+        "us": 2047
+      },
+      {
+        "name": "/decoder/decoder/encode/conv1/Conv",
+        "op": "Conv",
+        "us": 2040
+      },
+      {
+        "name": "/decoder/decoder/decode.3/pool/ConvTranspose",
+        "op": "ConvTranspose",
+        "us": 1600
+      },
+      {
+        "name": "/decoder/decoder/decode.3/conv1x1/Conv",
+        "op": "Conv",
+        "us": 1486
+      },
+      {
+        "name": "/decoder/decoder/decode.0/conv1x1/Conv",
+        "op": "Conv",
+        "us": 1358
+      },
+      {
+        "name": "/decoder/decoder/generator/m_source/l_sin_gen/Transpose_3",
+        "op": "Transpose",
+        "us": 1357
+      },
+      {
+        "name": "/decoder/decoder/decode.1/conv1x1/Conv",
+        "op": "Conv",
+        "us": 1262
+      },
+      {
+        "name": "/decoder/decoder/decode.2/conv1x1/Conv",
+        "op": "Conv",
+        "us": 1240
+      },
+      {
+        "name": "/encoder/N.1/conv1/Conv",
+        "op": "Conv",
+        "us": 1208
+      }
+    ],
+    "cpu_op_type_top20": {
+      "Conv": 54756,
+      "ParallelStft20": 22972,
+      "MatMul": 17607,
+      "LSTM": 8123,
+      "Add": 4145,
+      "Resize": 3883,
+      "ConvTranspose": 2987,
+      "Transpose": 2560,
+      "Mul": 2049,
+      "Div": 1776,
+      "Unsqueeze": 1162,
+      "Gemm": 1050,
+      "Gather": 993,
+      "ReduceMean": 981,
+      "Sin": 907,
+      "Sub": 888,
+      "Concat": 844,
+      "Greater": 690,
+      "Reshape": 581,
+      "LeakyRelu": 486
+    },
+    "boundary_node_spans": [
+      {
+        "group": "input_bucket_or_masks",
+        "name": "kokora_bucket_65/a_pads",
+        "op": "Concat",
+        "us": 10
+      },
+      {
+        "group": "input_bucket_or_masks",
+        "name": "kokora_bucket_65/a_full",
+        "op": "Pad",
+        "us": 34
+      },
+      {
+        "group": "input_bucket_or_masks",
+        "name": "kokora_bucket_65/b_pads",
+        "op": "Concat",
+        "us": 8
+      },
+      {
+        "group": "input_bucket_or_masks",
+        "name": "kokora_bucket_65/b_full",
+        "op": "Pad",
+        "us": 52
+      },
+      {
+        "group": "input_bucket_or_masks",
+        "name": "kokora_bucket_65/small_mask",
+        "op": "Cast",
+        "us": 13
+      },
+      {
+        "group": "input_bucket_or_masks",
+        "name": "kokora_bucket_65/small_f",
+        "op": "Cast",
+        "us": 8
+      },
+      {
+        "group": "input_bucket_or_masks",
+        "name": "kokora_bucket_65/big_mask",
+        "op": "Cast",
+        "us": 11
+      },
+      {
+        "group": "input_bucket_or_masks",
+        "name": "kokora_bucket_65/big_f",
+        "op": "Cast",
+        "us": 7
+      },
+      {
+        "group": "input_bucket_or_masks",
+        "name": "kokora_bucket_65/meta1d",
+        "op": "Concat",
+        "us": 14
+      }
+    ],
+    "modules_work_us": {
+      "acoustic_decoder": 42468,
+      "plbert": 23154,
+      "cpu_stft": 22972,
+      "excitation_decoder_other": 16976,
+      "f0_noise": 15449,
+      "duration_prosody": 8148,
+      "text_encoder": 2324,
+      "other_or_fused": 982,
+      "bucket_dispatch_crop": 978,
+      "encoder_other_alignment": 404,
+      "input_bucket_or_masks": 157
+    },
+    "session_spans_us": {
+      "model_loading_uri": 369277,
+      "session_initialization": 771957
+    },
+    "audio": {
+      "samples": 39000,
+      "duration_s": 1.625,
+      "exact": true,
+      "snr_db": null,
+      "clipped": 0,
+      "peak": 0.38232421875
+    }
+  },
+  "stft2": {
+    "model_run_us": 491920,
+    "cpu_node_work_us": 145173,
+    "cpu_node_wall_union_us": 145173,
+    "neuron_count": 1,
+    "neuron_spans": [
+      {
+        "us": 336167,
+        "name": "kokora_bucket_65/raw_output_kernel_time",
+        "op": "NeuronRun4",
+        "args": {
+          "op_name": "NeuronRun4",
+          "provider": "CPUExecutionProvider",
+          "node_index": "23",
+          "activation_size": "989652",
+          "output_size": "156000",
+          "thread_scheduling_stats": {
+            "main_thread": {
+              "thread_pool_name": "session-1-intra-op",
+              "thread_id": "520912183440",
+              "block_size": [],
+              "core": 7,
+              "Distribution": 0,
+              "DistributionEnqueue": 0,
+              "Run": 0,
+              "Wait": 0,
+              "WaitRevoke": 0
+            },
+            "sub_threads": {
+              "520885175360": {
+                "num_run": 1201,
+                "core": 4
+              },
+              "520884081728": {
+                "num_run": 1146,
+                "core": 5
+              },
+              "509015745600": {
+                "num_run": 1090,
+                "core": 4
+              }
+            }
+          },
+          "parameter_size": "0",
+          "output_type_shape": [
+            {
+              "float": [
+                1,
+                1,
+                7800,
+                5
+              ]
+            }
+          ],
+          "input_type_shape": [
+            {
+              "float": [
+                1,
+                512,
+                130
+              ]
+            },
+            {
+              "float": [
+                1,
+                22,
+                7801
+              ]
+            },
+            {
+              "float": [
+                1,
+                128
+              ]
+            },
+            {
+              "float": [
+                1,
+                9103
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "cpu_top20": [
+      {
+        "name": "ParallelStft20",
+        "op": "ParallelStft20",
+        "us": 32958
+      },
+      {
+        "name": "/decoder/decoder/decode.3/conv1/Conv",
+        "op": "Conv",
+        "us": 4562
+      },
+      {
+        "name": "/decoder/decoder/decode.2/conv1/Conv",
+        "op": "Conv",
+        "us": 4095
+      },
+      {
+        "name": "/decoder/decoder/decode.1/conv2/Conv",
+        "op": "Conv",
+        "us": 4006
+      },
+      {
+        "name": "/decoder/decoder/decode.0/conv1/Conv",
+        "op": "Conv",
+        "us": 3965
+      },
+      {
+        "name": "/decoder/decoder/decode.1/conv1/Conv",
+        "op": "Conv",
+        "us": 3962
+      },
+      {
+        "name": "/decoder/decoder/decode.2/conv2/Conv",
+        "op": "Conv",
+        "us": 3889
+      },
+      {
+        "name": "/decoder/decoder/decode.0/conv2/Conv",
+        "op": "Conv",
+        "us": 3831
+      },
+      {
+        "name": "/decoder/decoder/encode/conv2/Conv",
+        "op": "Conv",
+        "us": 3708
+      },
+      {
+        "name": "/encoder/shared/LSTM",
+        "op": "LSTM",
+        "us": 3345
+      },
+      {
+        "name": "/decoder/decoder/generator/m_source/l_sin_gen/Resize_1",
+        "op": "Resize",
+        "us": 3104
+      },
+      {
+        "name": "/decoder/decoder/decode.3/conv2/Conv",
+        "op": "Conv",
+        "us": 2083
+      },
+      {
+        "name": "/decoder/decoder/encode/conv1/Conv",
+        "op": "Conv",
+        "us": 1821
+      },
+      {
+        "name": "/decoder/decoder/decode.3/pool/ConvTranspose",
+        "op": "ConvTranspose",
+        "us": 1580
+      },
+      {
+        "name": "/decoder/decoder/decode.2/conv1x1/Conv",
+        "op": "Conv",
+        "us": 1415
+      },
+      {
+        "name": "/decoder/decoder/decode.3/conv1x1/Conv",
+        "op": "Conv",
+        "us": 1351
+      },
+      {
+        "name": "/decoder/decoder/decode.1/conv1x1/Conv",
+        "op": "Conv",
+        "us": 1289
+      },
+      {
+        "name": "/decoder/decoder/decode.0/conv1x1/Conv",
+        "op": "Conv",
+        "us": 1254
+      },
+      {
+        "name": "/encoder/N.1/conv1/Conv",
+        "op": "Conv",
+        "us": 1105
+      },
+      {
+        "name": "/encoder/F0.1/conv1/Conv",
+        "op": "Conv",
+        "us": 1067
+      }
+    ],
+    "cpu_op_type_top20": {
+      "Conv": 53217,
+      "ParallelStft20": 32958,
+      "MatMul": 21164,
+      "LSTM": 8038,
+      "Add": 4144,
+      "Resize": 3848,
+      "ConvTranspose": 2928,
+      "Mul": 2115,
+      "Div": 1789,
+      "Transpose": 1651,
+      "Unsqueeze": 1204,
+      "Gemm": 1153,
+      "ReduceMean": 1056,
+      "Gather": 1038,
+      "Sin": 929,
+      "Sub": 891,
+      "Concat": 890,
+      "Greater": 665,
+      "LeakyRelu": 554,
+      "Reshape": 524
+    },
+    "boundary_node_spans": [
+      {
+        "group": "input_bucket_or_masks",
+        "name": "kokora_bucket_65/a_pads",
+        "op": "Concat",
+        "us": 13
+      },
+      {
+        "group": "input_bucket_or_masks",
+        "name": "kokora_bucket_65/a_full",
+        "op": "Pad",
+        "us": 67
+      },
+      {
+        "group": "input_bucket_or_masks",
+        "name": "kokora_bucket_65/b_pads",
+        "op": "Concat",
+        "us": 10
+      },
+      {
+        "group": "input_bucket_or_masks",
+        "name": "kokora_bucket_65/b_full",
+        "op": "Pad",
+        "us": 154
+      },
+      {
+        "group": "input_bucket_or_masks",
+        "name": "kokora_bucket_65/small_mask",
+        "op": "Cast",
+        "us": 16
+      },
+      {
+        "group": "input_bucket_or_masks",
+        "name": "kokora_bucket_65/small_f",
+        "op": "Cast",
+        "us": 9
+      },
+      {
+        "group": "input_bucket_or_masks",
+        "name": "kokora_bucket_65/big_mask",
+        "op": "Cast",
+        "us": 12
+      },
+      {
+        "group": "input_bucket_or_masks",
+        "name": "kokora_bucket_65/big_f",
+        "op": "Cast",
+        "us": 7
+      },
+      {
+        "group": "input_bucket_or_masks",
+        "name": "kokora_bucket_65/meta1d",
+        "op": "Concat",
+        "us": 23
+      }
+    ],
+    "modules_work_us": {
+      "acoustic_decoder": 41630,
+      "cpu_stft": 32958,
+      "plbert": 26954,
+      "f0_noise": 15294,
+      "excitation_decoder_other": 15283,
+      "duration_prosody": 8221,
+      "text_encoder": 2309,
+      "other_or_fused": 987,
+      "bucket_dispatch_crop": 885,
+      "encoder_other_alignment": 341,
+      "input_bucket_or_masks": 311
+    },
+    "session_spans_us": {
+      "model_loading_uri": 371203,
+      "session_initialization": 743607
+    },
+    "audio": {
+      "samples": 39000,
+      "duration_s": 1.625,
+      "exact": true,
+      "snr_db": null,
+      "clipped": 0,
+      "peak": 0.38232421875
+    }
+  }
+}

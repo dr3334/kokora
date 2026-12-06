@@ -1,0 +1,2 @@
+'D:\kokora\encoder\.venv\Scripts\python.exe' -B -c 'from pathlib import Path; import sys; sys.path.insert(0, sys.argv.pop(1)); import build_late; build_late.DEST = Path(sys.argv.pop(1)); build_late.main()' 'D:\kokora\vocoder' 'D:\kokora\experiments\p6-p11\p9\d96' --scope bucket --sin fold --capacity 96 --fixture 'D:\kokora\experiments\p6-p11\p9\baseline\inputs\cpu66'
+wsl -d Ubuntu-22.04 -- bash /mnt/d/kokora/device/compile_dla.sh /mnt/d/kokora/experiments/p6-p11/p9/d96/bucket96-fold/late.tflite /mnt/d/kokora/experiments/p6-p11/p9/d96/generator_96.dla --relax-fp32

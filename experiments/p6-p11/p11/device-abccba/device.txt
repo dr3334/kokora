@@ -1,0 +1,7 @@
+Titan 1
+mt6897
+mt8792
+36
+aarch64
+Filesystem       Size Used Avail Use% Mounted on
+/dev/block/dm-55 194G 191G  2.6G  99% /mnt/pass_through/0/emulated

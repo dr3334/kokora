@@ -1,0 +1,12 @@
+{
+  "candidate": "noise6_old",
+  "relative_model": "models/original/fc_noise0/model.tflite",
+  "criterion": "highest minimax waveform SNR on dev0-2; tie: smaller TFLite; exact tie: retain original calibration",
+  "finalists": [
+    "noise12_old",
+    "noise6_old",
+    "noise12_recal",
+    "noise6_recal"
+  ],
+  "test_data_used_in_selection": false
+}

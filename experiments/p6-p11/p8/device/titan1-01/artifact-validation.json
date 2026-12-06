@@ -1,0 +1,13 @@
+{
+  "quality_waveforms_verified": 30,
+  "wav_same_as_pcm16": true,
+  "phone_spectra_verified": 4,
+  "strict_waveform_bytes_same_as_legacy": {
+    "test0": true,
+    "test1": true,
+    "test2": true,
+    "test3": true
+  },
+  "memory_snapshots": 20,
+  "temp_directory_cleaned": true
+}

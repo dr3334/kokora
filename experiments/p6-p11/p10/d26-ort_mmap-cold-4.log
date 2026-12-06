@@ -1,0 +1,62 @@
+temp_before=370
+{"model":"smart.onnx","init_ms":576.587,"offline_ort":true,"env_ms":24.239,"main_to_session_ms":600.848,"map_ms":0.047}
+{"job":0,"iteration":0,"ms":312.237,"samples":15600,"npu_runs":1,"duration_only_runs":0,"npu_ms":173.438,"input_bytes":487524,"output_bytes":338008,"segments":[{"begin":0,"end":5,"frames":26,"head_trim":0,"tail_trim":0}],"input_read_ms":0.105,"voice_read_ms":0.418,"pcm_ready_ms":312.760,"main_to_pcm_ms":913.752,"write_ms":0.377,"neuron":[{"archive":"generator_32.dla","model_created":true,"library_opened":true,"library_ms":25.963,"create_ms":44.137,"ports_ms":0.005,"input_bind_ms":0.005,"transfer_prep_ms":0.000,"sync_ms":173.438,"out_alloc_ms":0.001,"output_conversion_ms":0,"runtime_in_bind_ms":0.001,"runtime_out_bind_ms":0.000,"blocking_runtime_ms":173.436,"enqueue_ms":0.000,"callback_wait_ms":0.000,"async":false,"input_shapes":[[1,512,64],[1,22,3841],[1,128],[1,4483]],"input_port_bytes":[131072,338008,512,17932],"output_shape":[1,22,3841]}]}
+{"model":"smart.onnx","init_ms":621.503,"offline_ort":true,"env_ms":24.012,"main_to_session_ms":645.543,"map_ms":0.061}
+{"job":0,"iteration":0,"ms":314.160,"samples":15600,"npu_runs":1,"duration_only_runs":0,"npu_ms":179.441,"input_bytes":487524,"output_bytes":338008,"segments":[{"begin":0,"end":5,"frames":26,"head_trim":0,"tail_trim":0}],"input_read_ms":0.119,"voice_read_ms":0.424,"pcm_ready_ms":314.704,"main_to_pcm_ms":960.381,"write_ms":0.202,"neuron":[{"archive":"generator_32.dla","model_created":true,"library_opened":true,"library_ms":37.887,"create_ms":28.699,"ports_ms":0.005,"input_bind_ms":0.005,"transfer_prep_ms":0.000,"sync_ms":179.441,"out_alloc_ms":0.001,"output_conversion_ms":0,"runtime_in_bind_ms":0.000,"runtime_out_bind_ms":0.000,"blocking_runtime_ms":179.438,"enqueue_ms":0.000,"callback_wait_ms":0.000,"async":false,"input_shapes":[[1,512,64],[1,22,3841],[1,128],[1,4483]],"input_port_bytes":[131072,338008,512,17932],"output_shape":[1,22,3841]}]}
+{"model":"smart.onnx","init_ms":598.301,"offline_ort":true,"env_ms":29.135,"main_to_session_ms":627.472,"map_ms":0.056}
+{"job":0,"iteration":0,"ms":293.274,"samples":15600,"npu_runs":1,"duration_only_runs":0,"npu_ms":175.324,"input_bytes":487524,"output_bytes":338008,"segments":[{"begin":0,"end":5,"frames":26,"head_trim":0,"tail_trim":0}],"input_read_ms":0.103,"voice_read_ms":0.483,"pcm_ready_ms":293.860,"main_to_pcm_ms":921.468,"write_ms":0.295,"neuron":[{"archive":"generator_32.dla","model_created":true,"library_opened":true,"library_ms":21.874,"create_ms":29.041,"ports_ms":0.005,"input_bind_ms":0.005,"transfer_prep_ms":0.000,"sync_ms":175.324,"out_alloc_ms":0.001,"output_conversion_ms":0,"runtime_in_bind_ms":0.001,"runtime_out_bind_ms":0.000,"blocking_runtime_ms":175.321,"enqueue_ms":0.000,"callback_wait_ms":0.000,"async":false,"input_shapes":[[1,512,64],[1,22,3841],[1,128],[1,4483]],"input_port_bytes":[131072,338008,512,17932],"output_shape":[1,22,3841]}]}
+{"model":"smart.onnx","init_ms":587.395,"offline_ort":true,"env_ms":24.693,"main_to_session_ms":612.114,"map_ms":0.058}
+{"job":0,"iteration":0,"ms":312.131,"samples":15600,"npu_runs":1,"duration_only_runs":0,"npu_ms":169.686,"input_bytes":487524,"output_bytes":338008,"segments":[{"begin":0,"end":5,"frames":26,"head_trim":0,"tail_trim":0}],"input_read_ms":0.115,"voice_read_ms":0.444,"pcm_ready_ms":312.691,"main_to_pcm_ms":924.960,"write_ms":0.240,"neuron":[{"archive":"generator_32.dla","model_created":true,"library_opened":true,"library_ms":36.846,"create_ms":36.072,"ports_ms":0.005,"input_bind_ms":0.005,"transfer_prep_ms":0.000,"sync_ms":169.686,"out_alloc_ms":0.001,"output_conversion_ms":0,"runtime_in_bind_ms":0.000,"runtime_out_bind_ms":0.000,"blocking_runtime_ms":169.684,"enqueue_ms":0.000,"callback_wait_ms":0.000,"async":false,"input_shapes":[[1,512,64],[1,22,3841],[1,128],[1,4483]],"input_port_bytes":[131072,338008,512,17932],"output_shape":[1,22,3841]}]}
+{"model":"smart.onnx","init_ms":567.369,"offline_ort":true,"env_ms":26.145,"main_to_session_ms":593.538,"map_ms":0.056}
+{"job":0,"iteration":0,"ms":300.764,"samples":15600,"npu_runs":1,"duration_only_runs":0,"npu_ms":168.489,"input_bytes":487524,"output_bytes":338008,"segments":[{"begin":0,"end":5,"frames":26,"head_trim":0,"tail_trim":0}],"input_read_ms":0.094,"voice_read_ms":0.436,"pcm_ready_ms":301.293,"main_to_pcm_ms":894.941,"write_ms":0.205,"neuron":[{"archive":"generator_32.dla","model_created":true,"library_opened":true,"library_ms":23.651,"create_ms":42.482,"ports_ms":0.005,"input_bind_ms":0.005,"transfer_prep_ms":0.000,"sync_ms":168.489,"out_alloc_ms":0.001,"output_conversion_ms":0,"runtime_in_bind_ms":0.001,"runtime_out_bind_ms":0.000,"blocking_runtime_ms":168.487,"enqueue_ms":0.000,"callback_wait_ms":0.000,"async":false,"input_shapes":[[1,512,64],[1,22,3841],[1,128],[1,4483]],"input_port_bytes":[131072,338008,512,17932],"output_shape":[1,22,3841]}]}
+temp_after=370
+Real time (s): 1.169346
+User time (s): 0.739587
+System time (s): 0.416873
+Max RSS (KiB): 453040
+Major faults: 0
+Minor faults: 97022
+File system inputs: 0
+File system outputs: 128
+Voluntary context switches: 343
+Involuntary context switches: 88
+Real time (s): 1.236778
+User time (s): 0.833869
+System time (s): 0.360392
+Max RSS (KiB): 451084
+Major faults: 0
+Minor faults: 96997
+File system inputs: 0
+File system outputs: 128
+Voluntary context switches: 466
+Involuntary context switches: 112
+Real time (s): 1.182848
+User time (s): 0.773659
+System time (s): 0.389554
+Max RSS (KiB): 453744
+Major faults: 0
+Minor faults: 97015
+File system inputs: 0
+File system outputs: 128
+Voluntary context switches: 327
+Involuntary context switches: 123
+Real time (s): 1.227079
+User time (s): 0.782014
+System time (s): 0.410811
+Max RSS (KiB): 450464
+Major faults: 0
+Minor faults: 96986
+File system inputs: 0
+File system outputs: 128
+Voluntary context switches: 504
+Involuntary context switches: 146
+Real time (s): 1.172757
+User time (s): 0.806315
+System time (s): 0.352073
+Max RSS (KiB): 453672
+Major faults: 0
+Minor faults: 97029
+File system inputs: 0
+File system outputs: 128
+Voluntary context switches: 403
+Involuntary context switches: 90

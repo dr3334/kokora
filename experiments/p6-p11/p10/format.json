@@ -1,0 +1,251 @@
+{
+  "returncode": 0,
+  "format": "ORT",
+  "flatbuffer_identifier": "ORTM",
+  "size": 326498536,
+  "sha256": "4694d937a675af027861a0b730b208558db7e5b81f88d0129268f7d8d2d6a431",
+  "onnx_session_spans_us": {
+    "model_loading_uri": 297571,
+    "session_initialization": 579783
+  },
+  "ort_path": {
+    "status": "compatible",
+    "audio": {
+      "samples": 39000,
+      "duration_s": 1.625,
+      "exact": true,
+      "snr_db": null,
+      "clipped": 0,
+      "peak": 0.38232421875
+    },
+    "session_spans_us": {
+      "session_initialization": 666796
+    },
+    "routes": {
+      "d26": {
+        "samples": 15600,
+        "duration_s": 0.65,
+        "exact": true,
+        "snr_db": null,
+        "clipped": 0,
+        "peak": 0.36898142099380493,
+        "npu_runs": 1,
+        "segments": [
+          {
+            "begin": 0,
+            "end": 5,
+            "frames": 26,
+            "head_trim": 0,
+            "tail_trim": 0
+          }
+        ]
+      },
+      "d65": {
+        "samples": 39000,
+        "duration_s": 1.625,
+        "exact": true,
+        "snr_db": null,
+        "clipped": 0,
+        "peak": 0.38232421875,
+        "npu_runs": 1,
+        "segments": [
+          {
+            "begin": 0,
+            "end": 14,
+            "frames": 65,
+            "head_trim": 0,
+            "tail_trim": 0
+          }
+        ]
+      },
+      "d92": {
+        "samples": 55200,
+        "duration_s": 2.3,
+        "exact": true,
+        "snr_db": null,
+        "clipped": 0,
+        "peak": 0.4329265356063843,
+        "npu_runs": 1,
+        "segments": [
+          {
+            "begin": 0,
+            "end": 27,
+            "frames": 92,
+            "head_trim": 0,
+            "tail_trim": 0
+          }
+        ]
+      },
+      "d146": {
+        "samples": 87600,
+        "duration_s": 3.65,
+        "exact": true,
+        "snr_db": null,
+        "clipped": 0,
+        "peak": 0.6666558384895325,
+        "npu_runs": 1,
+        "segments": [
+          {
+            "begin": 0,
+            "end": 45,
+            "frames": 146,
+            "head_trim": 0,
+            "tail_trim": 0
+          }
+        ]
+      },
+      "boundaries/smart-edge201": {
+        "samples": 151800,
+        "duration_s": 6.325,
+        "exact": true,
+        "snr_db": null,
+        "clipped": 0,
+        "peak": 0.5530518293380737,
+        "npu_runs": 2,
+        "segments": [
+          {
+            "begin": 0,
+            "end": 28,
+            "frames": 147,
+            "head_trim": 0,
+            "tail_trim": 0
+          },
+          {
+            "begin": 28,
+            "end": 45,
+            "frames": 106,
+            "head_trim": 0,
+            "tail_trim": 0
+          }
+        ]
+      }
+    }
+  },
+  "ort_mmap": {
+    "status": "compatible",
+    "audio": {
+      "samples": 39000,
+      "duration_s": 1.625,
+      "exact": true,
+      "snr_db": null,
+      "clipped": 0,
+      "peak": 0.38232421875
+    },
+    "session_spans_us": {
+      "session_initialization": 489280
+    },
+    "routes": {
+      "d26": {
+        "samples": 15600,
+        "duration_s": 0.65,
+        "exact": true,
+        "snr_db": null,
+        "clipped": 0,
+        "peak": 0.36898142099380493,
+        "npu_runs": 1,
+        "segments": [
+          {
+            "begin": 0,
+            "end": 5,
+            "frames": 26,
+            "head_trim": 0,
+            "tail_trim": 0
+          }
+        ]
+      },
+      "d65": {
+        "samples": 39000,
+        "duration_s": 1.625,
+        "exact": true,
+        "snr_db": null,
+        "clipped": 0,
+        "peak": 0.38232421875,
+        "npu_runs": 1,
+        "segments": [
+          {
+            "begin": 0,
+            "end": 14,
+            "frames": 65,
+            "head_trim": 0,
+            "tail_trim": 0
+          }
+        ]
+      },
+      "d92": {
+        "samples": 55200,
+        "duration_s": 2.3,
+        "exact": true,
+        "snr_db": null,
+        "clipped": 0,
+        "peak": 0.4329265356063843,
+        "npu_runs": 1,
+        "segments": [
+          {
+            "begin": 0,
+            "end": 27,
+            "frames": 92,
+            "head_trim": 0,
+            "tail_trim": 0
+          }
+        ]
+      },
+      "d146": {
+        "samples": 87600,
+        "duration_s": 3.65,
+        "exact": true,
+        "snr_db": null,
+        "clipped": 0,
+        "peak": 0.6666558384895325,
+        "npu_runs": 1,
+        "segments": [
+          {
+            "begin": 0,
+            "end": 45,
+            "frames": 146,
+            "head_trim": 0,
+            "tail_trim": 0
+          }
+        ]
+      },
+      "boundaries/smart-edge201": {
+        "samples": 151800,
+        "duration_s": 6.325,
+        "exact": true,
+        "snr_db": null,
+        "clipped": 0,
+        "peak": 0.5530518293380737,
+        "npu_runs": 2,
+        "segments": [
+          {
+            "begin": 0,
+            "end": 28,
+            "frames": 147,
+            "head_trim": 0,
+            "tail_trim": 0
+          },
+          {
+            "begin": 28,
+            "end": 45,
+            "frames": 106,
+            "head_trim": 0,
+            "tail_trim": 0
+          }
+        ]
+      }
+    }
+  },
+  "ort_no_prepack": {
+    "status": "not bit exact",
+    "audio": {
+      "samples": 39000,
+      "duration_s": 1.625,
+      "exact": false,
+      "snr_db": 31.655667841349597,
+      "clipped": 0,
+      "peak": 0.38916015625
+    },
+    "session_spans_us": {
+      "session_initialization": 154919
+    }
+  }
+}

@@ -1,0 +1,516 @@
+{
+  "batch": {
+    "n": 1,
+    "parts": [
+      {
+        "begin": 0,
+        "end": 46,
+        "frames": 127,
+        "archive": "generator_128.dla",
+        "phonemes": "həlˈoʊ wˈɜɹld. ɡʊd mˈɔɹnɪŋ. hˌaʊ kʊd aɪ nˈoʊ? ",
+        "tokens_shape": [
+          1,
+          47
+        ],
+        "frame_count": 127,
+        "capacity": 128,
+        "valid_stft_shape": [
+          1,
+          22,
+          15241
+        ],
+        "valid_waveform_shape": [
+          1,
+          76200
+        ],
+        "archive_input_shapes": [
+          [
+            1,
+            512,
+            256
+          ],
+          [
+            1,
+            22,
+            15361
+          ],
+          [
+            1,
+            128
+          ],
+          [
+            1,
+            17923
+          ]
+        ],
+        "archive_output_shape": [
+          1,
+          22,
+          15361
+        ],
+        "archive_dtype": "FP32"
+      },
+      {
+        "begin": 46,
+        "end": 91,
+        "frames": 127,
+        "archive": "generator_128.dla",
+        "phonemes": "həlˈoʊ wˈɜɹld. ɡʊd mˈɔɹnɪŋ. hˌaʊ kʊd aɪ nˈoʊ?",
+        "tokens_shape": [
+          1,
+          47
+        ],
+        "frame_count": 127,
+        "capacity": 128,
+        "valid_stft_shape": [
+          1,
+          22,
+          15241
+        ],
+        "valid_waveform_shape": [
+          1,
+          76200
+        ],
+        "archive_input_shapes": [
+          [
+            1,
+            512,
+            256
+          ],
+          [
+            1,
+            22,
+            15361
+          ],
+          [
+            1,
+            128
+          ],
+          [
+            1,
+            17923
+          ]
+        ],
+        "archive_output_shape": [
+          1,
+          22,
+          15361
+        ],
+        "archive_dtype": "FP32"
+      }
+    ],
+    "samples": 152400,
+    "audio_s": 6.35,
+    "battery_C_before_after_per_block": [
+      [
+        33.0,
+        33.0
+      ]
+    ],
+    "max_process_hwm_kib": 464816,
+    "max_post_request_pss_kib": 395143,
+    "ms": {
+      "first_model_segment_ms": {
+        "p50": 1104.777,
+        "p95": 1104.777
+      },
+      "first_pcm16_read_ms": {
+        "p50": 1985.32,
+        "p95": 1985.32
+      },
+      "producer_render_done_ms": {
+        "p50": 1984.961,
+        "p95": 1984.961
+      },
+      "last_pcm16_read_ms": {
+        "p50": 1986.085,
+        "p95": 1986.085
+      },
+      "encode_ms": {
+        "p50": 0.471,
+        "p95": 0.471
+      },
+      "pipe_write_ms": {
+        "p50": 0.644,
+        "p95": 0.644
+      },
+      "npu_ms": {
+        "p50": 1362.096,
+        "p95": 1362.096
+      }
+    },
+    "sample_RTF": {
+      "p50": 0.31276929133858267,
+      "p95": 0.31276929133858267
+    },
+    "first_delivery_after_first_segment_ms": {
+      "p50": 880.5429999999999,
+      "p95": 880.5429999999999
+    },
+    "npu_runs": 2,
+    "duration_only_runs": 1,
+    "interface_bytes_in": 3896520,
+    "interface_bytes_out": 2703536,
+    "bitwise_f32_vs_p0": true,
+    "bitwise_pcm16_vs_p0": true,
+    "quality": {
+      "finite": true,
+      "abs_peak": 0.5994581580162048,
+      "samples_abs_gt1": 0,
+      "seams": [
+        {
+          "input_end": 46,
+          "sample": 76200,
+          "abs_step": 0.0016862937482073903,
+          "rms_10ms_before": 0.00016439175305565828,
+          "rms_10ms_after": 4.888724830316001e-07
+        }
+      ]
+    },
+    "first_pcm_before_render_finished": 0,
+    "ideal_playback_min_full_segment_headroom_ms": 3174.2219999999998
+  },
+  "stream": {
+    "n": 1,
+    "parts": [
+      {
+        "begin": 0,
+        "end": 46,
+        "frames": 127,
+        "archive": "generator_128.dla",
+        "phonemes": "həlˈoʊ wˈɜɹld. ɡʊd mˈɔɹnɪŋ. hˌaʊ kʊd aɪ nˈoʊ? ",
+        "tokens_shape": [
+          1,
+          47
+        ],
+        "frame_count": 127,
+        "capacity": 128,
+        "valid_stft_shape": [
+          1,
+          22,
+          15241
+        ],
+        "valid_waveform_shape": [
+          1,
+          76200
+        ],
+        "archive_input_shapes": [
+          [
+            1,
+            512,
+            256
+          ],
+          [
+            1,
+            22,
+            15361
+          ],
+          [
+            1,
+            128
+          ],
+          [
+            1,
+            17923
+          ]
+        ],
+        "archive_output_shape": [
+          1,
+          22,
+          15361
+        ],
+        "archive_dtype": "FP32"
+      },
+      {
+        "begin": 46,
+        "end": 91,
+        "frames": 127,
+        "archive": "generator_128.dla",
+        "phonemes": "həlˈoʊ wˈɜɹld. ɡʊd mˈɔɹnɪŋ. hˌaʊ kʊd aɪ nˈoʊ?",
+        "tokens_shape": [
+          1,
+          47
+        ],
+        "frame_count": 127,
+        "capacity": 128,
+        "valid_stft_shape": [
+          1,
+          22,
+          15241
+        ],
+        "valid_waveform_shape": [
+          1,
+          76200
+        ],
+        "archive_input_shapes": [
+          [
+            1,
+            512,
+            256
+          ],
+          [
+            1,
+            22,
+            15361
+          ],
+          [
+            1,
+            128
+          ],
+          [
+            1,
+            17923
+          ]
+        ],
+        "archive_output_shape": [
+          1,
+          22,
+          15361
+        ],
+        "archive_dtype": "FP32"
+      }
+    ],
+    "samples": 152400,
+    "audio_s": 6.35,
+    "battery_C_before_after_per_block": [
+      [
+        33.0,
+        33.0
+      ]
+    ],
+    "max_process_hwm_kib": 465124,
+    "max_post_request_pss_kib": 395301,
+    "ms": {
+      "first_model_segment_ms": {
+        "p50": 1076.898,
+        "p95": 1076.898
+      },
+      "first_pcm16_read_ms": {
+        "p50": 1077.282,
+        "p95": 1077.282
+      },
+      "producer_render_done_ms": {
+        "p50": 1976.977,
+        "p95": 1976.977
+      },
+      "last_pcm16_read_ms": {
+        "p50": 1976.95,
+        "p95": 1976.95
+      },
+      "encode_ms": {
+        "p50": 0.517,
+        "p95": 0.517
+      },
+      "pipe_write_ms": {
+        "p50": 0.674,
+        "p95": 0.674
+      },
+      "npu_ms": {
+        "p50": 1338.205,
+        "p95": 1338.205
+      }
+    },
+    "sample_RTF": {
+      "p50": 0.3113307086614173,
+      "p95": 0.3113307086614173
+    },
+    "first_delivery_after_first_segment_ms": {
+      "p50": 0.38400000000001455,
+      "p95": 0.38400000000001455
+    },
+    "npu_runs": 2,
+    "duration_only_runs": 1,
+    "interface_bytes_in": 3896520,
+    "interface_bytes_out": 2703536,
+    "bitwise_f32_vs_p0": true,
+    "bitwise_pcm16_vs_p0": true,
+    "quality": {
+      "finite": true,
+      "abs_peak": 0.5994581580162048,
+      "samples_abs_gt1": 0,
+      "seams": [
+        {
+          "input_end": 46,
+          "sample": 76200,
+          "abs_step": 0.0016862937482073903,
+          "rms_10ms_before": 0.00016439175305565828,
+          "rms_10ms_after": 4.888724830316001e-07
+        }
+      ]
+    },
+    "first_pcm_before_render_finished": 1,
+    "ideal_playback_min_full_segment_headroom_ms": 2275.3160000000003
+  },
+  "short": {
+    "n": 1,
+    "parts": [
+      {
+        "begin": 0,
+        "end": 15,
+        "frames": 65,
+        "archive": "generator_65.dla",
+        "phonemes": "həlˈoʊ wˈɜɹld. ",
+        "tokens_shape": [
+          1,
+          16
+        ],
+        "frame_count": 65,
+        "capacity": 65,
+        "valid_stft_shape": [
+          1,
+          22,
+          7801
+        ],
+        "valid_waveform_shape": [
+          1,
+          39000
+        ],
+        "archive_input_shapes": [
+          [
+            1,
+            512,
+            130
+          ],
+          [
+            1,
+            22,
+            7801
+          ],
+          [
+            1,
+            128
+          ],
+          [
+            1,
+            9103
+          ]
+        ],
+        "archive_output_shape": [
+          1,
+          1,
+          7800,
+          5
+        ],
+        "archive_dtype": "FP32"
+      },
+      {
+        "begin": 15,
+        "end": 91,
+        "frames": 183,
+        "archive": "generator_200.dla",
+        "phonemes": "ɡʊd mˈɔɹnɪŋ. hˌaʊ kʊd aɪ nˈoʊ? həlˈoʊ wˈɜɹld. ɡʊd mˈɔɹnɪŋ. hˌaʊ kʊd aɪ nˈoʊ?",
+        "tokens_shape": [
+          1,
+          78
+        ],
+        "frame_count": 183,
+        "capacity": 200,
+        "valid_stft_shape": [
+          1,
+          22,
+          21961
+        ],
+        "valid_waveform_shape": [
+          1,
+          109800
+        ],
+        "archive_input_shapes": [
+          [
+            1,
+            512,
+            400
+          ],
+          [
+            1,
+            22,
+            24001
+          ],
+          [
+            1,
+            128
+          ],
+          [
+            1,
+            28003
+          ]
+        ],
+        "archive_output_shape": [
+          1,
+          22,
+          24001
+        ],
+        "archive_dtype": "FP16"
+      }
+    ],
+    "samples": 148800,
+    "audio_s": 6.2,
+    "battery_C_before_after_per_block": [
+      [
+        33.0,
+        33.0
+      ]
+    ],
+    "max_process_hwm_kib": 468944,
+    "max_post_request_pss_kib": 398991,
+    "ms": {
+      "first_model_segment_ms": {
+        "p50": 633.378,
+        "p95": 633.378
+      },
+      "first_pcm16_read_ms": {
+        "p50": 633.56,
+        "p95": 633.56
+      },
+      "producer_render_done_ms": {
+        "p50": 2047.521,
+        "p95": 2047.521
+      },
+      "last_pcm16_read_ms": {
+        "p50": 2047.482,
+        "p95": 2047.482
+      },
+      "encode_ms": {
+        "p50": 0.548,
+        "p95": 0.548
+      },
+      "pipe_write_ms": {
+        "p50": 1.005,
+        "p95": 1.005
+      },
+      "npu_ms": {
+        "p50": 1370.162,
+        "p95": 1370.162
+      }
+    },
+    "sample_RTF": {
+      "p50": 0.3302390322580645,
+      "p95": 0.3302390322580645
+    },
+    "first_delivery_after_first_segment_ms": {
+      "p50": 0.18199999999990268,
+      "p95": 0.18199999999990268
+    },
+    "npu_runs": 2,
+    "duration_only_runs": 1,
+    "interface_bytes_in": 2511558,
+    "interface_bytes_out": 1212044,
+    "bitwise_f32_vs_p0": false,
+    "bitwise_pcm16_vs_p0": false,
+    "quality": {
+      "finite": true,
+      "abs_peak": 0.7189919948577881,
+      "samples_abs_gt1": 0,
+      "seams": [
+        {
+          "input_end": 15,
+          "sample": 39000,
+          "abs_step": 1.3605600202026835e-07,
+          "rms_10ms_before": 3.077970620955957e-08,
+          "rms_10ms_after": 5.258474275211833e-07
+        }
+      ]
+    },
+    "first_pcm_before_render_finished": 1,
+    "ideal_playback_min_full_segment_headroom_ms": 211.05299999999988
+  }
+}

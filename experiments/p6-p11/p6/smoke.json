@@ -1,0 +1,86 @@
+{
+  "d26-reference": {
+    "profile": "d26-reference.json",
+    "audio": {
+      "samples": 15600,
+      "duration_s": 0.65,
+      "exact": true,
+      "snr_db": null,
+      "clipped": 0,
+      "peak": 0.36898142099380493,
+      "sha256": "0c4944a721e53abfb4afd73fd9c264fbe644efb1d55b902337b53909e808f7de"
+    }
+  },
+  "d26": {
+    "profile": "d26-probe.json",
+    "audio": {
+      "samples": 15600,
+      "duration_s": 0.65,
+      "exact": true,
+      "snr_db": null,
+      "clipped": 0,
+      "peak": 0.36898142099380493,
+      "sha256": "0c4944a721e53abfb4afd73fd9c264fbe644efb1d55b902337b53909e808f7de"
+    }
+  },
+  "d65-reference": {
+    "profile": "d65-reference.json",
+    "audio": {
+      "samples": 39000,
+      "duration_s": 1.625,
+      "exact": true,
+      "snr_db": null,
+      "clipped": 0,
+      "peak": 0.38232421875,
+      "sha256": "072174bc8cd33fd3ac8e30cc68d305ac49b39f8694e91913a49f981bc3beccfb"
+    }
+  },
+  "d65": {
+    "profile": "d65-probe.json",
+    "audio": {
+      "samples": 39000,
+      "duration_s": 1.625,
+      "exact": true,
+      "snr_db": null,
+      "clipped": 0,
+      "peak": 0.38232421875,
+      "sha256": "072174bc8cd33fd3ac8e30cc68d305ac49b39f8694e91913a49f981bc3beccfb"
+    }
+  },
+  "d146-reference": {
+    "profile": "d146-reference.json",
+    "audio": {
+      "samples": 87600,
+      "duration_s": 3.65,
+      "exact": true,
+      "snr_db": null,
+      "clipped": 0,
+      "peak": 0.6666558384895325,
+      "sha256": "de6cc7db1f93b2f3584d2f0176238791070d1b3a78f8f934403890cea8345892"
+    }
+  },
+  "d146": {
+    "profile": "d146-probe.json",
+    "audio": {
+      "samples": 87600,
+      "duration_s": 3.65,
+      "exact": true,
+      "snr_db": null,
+      "clipped": 0,
+      "peak": 0.6666558384895325,
+      "sha256": "de6cc7db1f93b2f3584d2f0176238791070d1b3a78f8f934403890cea8345892"
+    }
+  },
+  "d65-async": {
+    "profile": "d65-async.json",
+    "audio": {
+      "samples": 39000,
+      "duration_s": 1.625,
+      "exact": true,
+      "snr_db": null,
+      "clipped": 0,
+      "peak": 0.38232421875,
+      "sha256": "072174bc8cd33fd3ac8e30cc68d305ac49b39f8694e91913a49f981bc3beccfb"
+    }
+  }
+}
