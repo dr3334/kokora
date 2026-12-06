@@ -1,0 +1,62 @@
+{
+  "p12-synth": {
+    "source": "experiments\\p12\\build\\p12-synth",
+    "bytes": 6194136,
+    "sha256": "06a88a899015291bb6e9acb8ceded4f7c6bb3eb900189cd7beb52a8c64c2c7c4",
+    "reused_read_only": null
+  },
+  "p0-cli": {
+    "source": "experiments\\p0-ort-offline-20261206\\kokora",
+    "bytes": 5922552,
+    "sha256": "aa8f010358d2e168f3cab2e030fdd612173d4eaad0b38d25bac1e83227ee1692",
+    "reused_read_only": "/data/local/tmp/kokora.p0p5.V3IhLD/offline/native"
+  },
+  "verified.onnx": {
+    "source": "experiments\\p0-ort-offline-20261206\\smart-optimized.onnx",
+    "bytes": 325991750,
+    "sha256": "c493039d28aedc6c29c696144b9e8de41f125dadb06f4815c4a7541ae5326448",
+    "reused_read_only": "/data/local/tmp/kokora.p0p5.V3IhLD/offline/smart-verified.onnx"
+  },
+  "verified.ort": {
+    "source": "experiments\\p6-p11\\p10\\smart-lab.ort",
+    "bytes": 326498536,
+    "sha256": "4694d937a675af027861a0b730b208558db7e5b81f88d0129268f7d8d2d6a431",
+    "reused_read_only": null
+  },
+  "libonnxruntime.so": {
+    "source": "hybrid\\build\\jni\\arm64-v8a\\libonnxruntime.so",
+    "bytes": 25831632,
+    "sha256": "4d2318b3849abb8862133d3068fc7e807ed8b2671cc6d83657fff2fcb9e1caad",
+    "reused_read_only": "/data/local/tmp/kokora.p0p5.V3IhLD/offline/libonnxruntime.so"
+  },
+  "af_heart.bin": {
+    "source": "models\\kokoro-v1.0\\voices\\af_heart.bin",
+    "bytes": 522240,
+    "sha256": "d583ccff3cdca2f7fae535cb998ac07e9fcb90f09737b9a41fa2734ec44a8f0b",
+    "reused_read_only": "/data/local/tmp/kokora.p0p5.V3IhLD/offline/../af_heart.bin"
+  },
+  "generator_32.dla": {
+    "source": "vocoder\\bucket32-fold\\late.dla",
+    "bytes": 40751725,
+    "sha256": "6859ed815de997d931f8ad6ae2eb6a04a5b903205791442ce5d9890477c071f7",
+    "reused_read_only": "/data/local/tmp/kokora.p0p5.V3IhLD/offline/generator_32.dla"
+  },
+  "generator_65.dla": {
+    "source": "waveopt\\release65\\wave.dla",
+    "bytes": 41000087,
+    "sha256": "71e92794790fb25c88b51e5184ced0e0e62730530e891f166f1d0824c0f1b5f3",
+    "reused_read_only": "/data/local/tmp/kokora.p0p5.V3IhLD/offline/generator_65.dla"
+  },
+  "generator_128.dla": {
+    "source": "vocoder\\bucket128-fold\\late.dla",
+    "bytes": 40876666,
+    "sha256": "e579b124838f419114d636f1d3073fff870b81bfd72dd3ff010a8da1e7bd74da",
+    "reused_read_only": "/data/local/tmp/kokora.p0p5.V3IhLD/offline/generator_128.dla"
+  },
+  "generator_200.dla": {
+    "source": "vocoder\\bucket200-fold-fp16io\\late.dla",
+    "bytes": 40900379,
+    "sha256": "85ae58d73433ff13fc6d8d16c06fc9b1b7ffa1e51ed48636354952c7833ffba8",
+    "reused_read_only": "/data/local/tmp/kokora.p0p5.V3IhLD/offline/generator_200.dla"
+  }
+}
