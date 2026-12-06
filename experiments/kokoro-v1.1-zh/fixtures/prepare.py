@@ -105,7 +105,7 @@ def chinese_cut_marks(phonemes):
     return marks
 
 
-def prepare(use_mixed):
+def prepare(use_mixed, out=HERE):
     traces = []
     if use_mixed:
         # Same English callback as the official model sample make_zh.py, with provenance.
@@ -141,8 +141,9 @@ def prepare(use_mixed):
     vocab = config["vocab"]
     previous = json.loads((ROOT / "models/kokoro-v1.0/tokenizer.json").read_text(encoding="utf-8"))["model"]["vocab"]
     assert vocab[" "] == 16, "smart space ID assumption would be invalid"
-    dump(HERE / "vocab.json", vocab)
-    dump(HERE / "vocab-diff.json", {
+    out.mkdir(parents=True, exist_ok=True)
+    dump(out / "vocab.json", vocab)
+    dump(out / "vocab-diff.json", {
         "v1_0_size": len(previous), "v1_1_size": len(vocab), "v1_1_embedding_size": config["n_token"],
         "v1_1_only": {key: vocab[key] for key in vocab if key not in previous},
         "v1_0_only": {key: previous[key] for key in previous if key not in vocab},
@@ -167,7 +168,7 @@ def prepare(use_mixed):
         style = np.asarray(reference[l - 1:l], dtype="<f4")
         speed = np.array([1.], dtype="<f4")
         original_ids = np.pad(ids, (1, 1)).reshape(1, -1).astype("<i8")
-        dest = HERE / "cases" / case
+        dest = out / "cases" / case
         onnxdir, smartdir = dest / "onnx", dest / "smart"
         for directory in (onnxdir, smartdir):
             directory.mkdir(parents=True, exist_ok=True)
@@ -203,16 +204,17 @@ def prepare(use_mixed):
         dump(dest / "fixture.json", info)
         rows.append(info)
         print(f"{case}: L={l}, {label} official row {l-1}, ps={phonemes}", flush=True)
-    dump(HERE / ("manifest.json" if use_mixed else "manifest-zh.json"), rows)
+    dump(out / ("manifest.json" if use_mixed else "manifest-zh.json"), rows)
     packages = ["misaki", "cn2an", "jieba", "pypinyin", "pypinyin-dict", "numpy"]
     if use_mixed:
         packages += ["kokoro", "torch", "spacy", "en-core-web-sm"]
-    dump(HERE / ("versions.json" if use_mixed else "versions-zh.json"),
+    dump(out / ("versions.json" if use_mixed else "versions-zh.json"),
          dict((name, md.version(name)) for name in packages))
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--zh-only", action="store_true", help="Use the independent quiet Mandarin branch only")
+    parser.add_argument("--out-dir", type=Path, default=HERE)
     args = parser.parse_args()
-    prepare(not args.zh_only)
+    prepare(not args.zh_only, args.out_dir)

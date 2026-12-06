@@ -1,5 +1,6 @@
 """Put official v1.1-zh weights in Kokoro's release STFT and NPU cut topology."""
 import collections
+import argparse
 import json
 from pathlib import Path
 import re
@@ -98,7 +99,7 @@ def weight_map(m,state):
             patch(0,p+" reciprocal",np.reciprocal(take(p)))
     return got,used
 
-def main():
+def main(out=HERE):
     m=onnx.load(ORIG)
     state=load_checkpoint(CHECKPOINT)
     got,used=weight_map(m,state)
@@ -119,7 +120,8 @@ def main():
         "onnx_unmapped_fp32_initializers":remaining,
         "checkpoint_sources_for_replacement":{k:sorted({x[0] for x in rows}) for k,rows in got.items()},
     }
-    (HERE/"weight-map.json").write_text(json.dumps(audit,indent=2)+"\n",encoding="utf-8")
+    out.mkdir(parents=True, exist_ok=True)
+    (out/"weight-map.json").write_text(json.dumps(audit,indent=2)+"\n",encoding="utf-8")
     print("mapped",len(used),"/",len(state),"unmapped",missing,"remaining float",len(remaining),flush=True)
     for name in [n for n,v in remaining.items() if np.prod(v["shape"])>2]:
         print("unmapped float array",name,remaining[name],flush=True)
@@ -131,10 +133,12 @@ def main():
         if i.name in got:
             i.CopyFrom(numpy_helper.from_array(np.ascontiguousarray(got[i.name][0][1]),i.name))
     onnx.checker.check_model(m)
-    target=HERE/"model.onnx"
+    target=out/"model.onnx"
     tmp=target.with_suffix(".onnx.part")
     onnx.save(m,tmp)
     tmp.replace(target)
 
 if __name__=="__main__":
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--out-dir", type=Path, default=HERE)
+    main(parser.parse_args().out_dir)

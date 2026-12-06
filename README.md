@@ -1,10 +1,67 @@
-# Kokoro / MT6897：5 秒以内每段一次 NPU，长句自动切分
+# Kokoro 中文语音合成：Titan 1 NP7
 
-在 Titan_1（ro.hardware=mt8792，平台 mt6897）上，默认 **smart** 模式使用 WSL NeuroPilot 7 编译的四个 MDLA 5.0 归档。模型自己预测时长：不超过 5 秒整段运行；超过上限才按标点、词或合法音素边界拆分。每个最终段只调一次 NPU，生成的 24 kHz 波形按顺序完整拼接。
+**第一次用：准备工具和授权 SDK，连上 Titan 1，然后运行 `quickstart.ps1`。** 它会下载 Kokoro v1.1-zh 权重和音色、编译 NP7 四档，最后把「请坐，我给你倒杯水。」保存成电脑上的 WAV。以后换一句中文，可以直接复用已编译的模型。
 
-## 直接合成与试听
+## 新机快速开始
 
-当前设备已部署。在仓库根目录运行；新设备或部署目录被清除时加 `--install`。输入是 **Kokoro 音素**，不是自然语言原文。
+### 1. 准备电脑和手机
+
+这条路线在 **Windows 11 + PowerShell 7 + WSL Ubuntu 22.04**、**Titan 1（MT6897、arm64-v8a）** 上验证。电脑和手机都留出可用存储；电脑需要存多份模型，建议预留至少 **5 GB**，手机建议预留 **1 GB**。模型会自动下载，厂商 SDK 不随仓库分发。
+
+| 需要什么 | 怎么准备 |
+|---|---|
+| **Git、PowerShell 7 和 uv** | 在 Windows 终端执行下面三行。[PowerShell 7 安装说明](https://learn.microsoft.com/powershell/scripting/install/installing-powershell-on-windows) · [uv 安装说明](https://docs.astral.sh/uv/getting-started/installation/)。uv 会管理脚本用的 Python 3.11。 |
+| **WSL Ubuntu 22.04** | 没装时在管理员 PowerShell 执行 `wsl --install -d Ubuntu-22.04`。按提示重启并打开一次 Ubuntu，完成初始化。[微软安装说明](https://learn.microsoft.com/windows/wsl/install) |
+| **ADB 和 Android NDK** | 在 [Android Studio 的 SDK Manager](https://developer.android.com/studio/projects/install-ndk) 安装 **Android SDK Platform-Tools**，再勾选 **Show Package Details → NDK (Side by side) → 28.1.13356709**。ADB 未加入 PATH 时，在当前 PowerShell 运行 `$env:Path += ";$env:LOCALAPPDATA\Android\Sdk\platform-tools"`（默认安装路径）。 |
+| **MediaTek NeuroPilot 7 SDK** | 从 [MediaTek NeuroPilot 入口](https://neuropilot.mediatek.com/) 或设备供应方取得授权 SDK。本项目实测为 **7.0.8、目标 MDLA 5.0**。解压后，选包含 `neuron_sdk` 文件夹的那一层；应能看到 `neuron_sdk/host/bin/ncc-tflite` 和 `neuron_sdk/mt6897/include`。 |
+
+```powershell
+winget install --id Git.Git -e
+winget install --id Microsoft.PowerShell -e
+winget install --id astral-sh.uv -e
+```
+
+**接手机：** 打开开发者选项和 USB 调试，连线后在手机上点「允许」。新开一个 **PowerShell 7** 窗口，执行：
+
+```powershell
+adb devices
+adb shell "getprop ro.product.model; getprop ro.board.platform; getprop ro.product.cpu.abi; ls -l /vendor/lib64/libneuron_runtime.7.so"
+```
+
+`adb devices` 里这台设备应显示 `device`，不是 `unauthorized`。第二条应看到 `Titan 1`、`mt6897`、`arm64-v8a` 和 `libneuron_runtime.7.so`。**同芯片但不同固件不一定能用这条原生 NP7 路线**；缺少厂商 Runtime 时，重下载模型也解决不了。
+
+### 2. 复制一条命令，生成第一份 WAV
+
+```powershell
+git clone https://github.com/dr3334/kokora.git
+cd kokora
+.\quickstart.ps1 -NeuronSdk 'D:\np7\neuropilot-sdk-basic-7.0.8-build20240807'
+```
+
+**只需把最后一行的路径换成你的 SDK 解压目录。** 脚本会从 ModelScope 下载官方 **v1.1-zh 权重和两份中文音色**，也会下载供转换用的 v1.0 ONNX 图；合成实际用的是 v1.1 中文权重。随后它会编译 **32 / 65 / 128 / 200** 四档、生成 Android 原生程序，推到手机的临时目录合成。不会替换其他部署，也不会调整音量。Android ORT 1.24.3 的 AAR 会自动从 Maven Central 下载。
+
+看到「**完成。试听文件**」后，在电脑上打开提示的 `speech.wav`。输出在 `experiments/kokoro-v1.1-zh/.quickstart/speech-.../`；相邻的 `result.json` 会列出实际调用的 DLA 档位和 `npu_runs`。默认试听句实测得到 **3.750 秒 WAV**，命中 `generator_200.dla` 一次。这是 **ADB 真机合成、电脑上试听 WAV** 的入口，不是安装 APK。首次要下载和编译，请等它执行完，不要中途拔线。
+
+### 3. 换成自己的中文，不用重新编译
+
+```powershell
+.\quickstart.ps1 -Mode Speak -Text '你好，今天是个好天气。'
+.\quickstart.ps1 -Mode Speak -Text '列车即将进站，请站在安全线以内。' -Voice zm_010
+```
+
+默认是女声 `zf_094`，也可用男声 `zm_010`。快速入口接收普通话文本；暂不接收夹英文的文本，混读复现见[实验报告](experiments/kokoro-v1.1-zh/README.md)。每次合成会重新暂存设备文件并生成新的结果目录，不重编模型。
+
+**常见卡点：**
+
+- **只想下载模型，还没有 SDK：** 执行 `.\quickstart.ps1 -Mode Download`。这一步不用连手机，不会编译或运行 NPU。
+- **ADB 显示 `unauthorized` 或有多台设备：** 解锁手机接受调试授权；多台设备时给命令加 `-Serial '<adb devices 第一列的序列号>'`。
+- **找不到 SDK、NDK 或 Ubuntu：** 检查 `-NeuronSdk` 是否指向包含 `neuron_sdk` 的目录。NDK 或 Ubuntu 在非默认位置时，加 `-Ndk '<NDK 根目录>'` 或 `-WslDistro '<wsl -l -q 显示的名字>'`。
+- **Android ORT 下载失败：** 从 [Maven Central](https://central.sonatype.com/artifact/com.microsoft.onnxruntime/onnxruntime-android/1.24.3) 取得 1.24.3 的 Android AAR，然后在完整命令后加 `-OrtAar '<AAR 的完整路径>'`。
+- **编译失败：** 看终端打印的构建目录中 `raw/compile-32.log`、`compile-65.log` 等日志；只要没生成 WAV，就不要把编译成功当成上板成功。
+
+## v1.0 旧实验入口
+
+原 v1.0 的 **smart** 路线使用四个 MDLA 5.0 归档：5 秒以内单段运行，超时按标点、词或音素边界拆分。下面两条是针对**已有 v1.0 制品和设备部署**的旧入口，不是新用户安装步骤。新用户请回到上面的快速开始。输入是 **Kokoro 音素**，不是自然语言原文。
 
 ~~~powershell
 .\.venv\Scripts\python.exe -X utf8 hybrid/synthesize.py --output hello.wav
@@ -17,7 +74,7 @@ $ph = (Get-Content -Raw -Encoding utf8 vocoder/bucket200-fold-fp16io/long/fixtur
 .\.venv\Scripts\python.exe -X utf8 hybrid/synthesize.py --phonemes "$ph $ph" --output long.wav --segments-dir parts
 ~~~
 
-[短句实机 WAV](segmentation/evidence/demo/001.wav) · [长句实机 WAV（6.350 秒）](segmentation/evidence/demo/002.wav) · [分段音素与时长清单](segmentation/evidence/parts/utterance-002/segments.json)。多条独立句子可重复给 `--phonemes`、指定输出目录，在同一进程复用模型。`--speed` 调语速，`--voice` 指定兼容的音色 BIN。需要**保留整句上下文**时可选 `--mode bucket`：在模型 token 上限以内、预测时长超过 5 秒时走原图 CPU，不改变断句。
+[分段音素与时长清单](segmentation/evidence/parts/utterance-002/segments.json)。旧实机 WAV 不随 Git 分发。多条独立句子可重复给 `--phonemes`、指定输出目录，在同一进程复用模型。`--speed` 调语速，`--voice` 指定兼容的音色 BIN。需要**保留整句上下文**时可选 `--mode bucket`：在模型 token 上限以内、预测时长超过 5 秒时走原图 CPU，不改变断句。
 
 ## 为什么默认不是全 INT8
 

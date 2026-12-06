@@ -1,0 +1,4 @@
+# WSL consumes shell scripts; the v1.1 files below are checked against upstream byte digests.
+*.sh text eol=lf
+/experiments/kokoro-v1.1-zh/source/config.json -text
+/experiments/kokoro-v1.1-zh/source/README.md -text

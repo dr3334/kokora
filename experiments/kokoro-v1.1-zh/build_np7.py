@@ -3,7 +3,7 @@ import argparse
 from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import json
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 import subprocess
 import sys
 
@@ -62,8 +62,11 @@ def bucket_worker(args):
         wave["build"](65, args.out / "bucket-fold/late.tflite", args.out / "wave65.tflite")
 
 
-def linux(path):
-    return "/mnt/d/kokora/" + path.relative_to(ROOT).as_posix()
+def compiler_command(distro, wsl_root, sdk_host, source, target):
+    root = PurePosixPath(wsl_root)
+    env = ["env", f"NEURON_SDK_HOST={sdk_host}"] if sdk_host else []
+    return ["wsl", "-d", distro, "--", *env, "bash", str(root / "device/compile_dla.sh"),
+            str(root / source), str(root / target), "--relax-fp32"]
 
 
 def assets(args):
@@ -96,12 +99,19 @@ def main():
     p.add_argument("--fixture", type=Path, required=True, help="One real v1.1 utterance of d<=32")
     p.add_argument("--out", type=Path, required=True)
     p.add_argument("--compile-jobs", type=int, default=2)
+    p.add_argument("--wsl-distro", default="Ubuntu-22.04")
+    p.add_argument("--wsl-root", default="/mnt/d/kokora", help="Linux path to this checkout")
+    p.add_argument("--sdk-host", help="Linux path to neuron_sdk/host")
     p.add_argument("--bucket", type=int, choices=CAPS, help=argparse.SUPPRESS)
     args = p.parse_args()
     for field in ("model", "abi", "fixture", "out"):
         setattr(args, field, getattr(args, field).resolve())
     if not args.out.is_relative_to(HERE):
         p.error("Build must be within the v1.1 isolated experiment")
+    if not args.wsl_root.startswith("/") or args.sdk_host and not args.sdk_host.startswith("/"):
+        p.error("--wsl-root and --sdk-host must be absolute Linux paths")
+    if args.compile_jobs < 1:
+        p.error("--compile-jobs must be positive")
     if args.bucket:
         return bucket_worker(args)
     args.out.mkdir(parents=True, exist_ok=False)
@@ -118,9 +128,11 @@ def main():
         commands[f"export-{cap}"] = [sys.executable, "-B", __file__, "--model", args.model,
                                     "--abi", args.abi, "--fixture", args.fixture, "--out",
                                     args.out, "--bucket", cap]
-        commands[f"compile-{cap}"] = ["wsl", "-d", "Ubuntu-22.04", "--", "bash",
-                                      linux(ROOT / "device/compile_dla.sh"), linux(source),
-                                      linux(args.out / f"generator_{cap}.dla"), "--relax-fp32"]
+        archive = args.out / f"generator_{cap}.dla"
+        commands[f"compile-{cap}"] = compiler_command(
+            args.wsl_distro, args.wsl_root, args.sdk_host,
+            source.relative_to(ROOT).as_posix(), archive.relative_to(ROOT).as_posix(),
+        )
     dump(args.out / "commands.json", {k: list(map(str, v)) for k, v in commands.items()})
     with ThreadPoolExecutor(max_workers=args.compile_jobs) as executor:
         pending = []

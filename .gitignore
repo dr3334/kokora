@@ -1,6 +1,7 @@
 .venv/
 .frontend/
 .numpy126/
+.quickstart/
 __pycache__/
 *.pyc
 .pytest_cache/
