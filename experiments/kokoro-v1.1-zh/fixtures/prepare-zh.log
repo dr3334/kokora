@@ -1,0 +1,13 @@
+Building prefix dict from the default dictionary ...
+Dumping model to file cache C:\Users\local\AppData\Local\Temp\jieba.cache
+Loading model cost 0.575 seconds.
+Prefix dict has been built successfully.
+zh_tiny: L=4, zf_094 official row 3, ps=ㄏㄠ3.
+zh_short: L=7, zf_094 official row 6, ps=ㄋㄧ2ㄏㄠ3.
+zh_short_male: L=7, zm_010 official row 6, ps=ㄒㄝ4ㄒㄝ5.
+zh_medium_short: L=28, zf_094 official row 27, ps=ㄑ应3/ㄗ我4, 我3ㄍㄟ2ㄋㄧ3/ㄉㄠ4ㄅㄟ1ㄕ为3.
+zh_medium: L=37, zf_094 official row 36, ps=ㄗㄠ3ㄕㄤ4ㄏㄠ3, ㄐ阴1ㄊ言1/ㄕ十4/ㄍㄜ5/ㄏㄠ3/ㄊ言1ㄑㄧ4.
+zh_medium_male: L=49, zm_010 official row 48, ps=ㄌㄝ4ㄔㄜ1/ㄐㄧ2ㄐ阳1/ㄐ阴4ㄓㄢ4, ㄑ应3/ㄓㄢ4/ㄗㄞ4/ㄢ1ㄑ元2ㄒ言4/ㄧ3ㄋㄟ4.
+zh_long: L=83, zf_094 official row 82, ps=ㄗㄠ3ㄕㄤ4ㄏㄠ3, ㄐ阴1ㄊ言1/ㄕ十4/ㄍㄜ5/ㄏㄠ3/ㄊ言1ㄑㄧ4. ㄔ十1/ㄍ我5/ㄗㄠ3ㄈㄢ4, 我3ㄇㄣ5/ㄧ4ㄑㄧ3/ㄑㄩ4/ㄍ中1元2/ㄙㄢ4ㄅㄨ4.
+zh_long_male: L=73, zm_010 official row 72, ps=ㄩ3/ㄊ应2/ㄌㄜ5, ㄎ中1ㄑㄧ4/ㄏㄣ3/ㄑ应1ㄒ阴1. ㄒ压4ㄅㄢ1/ㄧ3ㄏㄡ4, 我3ㄇㄣ5/ㄉㄠ4/ㄏㄜ2ㄅ言1/ㄗㄡ3ㄗㄡ5/ㄅㄚ5.
+zh_multisegment: L=98, zf_094 official row 97, ps=ㄏ万1应2/ㄌㄞ2ㄉㄠ4/ㄩ3阴1/ㄕ十2言4. ㄓㄜ4ㄌㄧ3/ㄏ为4/ㄓㄨ2ㄐㄩ4/ㄅㄛ1ㄈㄤ4/ㄓ中1文2. ㄑ应3/ㄌ又2ㄧ4/ㄊ应2ㄉ文4/ㄏㄜ2/ㄕㄥ1阴1/ㄕ十4ㄈㄡ3/ㄗㄭ4ㄖㄢ2.

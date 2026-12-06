@@ -1,0 +1,12 @@
+{
+  "misaki": "0.9.4",
+  "cn2an": "0.5.24",
+  "jieba": "0.42.1",
+  "pypinyin": "0.55.0",
+  "pypinyin-dict": "0.9.0",
+  "numpy": "1.26.4",
+  "kokoro": "0.9.4",
+  "torch": "2.9.1+cpu",
+  "spacy": "3.7.5",
+  "en-core-web-sm": "3.7.1"
+}

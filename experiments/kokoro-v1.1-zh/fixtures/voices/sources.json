@@ -1,0 +1,16 @@
+{
+  "zf_094": {
+    "file": "voices/zf_094.pt",
+    "revision": "3bb92ed837a15179e8ccae96912cf71b196279ee",
+    "url": "https://modelscope.cn/api/v1/models/hexgrad/Kokoro-82M-v1.1-zh/repo?Revision=3bb92ed837a15179e8ccae96912cf71b196279ee&FilePath=voices%2Fzf_094.pt",
+    "bytes": 523331,
+    "modelscope_sha256": "c8ca9d1762d7f2f8c94717e3e4db803eccf695f96621ef7063ac8e92b81e30c1"
+  },
+  "zm_010": {
+    "file": "voices/zm_010.pt",
+    "revision": "3bb92ed837a15179e8ccae96912cf71b196279ee",
+    "url": "https://modelscope.cn/api/v1/models/hexgrad/Kokoro-82M-v1.1-zh/repo?Revision=3bb92ed837a15179e8ccae96912cf71b196279ee&FilePath=voices%2Fzm_010.pt",
+    "bytes": 523331,
+    "modelscope_sha256": "d2eeba86192eee269f600ca6821038034abd017532a1fe68ff7b0e86c2983b2a"
+  }
+}

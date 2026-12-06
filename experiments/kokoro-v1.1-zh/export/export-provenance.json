@@ -1,0 +1,32 @@
+{
+  "v1_1_zh_official_acquisition": "source/sources.json",
+  "independent_onnx": {
+    "name": "modelscope-onnx.onnx",
+    "sha256": "94b973941b1852754f979be5d5e20be666d5c81d9bb886b88ae1dc85c9b895ca",
+    "bytes": 339369442,
+    "revision": "ef182a64cb117e083b862b9d6f09fe229661e31c",
+    "url": "https://modelscope.cn/api/v1/models/onnx-community/Kokoro-82M-v1.1-zh-ONNX/repo?Revision=ef182a64cb117e083b862b9d6f09fe229661e31c&FilePath=onnx/model.onnx"
+  },
+  "release_layout_onnx": {
+    "name": "model.onnx",
+    "sha256": "306b15d6f56f8c53bf68028c8ff25a9efc8ef449a5c0b3f22027f1e409044186",
+    "bytes": 325532232
+  },
+  "inputs": {
+    "input_ids": "INT64[1,L]",
+    "style": "FP32[1,256]",
+    "speed": "FP32[1]"
+  },
+  "output": {
+    "waveform": "FP32[1,600d]",
+    "excitation": "deterministic",
+    "scale_relative_to_default_checkpoint_native_istft": "~1.5 before common 2/3 correction"
+  },
+  "internal": {
+    "duration": "/encoder/Gather_output_0",
+    "acoustic": "/decoder/decoder/decode.3/Div_4_output_0",
+    "excitation": "/decoder/decoder/generator/Concat_3_output_0",
+    "style": "/decoder/Slice_output_0",
+    "spectral": "/decoder/decoder/generator/conv_post/Conv_output_0"
+  }
+}

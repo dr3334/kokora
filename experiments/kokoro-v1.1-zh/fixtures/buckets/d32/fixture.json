@@ -1,0 +1,70 @@
+{
+  "name": "zh_short_male",
+  "text": "谢谢。",
+  "phonemes": "ㄒㄝ4ㄒㄝ5.",
+  "content_token_ids": [
+    93,
+    105,
+    173,
+    93,
+    105,
+    170,
+    4
+  ],
+  "onnx_input_ids": [
+    [
+      0,
+      93,
+      105,
+      173,
+      93,
+      105,
+      170,
+      4,
+      0
+    ]
+  ],
+  "voice": "zm_010",
+  "speed": 1.5,
+  "phoneme_length": 7,
+  "official_pack_shape": [
+    510,
+    1,
+    256
+  ],
+  "official_style_row_zero_based": 6,
+  "existing_smart_style_row_zero_based": 7,
+  "smart_voice_bank_shape": [
+    511,
+    256
+  ],
+  "english_callback": [],
+  "cuts": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    4
+  ],
+  "validation": "measured from exact v1.1-zh canonical ONNX duration prefix on ORT CPU host",
+  "onnx_inputs_dir": "buckets/d32/onnx",
+  "smart_inputs_dir": "buckets/d32/smart",
+  "frontend": "misaki ZHG2P(version='1.1')",
+  "capacity": 32,
+  "d": 31,
+  "duration_frames": [
+    9,
+    2,
+    2,
+    3,
+    3,
+    3,
+    5,
+    3,
+    1
+  ],
+  "pcm_samples": 18600,
+  "audio_seconds": 0.775
+}

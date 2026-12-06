@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "D:\kokora\experiments\kokoro-v1.1-zh\fixtures\prepare.py", line 218, in <module>
+    prepare(not args.zh_only)
+  File "D:\kokora\experiments\kokoro-v1.1-zh\fixtures\prepare.py", line 112, in prepare
+    from kokoro import KPipeline
+  File "D:\kokora\experiments\kokoro-v1.1-zh\fixtures\.frontend\Lib\site-packages\kokoro\__init__.py", line 23, in <module>
+    from .pipeline import KPipeline
+  File "D:\kokora\experiments\kokoro-v1.1-zh\fixtures\.frontend\Lib\site-packages\kokoro\pipeline.py", line 5, in <module>
+    from misaki import en, espeak
+  File "D:\kokora\experiments\kokoro-v1.1-zh\fixtures\.frontend\Lib\site-packages\misaki\en.py", line 10, in <module>
+    import spacy
+  File "D:\kokora\experiments\kokoro-v1.1-zh\fixtures\.frontend\Lib\site-packages\spacy\__init__.py", line 16, in <module>
+    from .cli.info import info  # noqa: F401
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kokora\experiments\kokoro-v1.1-zh\fixtures\.frontend\Lib\site-packages\spacy\cli\__init__.py", line 4, in <module>
+    from . import download as download_module  # noqa: F401
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\kokora\experiments\kokoro-v1.1-zh\fixtures\.frontend\Lib\site-packages\spacy\cli\download.py", line 19, in <module>
+    from ._util import SDIST_SUFFIX, WHEEL_SUFFIX, Arg, Opt, app
+  File "D:\kokora\experiments\kokoro-v1.1-zh\fixtures\.frontend\Lib\site-packages\spacy\cli\_util.py", line 22, in <module>
+    from click import NoSuchOption
+ModuleNotFoundError: No module named 'click'

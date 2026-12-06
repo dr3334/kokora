@@ -1,0 +1,305 @@
+{
+  "zh_short": {
+    "frames": 98,
+    "duration": [
+      32,
+      2,
+      2,
+      3,
+      4,
+      6,
+      31,
+      17,
+      1
+    ],
+    "duration_equal_with_community": true,
+    "acoustic": {
+      "shape": [
+        1,
+        512,
+        196
+      ],
+      "peak_delta": 2.9087066650390625e-05,
+      "relative_l2": 3.3527560274118237e-07,
+      "snr_db": 129.49196096127017,
+      "exact": false
+    },
+    "style": {
+      "shape": [
+        1,
+        128
+      ],
+      "peak_delta": 0.0,
+      "relative_l2": 0.0,
+      "snr_db": null,
+      "exact": true
+    },
+    "release_vs_default_istft_rms_ratio": 1.4999999565608668,
+    "canonical_vs_independent_default_istft_math": {
+      "shape": [
+        58800
+      ],
+      "peak_delta": 0.16287517227912413,
+      "relative_l2": 0.49999995656135654,
+      "snr_db": 6.020600667886184,
+      "exact": false
+    },
+    "two_thirds_canonical_vs_default_istft_math": {
+      "shape": [
+        58800
+      ],
+      "peak_delta": 3.0695756278518555e-06,
+      "relative_l2": 5.715155373188383e-07,
+      "snr_db": 124.8594391660875,
+      "exact": false
+    },
+    "independent_stochastic_waveform_not_waveform_gate": {
+      "shape": [
+        58800
+      ],
+      "peak_delta": 0.21176083013415337,
+      "relative_l2": 0.6143308851948021,
+      "snr_db": 4.231953003636521,
+      "exact": false
+    },
+    "common_excitation_spectral": {
+      "shape": [
+        1,
+        22,
+        11761
+      ],
+      "peak_delta": 3.24249267578125e-05,
+      "relative_l2": 2.3130651569851248e-07,
+      "snr_db": 132.71624266736723,
+      "exact": false
+    },
+    "common_excitation_waveform": {
+      "shape": [
+        58800
+      ],
+      "peak_delta": 0.20213188230991364,
+      "relative_l2": 0.6205692066671736,
+      "snr_db": 4.144195567828594,
+      "exact": false
+    }
+  },
+  "zh_medium_short": {
+    "frames": 150,
+    "duration": [
+      33,
+      3,
+      3,
+      2,
+      2,
+      3,
+      5,
+      4,
+      1,
+      3,
+      2,
+      3,
+      2,
+      2,
+      3,
+      2,
+      2,
+      1,
+      1,
+      2,
+      3,
+      3,
+      2,
+      3,
+      4,
+      4,
+      5,
+      31,
+      15,
+      1
+    ],
+    "duration_equal_with_community": true,
+    "acoustic": {
+      "shape": [
+        1,
+        512,
+        300
+      ],
+      "peak_delta": 4.100799560546875e-05,
+      "relative_l2": 3.381341735295012e-07,
+      "snr_db": 129.41821870090513,
+      "exact": false
+    },
+    "style": {
+      "shape": [
+        1,
+        128
+      ],
+      "peak_delta": 0.0,
+      "relative_l2": 0.0,
+      "snr_db": null,
+      "exact": true
+    },
+    "release_vs_default_istft_rms_ratio": 1.4999999550530574,
+    "canonical_vs_independent_default_istft_math": {
+      "shape": [
+        90000
+      ],
+      "peak_delta": 0.13283111646635276,
+      "relative_l2": 0.49999995505340356,
+      "snr_db": 6.020600694082013,
+      "exact": false
+    },
+    "two_thirds_canonical_vs_default_istft_math": {
+      "shape": [
+        90000
+      ],
+      "peak_delta": 3.194818262623845e-06,
+      "relative_l2": 4.807381960747192e-07,
+      "snr_db": 126.36182741033046,
+      "exact": false
+    },
+    "independent_stochastic_waveform_not_waveform_gate": {
+      "shape": [
+        90000
+      ],
+      "peak_delta": 0.23329627513885498,
+      "relative_l2": 0.6239860072060236,
+      "snr_db": 4.096502983958819,
+      "exact": false
+    },
+    "common_excitation_spectral": {
+      "shape": [
+        1,
+        22,
+        18001
+      ],
+      "peak_delta": 2.5928020477294922e-05,
+      "relative_l2": 2.4132726802423387e-07,
+      "snr_db": 132.34787207128247,
+      "exact": false
+    },
+    "common_excitation_waveform": {
+      "shape": [
+        90000
+      ],
+      "peak_delta": 0.19022338092327118,
+      "relative_l2": 0.6107394416378031,
+      "snr_db": 4.282880646012362,
+      "exact": false
+    }
+  },
+  "zh_medium": {
+    "frames": 181,
+    "duration": [
+      33,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      5,
+      10,
+      2,
+      3,
+      2,
+      3,
+      3,
+      3,
+      4,
+      3,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      2,
+      2,
+      2,
+      3,
+      3,
+      4,
+      3,
+      5,
+      32,
+      15,
+      1
+    ],
+    "duration_equal_with_community": true,
+    "acoustic": {
+      "shape": [
+        1,
+        512,
+        362
+      ],
+      "peak_delta": 5.137920379638672e-05,
+      "relative_l2": 3.389467216577133e-07,
+      "snr_db": 129.39737124587998,
+      "exact": false
+    },
+    "style": {
+      "shape": [
+        1,
+        128
+      ],
+      "peak_delta": 0.0,
+      "relative_l2": 0.0,
+      "snr_db": null,
+      "exact": true
+    },
+    "release_vs_default_istft_rms_ratio": 1.4999999612187238,
+    "canonical_vs_independent_default_istft_math": {
+      "shape": [
+        108600
+      ],
+      "peak_delta": 0.17898879723022804,
+      "relative_l2": 0.4999999612190356,
+      "snr_db": 6.0206005869740045,
+      "exact": false
+    },
+    "two_thirds_canonical_vs_default_istft_math": {
+      "shape": [
+        108600
+      ],
+      "peak_delta": 3.2900089640443627e-06,
+      "relative_l2": 4.5612112400617385e-07,
+      "snr_db": 126.81839628257092,
+      "exact": false
+    },
+    "independent_stochastic_waveform_not_waveform_gate": {
+      "shape": [
+        108600
+      ],
+      "peak_delta": 0.31943630427122116,
+      "relative_l2": 0.6388959159086729,
+      "snr_db": 3.891397761038405,
+      "exact": false
+    },
+    "common_excitation_spectral": {
+      "shape": [
+        1,
+        22,
+        21721
+      ],
+      "peak_delta": 7.390975952148438e-05,
+      "relative_l2": 3.7425961974541913e-07,
+      "snr_db": 128.53654055991674,
+      "exact": false
+    },
+    "common_excitation_waveform": {
+      "shape": [
+        108600
+      ],
+      "peak_delta": 0.2392055094242096,
+      "relative_l2": 0.6202786703468385,
+      "snr_db": 4.148263055080086,
+      "exact": false
+    }
+  }
+}

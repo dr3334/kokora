@@ -1,0 +1,8 @@
+{
+  "misaki": "0.9.4",
+  "cn2an": "0.5.24",
+  "jieba": "0.42.1",
+  "pypinyin": "0.55.0",
+  "pypinyin-dict": "0.9.0",
+  "numpy": "2.2.6"
+}

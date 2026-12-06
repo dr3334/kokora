@@ -1,0 +1,166 @@
+{
+  "manifest": "manifest.json",
+  "fixture_rows": 13,
+  "measured_buckets": {
+    "32": 31,
+    "65": 64,
+    "128": 98,
+    "200": 150
+  },
+  "validation": "ONNX and smart raw input contracts, vocabulary, Chinese tone/separator cut guards, bank-row equality",
+  "rows": [
+    {
+      "case": "zh_tiny",
+      "source": "cases/zh_tiny/onnx",
+      "L": 4,
+      "style_official": 3,
+      "style_smart": 4,
+      "native_byte_abi_exact": true,
+      "full_voice_exact": true
+    },
+    {
+      "case": "zh_short",
+      "source": "cases/zh_short/onnx",
+      "L": 7,
+      "style_official": 6,
+      "style_smart": 7,
+      "native_byte_abi_exact": true,
+      "full_voice_exact": true
+    },
+    {
+      "case": "zh_short_male",
+      "source": "cases/zh_short_male/onnx",
+      "L": 7,
+      "style_official": 6,
+      "style_smart": 7,
+      "native_byte_abi_exact": true,
+      "full_voice_exact": true
+    },
+    {
+      "case": "zh_medium_short",
+      "source": "cases/zh_medium_short/onnx",
+      "L": 28,
+      "style_official": 27,
+      "style_smart": 28,
+      "native_byte_abi_exact": true,
+      "full_voice_exact": true
+    },
+    {
+      "case": "zh_medium",
+      "source": "cases/zh_medium/onnx",
+      "L": 37,
+      "style_official": 36,
+      "style_smart": 37,
+      "native_byte_abi_exact": true,
+      "full_voice_exact": true
+    },
+    {
+      "case": "zh_medium_male",
+      "source": "cases/zh_medium_male/onnx",
+      "L": 49,
+      "style_official": 48,
+      "style_smart": 49,
+      "native_byte_abi_exact": true,
+      "full_voice_exact": true
+    },
+    {
+      "case": "zh_long",
+      "source": "cases/zh_long/onnx",
+      "L": 83,
+      "style_official": 82,
+      "style_smart": 83,
+      "native_byte_abi_exact": true,
+      "full_voice_exact": true
+    },
+    {
+      "case": "zh_long_male",
+      "source": "cases/zh_long_male/onnx",
+      "L": 73,
+      "style_official": 72,
+      "style_smart": 73,
+      "native_byte_abi_exact": true,
+      "full_voice_exact": true
+    },
+    {
+      "case": "zh_multisegment",
+      "source": "cases/zh_multisegment/onnx",
+      "L": 98,
+      "style_official": 97,
+      "style_smart": 98,
+      "native_byte_abi_exact": true,
+      "full_voice_exact": true
+    },
+    {
+      "case": "mixed_short",
+      "source": "cases/mixed_short/onnx",
+      "L": 22,
+      "style_official": 21,
+      "style_smart": 22,
+      "native_byte_abi_exact": true,
+      "full_voice_exact": true
+    },
+    {
+      "case": "mixed_medium",
+      "source": "cases/mixed_medium/onnx",
+      "L": 40,
+      "style_official": 39,
+      "style_smart": 40,
+      "native_byte_abi_exact": true,
+      "full_voice_exact": true
+    },
+    {
+      "case": "mixed_medium_male",
+      "source": "cases/mixed_medium_male/onnx",
+      "L": 46,
+      "style_official": 45,
+      "style_smart": 46,
+      "native_byte_abi_exact": true,
+      "full_voice_exact": true
+    },
+    {
+      "case": "mixed_long",
+      "source": "cases/mixed_long/onnx",
+      "L": 97,
+      "style_official": 96,
+      "style_smart": 97,
+      "native_byte_abi_exact": true,
+      "full_voice_exact": true
+    },
+    {
+      "case": "zh_short_male",
+      "source": "buckets/d32/onnx",
+      "L": 7,
+      "style_official": 6,
+      "style_smart": 7,
+      "native_byte_abi_exact": true,
+      "full_voice_exact": true
+    },
+    {
+      "case": "zh_tiny",
+      "source": "buckets/d65/onnx",
+      "L": 4,
+      "style_official": 3,
+      "style_smart": 4,
+      "native_byte_abi_exact": true,
+      "full_voice_exact": true
+    },
+    {
+      "case": "zh_short",
+      "source": "buckets/d128/onnx",
+      "L": 7,
+      "style_official": 6,
+      "style_smart": 7,
+      "native_byte_abi_exact": true,
+      "full_voice_exact": true
+    },
+    {
+      "case": "zh_medium_short",
+      "source": "buckets/d200/onnx",
+      "L": 28,
+      "style_official": 27,
+      "style_smart": 28,
+      "native_byte_abi_exact": true,
+      "full_voice_exact": true
+    }
+  ]
+}

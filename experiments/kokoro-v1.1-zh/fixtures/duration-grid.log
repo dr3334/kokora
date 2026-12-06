@@ -1,0 +1,13 @@
+Nominal zh_tiny: d=86, D=128
+Nominal zh_short: d=98, D=128
+Nominal zh_short_male: d=46, D=65
+Nominal zh_medium_short: d=150, D=200
+Nominal zh_medium: d=181, D=200
+Nominal zh_medium_male: d=170, D=200
+Nominal zh_long: d=265, D=smart split
+Nominal zh_long_male: d=214, D=smart split
+Nominal zh_multisegment: d=336, D=smart split
+Bucket 32: zh_short_male d=31 speed=1.5
+Bucket 65: zh_tiny d=64 speed=1.35
+Bucket 128: zh_short d=98 speed=1.0
+Bucket 200: zh_medium_short d=150 speed=1.0

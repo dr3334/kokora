@@ -1,0 +1,26 @@
+{
+  "zh_medium_short": {
+    "seed_original_stochastic_path": 1112602,
+    "duration_equal": true,
+    "frames": 150,
+    "samples": 90000,
+    "seconds": 3.75,
+    "common_excitation_official_vs_corrected_onnx_snr_db": 97.101580382142,
+    "common_excitation_official_vs_corrected_onnx_peak_error": 8.247792720794678e-06,
+    "native_stochastic_torch_vs_deterministic_onnx_not_a_gate_snr_db": 13.446292807571725,
+    "native_stochastic_peak": 0.2899397909641266,
+    "native_stochastic_clips": 0
+  },
+  "zh_short": {
+    "seed_original_stochastic_path": 1112603,
+    "duration_equal": true,
+    "frames": 98,
+    "samples": 58800,
+    "seconds": 2.45,
+    "common_excitation_official_vs_corrected_onnx_snr_db": 100.03474917703919,
+    "common_excitation_official_vs_corrected_onnx_peak_error": 4.172325134277344e-06,
+    "native_stochastic_torch_vs_deterministic_onnx_not_a_gate_snr_db": 17.645784796051785,
+    "native_stochastic_peak": 0.35848701000213623,
+    "native_stochastic_clips": 0
+  }
+}

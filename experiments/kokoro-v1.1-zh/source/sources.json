@@ -1,0 +1,23 @@
+[
+  {
+    "path": "config.json",
+    "sha256": "bc333efa5ce4ceff433c8c8e5d027a1eca0166001e4e4a62bea2d26ff7a46890",
+    "bytes": 3228,
+    "revision": "3bb92ed837a15179e8ccae96912cf71b196279ee",
+    "url": "https://modelscope.cn/api/v1/models/hexgrad/Kokoro-82M-v1.1-zh/repo?Revision=3bb92ed837a15179e8ccae96912cf71b196279ee&FilePath=config.json"
+  },
+  {
+    "path": "README.md",
+    "sha256": "02ed578bdd24c42f3e4ed0d88d33e923365b41e6a37e86d3a5055f75d456f8e6",
+    "bytes": 6006,
+    "revision": "3bb92ed837a15179e8ccae96912cf71b196279ee",
+    "url": "https://modelscope.cn/api/v1/models/hexgrad/Kokoro-82M-v1.1-zh/repo?Revision=3bb92ed837a15179e8ccae96912cf71b196279ee&FilePath=README.md"
+  },
+  {
+    "path": "kokoro-v1_1-zh.pth",
+    "sha256": "b1d8410fa44dfb5c15471fd6c4225ea6b4e9ac7fa03c98e8bea47a9928476e2b",
+    "bytes": 327247856,
+    "revision": "3bb92ed837a15179e8ccae96912cf71b196279ee",
+    "url": "https://modelscope.cn/api/v1/models/hexgrad/Kokoro-82M-v1.1-zh/repo?Revision=3bb92ed837a15179e8ccae96912cf71b196279ee&FilePath=kokoro-v1_1-zh.pth"
+  }
+]
