@@ -1,0 +1,2 @@
+{"model":"cpu.onnx","init_ms":1153.714}
+{"job":0,"tokens":12,"iteration":0,"ms":718.333,"samples":33000,"last_archive":"","npu_runs":0,"npu_ms":0.000,"input_bytes":0,"output_bytes":0}

@@ -1,0 +1,11 @@
+{
+  "text": "Hello world. Good morning. How could I know?",
+  "phonemes": "həlˈoʊ wˈɜɹld. ɡʊd mˈɔɹnɪŋ. hˌaʊ kʊd aɪ nˈoʊ?",
+  "tokens": 47,
+  "voice_row": 45,
+  "speed": 0.85,
+  "d": 146,
+  "samples": 87600,
+  "sample_rate": 24000,
+  "ort": "1.23.2"
+}

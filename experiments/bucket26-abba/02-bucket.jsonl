@@ -1,0 +1,7 @@
+{"model":"bucket.onnx","tokens":7,"init_ms":1228.832}
+{"iteration":-2,"ms":408.118,"samples":15600,"npu_runs":1,"npu_ms":336.694,"input_bytes":989652,"output_bytes":686488}
+{"iteration":-1,"ms":400.114,"samples":15600,"npu_runs":1,"npu_ms":336.018,"input_bytes":989652,"output_bytes":686488}
+{"iteration":0,"ms":393.355,"samples":15600,"npu_runs":1,"npu_ms":324.426,"input_bytes":989652,"output_bytes":686488}
+{"iteration":1,"ms":398.037,"samples":15600,"npu_runs":1,"npu_ms":333.515,"input_bytes":989652,"output_bytes":686488}
+{"iteration":2,"ms":423.150,"samples":15600,"npu_runs":1,"npu_ms":357.183,"input_bytes":989652,"output_bytes":686488}
+{"iteration":3,"ms":430.745,"samples":15600,"npu_runs":1,"npu_ms":367.188,"input_bytes":989652,"output_bytes":686488}

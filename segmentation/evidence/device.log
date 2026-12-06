@@ -1,0 +1,5 @@
+{"model":"smart.onnx","init_ms":1479.430}
+{"job":0,"iteration":0,"ms":561.797,"samples":39000,"npu_runs":1,"duration_only_runs":0,"npu_ms":395.801,"input_bytes":989652,"output_bytes":156000,"segments":[{"begin":0,"end":14,"frames":65,"head_trim":0,"tail_trim":0}]}
+{"job":1,"iteration":0,"ms":1846.689,"samples":152400,"npu_runs":2,"duration_only_runs":1,"npu_ms":1323.162,"input_bytes":3896520,"output_bytes":2703536,"segments":[{"begin":0,"end":46,"frames":127,"head_trim":0,"tail_trim":0},{"begin":46,"end":91,"frames":127,"head_trim":0,"tail_trim":0}]}
+D:\kokora\segmentation\evidence\demo\001.wav  (1.625 s)
+D:\kokora\segmentation\evidence\demo\002.wav  (6.350 s)

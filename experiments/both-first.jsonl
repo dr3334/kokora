@@ -1,0 +1,4 @@
+{"model":"both.onnx","tokens":16,"init_ms":694.752}
+{"iteration":-1,"ms":675.935,"samples":39000,"npu_runs":2,"npu_ms":190.664,"input_bytes":4002304,"output_bytes":719256}
+{"iteration":0,"ms":676.695,"samples":39000,"npu_runs":2,"npu_ms":188.715,"input_bytes":4002304,"output_bytes":719256}
+{"iteration":1,"ms":674.964,"samples":39000,"npu_runs":2,"npu_ms":177.764,"input_bytes":4002304,"output_bytes":719256}

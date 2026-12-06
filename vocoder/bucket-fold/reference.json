@@ -1,0 +1,79 @@
+{
+  "sin": "fold",
+  "scope": "bucket",
+  "inputs": [
+    "/decoder/decoder/decode.3/Div_4_output_0",
+    "/decoder/decoder/generator/Concat_3_output_0",
+    "/decoder/Slice_output_0"
+  ],
+  "input_shapes": [
+    [
+      1,
+      512,
+      130
+    ],
+    [
+      1,
+      22,
+      7801
+    ],
+    [
+      1,
+      128
+    ]
+  ],
+  "output": "/decoder/decoder/generator/conv_post/Conv_output_0",
+  "shape_out": [
+    1,
+    22,
+    7801
+  ],
+  "ort_version": "1.32.0",
+  "onnx_nodes": 973,
+  "folded_style_terms": 0,
+  "style_guard": null,
+  "rmse": 0.0020993284415453672,
+  "peak_error": 0.0228118896484375,
+  "relative_l2": 0.00031106523238122463,
+  "runtime_inputs": [
+    "/decoder/decoder/decode.3/Div_4_output_0",
+    "/decoder/decoder/generator/Concat_3_output_0",
+    "/decoder/Slice_output_0",
+    "bucket_info"
+  ],
+  "runtime_input_shapes": [
+    [
+      1,
+      512,
+      130
+    ],
+    [
+      1,
+      22,
+      7801
+    ],
+    [
+      1,
+      128
+    ],
+    [
+      1,
+      9103
+    ]
+  ],
+  "capacity": 65,
+  "info_offsets": {
+    "mean_scales": [
+      0,
+      2
+    ],
+    "mask_20d": [
+      2,
+      1302
+    ],
+    "mask_120d_plus_1": [
+      1302,
+      9103
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{"model":"vocoder.onnx","tokens":16,"init_ms":1315.229}
+{"iteration":-2,"ms":471.767,"samples":39000,"npu_runs":1,"npu_ms":334.019,"input_bytes":953240,"output_bytes":686488}
+{"iteration":-1,"ms":447.850,"samples":39000,"npu_runs":1,"npu_ms":313.668,"input_bytes":953240,"output_bytes":686488}
+{"iteration":0,"ms":471.180,"samples":39000,"npu_runs":1,"npu_ms":344.293,"input_bytes":953240,"output_bytes":686488}
+{"iteration":1,"ms":483.275,"samples":39000,"npu_runs":1,"npu_ms":356.170,"input_bytes":953240,"output_bytes":686488}
+{"iteration":2,"ms":474.854,"samples":39000,"npu_runs":1,"npu_ms":349.446,"input_bytes":953240,"output_bytes":686488}
+{"iteration":3,"ms":470.893,"samples":39000,"npu_runs":1,"npu_ms":342.644,"input_bytes":953240,"output_bytes":686488}
+{"iteration":4,"ms":462.486,"samples":39000,"npu_runs":1,"npu_ms":331.557,"input_bytes":953240,"output_bytes":686488}

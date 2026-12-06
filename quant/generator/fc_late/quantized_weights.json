@@ -1,0 +1,20 @@
+[
+  "decoder.decoder.generator.resblocks.3.adain1.0.fc.weight",
+  "decoder.decoder.generator.resblocks.3.adain2.0.fc.weight",
+  "decoder.decoder.generator.resblocks.3.adain1.1.fc.weight",
+  "decoder.decoder.generator.resblocks.3.adain2.1.fc.weight",
+  "decoder.decoder.generator.resblocks.3.adain1.2.fc.weight",
+  "decoder.decoder.generator.resblocks.3.adain2.2.fc.weight",
+  "decoder.decoder.generator.resblocks.4.adain1.0.fc.weight",
+  "decoder.decoder.generator.resblocks.4.adain2.0.fc.weight",
+  "decoder.decoder.generator.resblocks.4.adain1.1.fc.weight",
+  "decoder.decoder.generator.resblocks.4.adain2.1.fc.weight",
+  "decoder.decoder.generator.resblocks.4.adain1.2.fc.weight",
+  "decoder.decoder.generator.resblocks.4.adain2.2.fc.weight",
+  "decoder.decoder.generator.resblocks.5.adain1.0.fc.weight",
+  "decoder.decoder.generator.resblocks.5.adain2.0.fc.weight",
+  "decoder.decoder.generator.resblocks.5.adain1.1.fc.weight",
+  "decoder.decoder.generator.resblocks.5.adain2.1.fc.weight",
+  "decoder.decoder.generator.resblocks.5.adain1.2.fc.weight",
+  "decoder.decoder.generator.resblocks.5.adain2.2.fc.weight"
+]

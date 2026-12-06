@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="kokoro.listen">
+    <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="36" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <application android:label="Kokoro NP7 试听" android:debuggable="true"
+        android:allowBackup="false" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <activity android:name=".Player" android:exported="false" />
+    </application>
+    <instrumentation android:name=".Listen" android:targetPackage="kokoro.listen" />
+</manifest>

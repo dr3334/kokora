@@ -1,0 +1,130 @@
+{
+  "order": [
+    {
+      "batch": 0,
+      "mode": "cpu",
+      "battery": "temperature: 240",
+      "init_ms": 1026.856
+    },
+    {
+      "batch": 1,
+      "mode": "late",
+      "battery": "temperature: 240",
+      "init_ms": 1218.661
+    },
+    {
+      "batch": 2,
+      "mode": "vocoder",
+      "battery": "temperature: 250",
+      "init_ms": 1315.229
+    },
+    {
+      "batch": 3,
+      "mode": "both",
+      "battery": "temperature: 240",
+      "init_ms": 728.391
+    },
+    {
+      "batch": 4,
+      "mode": "both",
+      "battery": "temperature: 240",
+      "init_ms": 744.503
+    },
+    {
+      "batch": 5,
+      "mode": "vocoder",
+      "battery": "temperature: 240",
+      "init_ms": 1260.911
+    },
+    {
+      "batch": 6,
+      "mode": "late",
+      "battery": "temperature: 240",
+      "init_ms": 1198.49
+    },
+    {
+      "batch": 7,
+      "mode": "cpu",
+      "battery": "temperature: 240",
+      "init_ms": 1220.828
+    }
+  ],
+  "conditions": {
+    "cpu": {
+      "n": 10,
+      "p50_ms": 950.99,
+      "p95_ms": 1024.09785,
+      "samples": [
+        39000
+      ],
+      "rtf": 0.5852246153846155,
+      "npu_runs": [
+        0
+      ],
+      "logical_bytes": [
+        0
+      ],
+      "wave_relative_l2": 0.0,
+      "cosine": 1.0,
+      "snr_db": null,
+      "speedup": 1.0
+    },
+    "late": {
+      "n": 10,
+      "p50_ms": 756.077,
+      "p95_ms": 793.8615,
+      "samples": [
+        39000
+      ],
+      "rtf": 0.4652781538461538,
+      "npu_runs": [
+        1
+      ],
+      "logical_bytes": [
+        4680600
+      ],
+      "wave_relative_l2": 0.006550588395722054,
+      "cosine": 0.9999789108488508,
+      "snr_db": 43.67439376951296,
+      "speedup": 1.257795171655797
+    },
+    "vocoder": {
+      "n": 10,
+      "p50_ms": 471.26750000000004,
+      "p95_ms": 487.81579999999997,
+      "samples": [
+        39000
+      ],
+      "rtf": 0.2900107692307693,
+      "npu_runs": [
+        1
+      ],
+      "logical_bytes": [
+        1639728
+      ],
+      "wave_relative_l2": 0.006738448433415077,
+      "cosine": 0.9999780737092652,
+      "snr_db": 43.42880181522116,
+      "speedup": 2.0179409783191073
+    },
+    "both": {
+      "n": 10,
+      "p50_ms": 441.859,
+      "p95_ms": 465.8585,
+      "samples": [
+        39000
+      ],
+      "rtf": 0.2719132307692308,
+      "npu_runs": [
+        2
+      ],
+      "logical_bytes": [
+        1680688
+      ],
+      "wave_relative_l2": 0.08092528776076367,
+      "cosine": 0.9967218201671931,
+      "snr_db": 21.83831495245537,
+      "speedup": 2.1522476627159346
+    }
+  }
+}

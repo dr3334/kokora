@@ -1,0 +1,60 @@
+{
+  "short": {
+    "symbols": 14,
+    "segments": 1,
+    "frames": [
+      65
+    ],
+    "duration_only_runs": 0,
+    "npu_runs": 1,
+    "samples": 39000
+  },
+  "long": {
+    "symbols": 91,
+    "segments": 2,
+    "frames": [
+      127,
+      127
+    ],
+    "duration_only_runs": 1,
+    "npu_runs": 2,
+    "samples": 152400
+  },
+  "edge200": {
+    "symbols": 45,
+    "segments": 1,
+    "frames": [
+      200
+    ],
+    "duration_only_runs": 0,
+    "npu_runs": 1,
+    "samples": 120000
+  },
+  "edge201": {
+    "symbols": 45,
+    "segments": 2,
+    "frames": [
+      147,
+      106
+    ],
+    "duration_only_runs": 1,
+    "npu_runs": 2,
+    "samples": 151800
+  },
+  "over510": {
+    "symbols": 551,
+    "segments": 7,
+    "frames": [
+      196,
+      135,
+      102,
+      135,
+      102,
+      184,
+      89
+    ],
+    "duration_only_runs": 3,
+    "npu_runs": 7,
+    "samples": 565800
+  }
+}

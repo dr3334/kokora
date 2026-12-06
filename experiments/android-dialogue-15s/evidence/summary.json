@@ -1,0 +1,276 @@
+{
+  "target_seconds": 15,
+  "gap_ms": 140,
+  "speakers": [
+    {
+      "name": "小北",
+      "voice": "zf_xiaobei",
+      "community_sid": 45
+    },
+    {
+      "name": "云希",
+      "voice": "zm_yunxi",
+      "community_sid": 50
+    }
+  ],
+  "turns": [
+    {
+      "speaker": 0,
+      "text": "明天的 demo 准备好了吗？先试一遍。",
+      "phonemes": "mi↗ŋtʰjɛ→ntɤ dˈɛmO ꭧwə↓npei↘xau↓lɤma? ɕjɛ→nʂɨ↘i→pjɛ↘n.",
+      "folder": "turn-00",
+      "wsl_calibration_samples": 98400
+    },
+    {
+      "speaker": 1,
+      "text": "好了。打开 Settings，然后点 Continue。",
+      "phonemes": "xau↓lɤ.ta↓kʰai→ sˈɛɾɪŋz, ɻa↗nxou↘tjɛ↓n kəntˈɪnju.",
+      "folder": "turn-01",
+      "wsl_calibration_samples": 81000
+    },
+    {
+      "speaker": 0,
+      "text": "我听见了。Hello world，中文也很清楚。",
+      "phonemes": "wo↓tʰi→ŋʨjɛ↘nlɤ. həlˈO wˈɜɹld,ꭧʊ→ŋwə↗nje↓xə↓nʨʰi→ŋꭧʰu↓.",
+      "folder": "turn-02",
+      "wsl_calibration_samples": 103800
+    },
+    {
+      "speaker": 1,
+      "text": "那就按 Save。明天见，bye！",
+      "phonemes": "na↘ʨjou↘a↘n sˈAv. mi↗ŋtʰjɛ→nʨjɛ↘n,bˈI!",
+      "folder": "turn-03",
+      "wsl_calibration_samples": 67800
+    }
+  ],
+  "speed": 1.1517342927379997,
+  "model_bytes": 325532385,
+  "conditions": {
+    "device": "Titan_1 (MT6897, arm64-v8a)",
+    "affinity": "f0",
+    "threads": 4,
+    "wall": "new model session to last per-turn float32 PCM file finalized; no model transfer, G2P, or host PCM16 assembly"
+  },
+  "engines": {
+    "smart": {
+      "wav": "dialogue-smart.wav",
+      "seconds": 15.045,
+      "wall_ms": 6720.0,
+      "synth_ms": 4936.057,
+      "model_init_ms": [
+        1467.9
+      ],
+      "turns": [
+        {
+          "job": 0,
+          "iteration": 0,
+          "ms": 1415.154,
+          "samples": 98400,
+          "npu_runs": 1,
+          "duration_only_runs": 0,
+          "npu_ms": 1091.188,
+          "input_bytes": 1521906,
+          "output_bytes": 1056044,
+          "segments": [
+            {
+              "begin": 0,
+              "end": 54,
+              "frames": 164,
+              "head_trim": 0,
+              "tail_trim": 0
+            }
+          ],
+          "speaker": 0,
+          "text": "明天的 demo 准备好了吗？先试一遍。",
+          "seconds": 4.1,
+          "clipped": 0
+        },
+        {
+          "job": 1,
+          "iteration": 0,
+          "ms": 1299.31,
+          "samples": 81000,
+          "npu_runs": 1,
+          "duration_only_runs": 0,
+          "npu_ms": 1090.175,
+          "input_bytes": 1521906,
+          "output_bytes": 1056044,
+          "segments": [
+            {
+              "begin": 0,
+              "end": 49,
+              "frames": 135,
+              "head_trim": 0,
+              "tail_trim": 0
+            }
+          ],
+          "speaker": 1,
+          "text": "好了。打开 Settings，然后点 Continue。",
+          "seconds": 3.375,
+          "clipped": 0
+        },
+        {
+          "job": 2,
+          "iteration": 0,
+          "ms": 1306.132,
+          "samples": 103800,
+          "npu_runs": 1,
+          "duration_only_runs": 0,
+          "npu_ms": 1059.969,
+          "input_bytes": 1521906,
+          "output_bytes": 1056044,
+          "segments": [
+            {
+              "begin": 0,
+              "end": 55,
+              "frames": 173,
+              "head_trim": 0,
+              "tail_trim": 0
+            }
+          ],
+          "speaker": 0,
+          "text": "我听见了。Hello world，中文也很清楚。",
+          "seconds": 4.325,
+          "clipped": 0
+        },
+        {
+          "job": 3,
+          "iteration": 0,
+          "ms": 915.461,
+          "samples": 67800,
+          "npu_runs": 1,
+          "duration_only_runs": 0,
+          "npu_ms": 708.48,
+          "input_bytes": 1948260,
+          "output_bytes": 1351768,
+          "segments": [
+            {
+              "begin": 0,
+              "end": 38,
+              "frames": 113,
+              "head_trim": 0,
+              "tail_trim": 0
+            }
+          ],
+          "speaker": 1,
+          "text": "那就按 Save。明天见，bye！",
+          "seconds": 2.825,
+          "clipped": 0
+        }
+      ]
+    },
+    "mnn": {
+      "wav": "dialogue-mnn.wav",
+      "seconds": 15.045,
+      "wall_ms": 14290.7,
+      "synth_ms": 13119.720000000001,
+      "model_init_ms": [
+        204.225,
+        204.83,
+        224.46,
+        216.251
+      ],
+      "turns": [
+        {
+          "job": 0,
+          "iteration": 0,
+          "ms": 3409.31,
+          "samples": 98400,
+          "wall_ms": 3614.35,
+          "speaker": 0,
+          "text": "明天的 demo 准备好了吗？先试一遍。",
+          "seconds": 4.1,
+          "clipped": 0
+        },
+        {
+          "job": 1,
+          "iteration": 0,
+          "ms": 3022.21,
+          "samples": 81000,
+          "wall_ms": 3227.74,
+          "speaker": 1,
+          "text": "好了。打开 Settings，然后点 Continue。",
+          "seconds": 3.375,
+          "clipped": 0
+        },
+        {
+          "job": 2,
+          "iteration": 0,
+          "ms": 3975.3,
+          "samples": 103800,
+          "wall_ms": 4200.59,
+          "speaker": 0,
+          "text": "我听见了。Hello world，中文也很清楚。",
+          "seconds": 4.325,
+          "clipped": 0
+        },
+        {
+          "job": 3,
+          "iteration": 0,
+          "ms": 2712.9,
+          "samples": 67800,
+          "wall_ms": 2929.77,
+          "speaker": 1,
+          "text": "那就按 Save。明天见，bye！",
+          "seconds": 2.825,
+          "clipped": 0
+        }
+      ]
+    },
+    "sherpa": {
+      "wav": "dialogue-sherpa.wav",
+      "seconds": 15.045,
+      "wall_ms": 10134.9,
+      "synth_ms": 9030.01,
+      "model_init_ms": [
+        1101.9
+      ],
+      "turns": [
+        {
+          "job": 0,
+          "iteration": 0,
+          "ms": 2331.14,
+          "samples": 98400,
+          "wall_ms": 3433.84,
+          "speaker": 0,
+          "text": "明天的 demo 准备好了吗？先试一遍。",
+          "seconds": 4.1,
+          "clipped": 0
+        },
+        {
+          "job": 1,
+          "iteration": 0,
+          "ms": 2097.73,
+          "samples": 81000,
+          "wall_ms": 5532.23,
+          "speaker": 1,
+          "text": "好了。打开 Settings，然后点 Continue。",
+          "seconds": 3.375,
+          "clipped": 0
+        },
+        {
+          "job": 2,
+          "iteration": 0,
+          "ms": 2729.41,
+          "samples": 103800,
+          "wall_ms": 8262.52,
+          "speaker": 0,
+          "text": "我听见了。Hello world，中文也很清楚。",
+          "seconds": 4.325,
+          "clipped": 0
+        },
+        {
+          "job": 3,
+          "iteration": 0,
+          "ms": 1871.73,
+          "samples": 67800,
+          "wall_ms": 10134.9,
+          "speaker": 1,
+          "text": "那就按 Save。明天见，bye！",
+          "seconds": 2.825,
+          "clipped": 0
+        }
+      ]
+    }
+  }
+}

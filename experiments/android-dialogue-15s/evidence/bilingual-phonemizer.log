@@ -1,0 +1,117 @@
+/project/sherpa-onnx/csrc/offline-tts-kokoro-model.cc:Init:144 ---kokoro model---
+voice=en-us
+speaker_names=af_heart
+n_speakers=1
+style_dim=510,1,256
+version=2
+sample_rate=24000
+model_type=kokoro
+----------input names----------
+0 input_ids
+1 style
+2 speed
+----------output names----------
+0 waveform
+
+
+/project/sherpa-onnx/csrc/offline-tts-kokoro-model.cc:Init:172 
+0->af_heart, 
+
+
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:LoadLexicon:815 Loaded lexicon: 178401 entries, max phrase len 13
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:LoadLexicon:815 Loaded lexicon: 246405 entries, max phrase len 10
+TURN_PROBE_0
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:Generate:163 GenerationConfig(silence_scale=1, speed=1, sid=0, num_steps=5, reference_audio_len=0, reference_sample_rate=0)
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:NormalizeText:545 Raw text: 明天的 demo 准备好了吗？先试一遍。
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:Generate:403 After split/merge: 2 sentences
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:Generate:410   sentence 0: '明天的 demo 准备好了吗?'
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:Generate:410   sentence 1: '先试一遍.'
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:588 TokenizeFromLexiconStr: text='明天的 demo 准备好了吗?'
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '明' -> 'm i ↗ ŋ '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '天' -> 't ʰ j ɛ → n '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '的' -> 't ɤ '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: 'demo' -> 'd ˈ ɛ m O '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '准' -> 'ꭧ w ə ↓ n '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '备' -> 'p e i ↘ '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '好' -> 'x a u ↓ '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '了' -> 'l ɤ '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '吗' -> 'm a '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:670 Punctuation: '?' -> 6
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:779 Sentence 0 tokens: [m(55), i(51), ↗(172), ŋ(112), t(62), ʰ(162), j(52), ɛ(86), →(171), n(56), t(62), ɤ(140),  (16), d(46), ˈ(156), ɛ(86), m(55), O(31),  (16), ꭧ(23), w(65), ə(83), ↓(169), n(56), p(58), e(47), i(51), ↘(173), x(66), a(43), u(63), ↓(169), l(54), ɤ(140), m(55), a(43), ?(6)]
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:588 TokenizeFromLexiconStr: text='先试一遍.'
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '先' -> 'ɕ j ɛ → n '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '试' -> 'ʂ ɨ ↘ '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '一' -> 'i → '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '遍' -> 'p j ɛ ↘ n '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:670 Punctuation: '.' -> 4
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:779 Sentence 1 tokens: [ɕ(77), j(52), ɛ(86), →(171), n(56), ʂ(130), ɨ(101), ↘(173), i(51), →(171), p(58), j(52), ɛ(86), ↘(173), n(56), .(4)]
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:Generate:481 Split it into 2 batches. batch size: 1. Number of sentences: 2
+TURN_PROBE_1
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:Generate:163 GenerationConfig(silence_scale=1, speed=1, sid=0, num_steps=5, reference_audio_len=0, reference_sample_rate=0)
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:NormalizeText:545 Raw text: 好了。打开 Settings，然后点 Continue。
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:Generate:403 After split/merge: 2 sentences
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:Generate:410   sentence 0: '好了.打开 Settings,'
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:Generate:410   sentence 1: '然后点 Continue.'
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:588 TokenizeFromLexiconStr: text='好了.打开 Settings,'
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '好' -> 'x a u ↓ '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '了' -> 'l ɤ '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:670 Punctuation: '.' -> 4
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '打开' -> 't a ↓ k ʰ a i → '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: 'settings' -> 's ˈ ɛ ɾ ɪ ŋ z '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:670 Punctuation: ',' -> 3
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:779 Sentence 0 tokens: [x(66), a(43), u(63), ↓(169), l(54), ɤ(140), .(4), t(62), a(43), ↓(169), k(53), ʰ(162), a(43), i(51), →(171),  (16), s(61), ˈ(156), ɛ(86), ɾ(125), ɪ(102), ŋ(112), z(68), ,(3)]
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:588 TokenizeFromLexiconStr: text='然后点 Continue.'
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '然' -> 'ɻ a ↗ n '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '后' -> 'x o u ↘ '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '点' -> 't j ɛ ↓ n '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: 'continue' -> 'k ə n t ˈ ɪ n j u '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:670 Punctuation: '.' -> 4
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:779 Sentence 1 tokens: [ɻ(126), a(43), ↗(172), n(56), x(66), o(57), u(63), ↘(173), t(62), j(52), ɛ(86), ↓(169), n(56),  (16), k(53), ə(83), n(56), t(62), ˈ(156), ɪ(102), n(56), j(52), u(63), .(4)]
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:Generate:481 Split it into 2 batches. batch size: 1. Number of sentences: 2
+TURN_PROBE_2
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:Generate:163 GenerationConfig(silence_scale=1, speed=1, sid=0, num_steps=5, reference_audio_len=0, reference_sample_rate=0)
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:NormalizeText:545 Raw text: 我听见了。Hello world，中文也很清楚。
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:Generate:403 After split/merge: 2 sentences
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:Generate:410   sentence 0: '我听见了.'
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:Generate:410   sentence 1: 'Hello world,中文也很清楚.'
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:588 TokenizeFromLexiconStr: text='我听见了.'
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '我' -> 'w o ↓ '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '听见' -> 't ʰ i → ŋ ʨ j ɛ ↘ n '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '了' -> 'l ɤ '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:670 Punctuation: '.' -> 4
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:779 Sentence 0 tokens: [w(65), o(57), ↓(169), t(62), ʰ(162), i(51), →(171), ŋ(112), ʨ(21), j(52), ɛ(86), ↘(173), n(56), l(54), ɤ(140), .(4)]
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:588 TokenizeFromLexiconStr: text='Hello world,中文也很清楚.'
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: 'hello' -> 'h ə l ˈ O '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: 'world' -> 'w ˈ ɜ ɹ l d '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:670 Punctuation: ',' -> 3
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '中' -> 'ꭧ ʊ → ŋ '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '文' -> 'w ə ↗ n '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '也' -> 'j e ↓ '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '很' -> 'x ə ↓ n '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '清' -> 'ʨ ʰ i → ŋ '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '楚' -> 'ꭧ ʰ u ↓ '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:670 Punctuation: '.' -> 4
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:779 Sentence 1 tokens: [h(50), ə(83), l(54), ˈ(156), O(31),  (16), w(65), ˈ(156), ɜ(87), ɹ(123), l(54), d(46), ,(3), ꭧ(23), ʊ(135), →(171), ŋ(112), w(65), ə(83), ↗(172), n(56), j(52), e(47), ↓(169), x(66), ə(83), ↓(169), n(56), ʨ(21), ʰ(162), i(51), →(171), ŋ(112), ꭧ(23), ʰ(162), u(63), ↓(169), .(4)]
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:Generate:481 Split it into 2 batches. batch size: 1. Number of sentences: 2
+TURN_PROBE_3
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:Generate:163 GenerationConfig(silence_scale=1, speed=1, sid=0, num_steps=5, reference_audio_len=0, reference_sample_rate=0)
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:NormalizeText:545 Raw text: 那就按 Save。明天见，bye！
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:Generate:403 After split/merge: 2 sentences
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:Generate:410   sentence 0: '那就按 Save.'
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:Generate:410   sentence 1: '明天见,bye!'
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:588 TokenizeFromLexiconStr: text='那就按 Save.'
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '那' -> 'n a ↘ '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '就' -> 'ʨ j o u ↘ '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '按' -> 'a ↘ n '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: 'save' -> 's ˈ A v '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:670 Punctuation: '.' -> 4
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:779 Sentence 0 tokens: [n(56), a(43), ↘(173), ʨ(21), j(52), o(57), u(63), ↘(173), a(43), ↘(173), n(56),  (16), s(61), ˈ(156), A(24), v(64), .(4)]
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:588 TokenizeFromLexiconStr: text='明天见,bye!'
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '明' -> 'm i ↗ ŋ '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '天' -> 't ʰ j ɛ → n '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: '见' -> 'ʨ j ɛ ↘ n '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:670 Punctuation: ',' -> 3
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:699 Lexicon matched: 'bye' -> 'b ˈ I '
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:670 Punctuation: '!' -> 5
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:TokenizeFromLexiconStr:779 Sentence 1 tokens: [m(55), i(51), ↗(172), ŋ(112), t(62), ʰ(162), j(52), ɛ(86), →(171), n(56), ʨ(21), j(52), ɛ(86), ↘(173), n(56), ,(3), b(44), ˈ(156), I(25), !(5)]
+/project/sherpa-onnx/csrc/offline-tts-kokoro-impl.h:Generate:481 Split it into 2 batches. batch size: 1. Number of sentences: 2

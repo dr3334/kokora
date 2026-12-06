@@ -1,0 +1,4 @@
+{"model":"vocoder.onnx","tokens":16,"init_ms":1113.887}
+{"iteration":-1,"ms":670.858,"samples":39000,"npu_runs":1,"npu_ms":163.838,"input_bytes":3994112,"output_bytes":686488}
+{"iteration":0,"ms":685.645,"samples":39000,"npu_runs":1,"npu_ms":179.031,"input_bytes":3994112,"output_bytes":686488}
+{"iteration":1,"ms":712.949,"samples":39000,"npu_runs":1,"npu_ms":195.082,"input_bytes":3994112,"output_bytes":686488}

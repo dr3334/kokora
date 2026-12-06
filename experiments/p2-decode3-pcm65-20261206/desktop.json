@@ -1,0 +1,194 @@
+[
+  {
+    "id": "test0",
+    "voice": "af_heart",
+    "d": 65,
+    "samples": 39000,
+    "prefix": {
+      "relative_l2": 9.394926188073776e-07,
+      "snr_db": 120.54213255232965,
+      "max_abs_error": 4.863739013671875e-05
+    },
+    "pcm_vs_stock_litert": {
+      "relative_l2": 3.945297774550868e-06,
+      "snr_db": 108.07840424978153,
+      "max_abs_error": 2.905726432800293e-06,
+      "clipped_ref": 0,
+      "clipped_cand": 0
+    },
+    "pcm_vs_fp32_onnx": {
+      "relative_l2": 0.002619419720013108,
+      "snr_db": 51.63589814542459,
+      "max_abs_error": 0.0016065537929534912,
+      "clipped_ref": 0,
+      "clipped_cand": 0
+    },
+    "stock_pcm_vs_fp32_onnx": {
+      "relative_l2": 0.002619802000907799,
+      "snr_db": 51.63463060996044,
+      "max_abs_error": 0.0016064643859863281,
+      "clipped_ref": 0,
+      "clipped_cand": 0
+    }
+  },
+  {
+    "id": "test1",
+    "voice": "am_adam",
+    "d": 51,
+    "samples": 30600,
+    "prefix": {
+      "relative_l2": 8.948388465498158e-07,
+      "snr_db": 120.96510341336726,
+      "max_abs_error": 5.340576171875e-05
+    },
+    "pcm_vs_stock_litert": {
+      "relative_l2": 3.914816456143969e-06,
+      "snr_db": 108.14577189537727,
+      "max_abs_error": 5.364418029785156e-06,
+      "clipped_ref": 0,
+      "clipped_cand": 0
+    },
+    "pcm_vs_fp32_onnx": {
+      "relative_l2": 0.0043307536024345394,
+      "snr_db": 47.26873049371121,
+      "max_abs_error": 0.009088277816772461,
+      "clipped_ref": 0,
+      "clipped_cand": 0
+    },
+    "stock_pcm_vs_fp32_onnx": {
+      "relative_l2": 0.004330074712229152,
+      "snr_db": 47.27009220305313,
+      "max_abs_error": 0.009086642414331436,
+      "clipped_ref": 0,
+      "clipped_cand": 0
+    }
+  },
+  {
+    "id": "test2",
+    "voice": "af_bella",
+    "d": 55,
+    "samples": 33000,
+    "prefix": {
+      "relative_l2": 8.974621855678826e-07,
+      "snr_db": 120.93967682591614,
+      "max_abs_error": 3.4332275390625e-05
+    },
+    "pcm_vs_stock_litert": {
+      "relative_l2": 3.7601606509782004e-06,
+      "snr_db": 108.49587199323994,
+      "max_abs_error": 2.384185791015625e-06,
+      "clipped_ref": 0,
+      "clipped_cand": 0
+    },
+    "pcm_vs_fp32_onnx": {
+      "relative_l2": 0.0023962176842525305,
+      "snr_db": 52.409474620685046,
+      "max_abs_error": 0.0029658377170562744,
+      "clipped_ref": 0,
+      "clipped_cand": 0
+    },
+    "stock_pcm_vs_fp32_onnx": {
+      "relative_l2": 0.0023964078787654225,
+      "snr_db": 52.40878522464194,
+      "max_abs_error": 0.0029670335352420807,
+      "clipped_ref": 0,
+      "clipped_cand": 0
+    }
+  },
+  {
+    "id": "test3",
+    "voice": "am_michael",
+    "d": 31,
+    "samples": 18600,
+    "prefix": {
+      "relative_l2": 9.122987589769235e-07,
+      "snr_db": 120.79725831835145,
+      "max_abs_error": 2.288818359375e-05
+    },
+    "pcm_vs_stock_litert": {
+      "relative_l2": 3.41279662162097e-06,
+      "snr_db": 109.33779183618229,
+      "max_abs_error": 1.7490237951278687e-06,
+      "clipped_ref": 0,
+      "clipped_cand": 0
+    },
+    "pcm_vs_fp32_onnx": {
+      "relative_l2": 0.004752611845940193,
+      "snr_db": 46.46135307682289,
+      "max_abs_error": 0.003881409764289856,
+      "clipped_ref": 0,
+      "clipped_cand": 0
+    },
+    "stock_pcm_vs_fp32_onnx": {
+      "relative_l2": 0.004752582121744408,
+      "snr_db": 46.46140740103448,
+      "max_abs_error": 0.0038818717002868652,
+      "clipped_ref": 0,
+      "clipped_cand": 0
+    }
+  },
+  {
+    "id": "d26",
+    "voice": "af_heart",
+    "d": 26,
+    "samples": 15600,
+    "prefix": {
+      "relative_l2": 9.246698896164797e-07,
+      "snr_db": 120.68026568480553,
+      "max_abs_error": 2.765655517578125e-05
+    },
+    "pcm_vs_stock_litert": {
+      "relative_l2": 4.675664054899718e-06,
+      "snr_db": 106.60313400642531,
+      "max_abs_error": 2.559274435043335e-06,
+      "clipped_ref": 0,
+      "clipped_cand": 0
+    },
+    "pcm_vs_fp32_onnx": {
+      "relative_l2": 0.004408514455052614,
+      "snr_db": 47.11415461727401,
+      "max_abs_error": 0.005789041519165039,
+      "clipped_ref": 0,
+      "clipped_cand": 0
+    },
+    "stock_pcm_vs_fp32_onnx": {
+      "relative_l2": 0.004409317678370314,
+      "snr_db": 47.11257220812718,
+      "max_abs_error": 0.005791082978248596,
+      "clipped_ref": 0,
+      "clipped_cand": 0
+    }
+  },
+  {
+    "id": "d33",
+    "voice": "af_heart",
+    "d": 33,
+    "samples": 19800,
+    "prefix": {
+      "relative_l2": 9.167736383753234e-07,
+      "snr_db": 120.75475766479227,
+      "max_abs_error": 2.09808349609375e-05
+    },
+    "pcm_vs_stock_litert": {
+      "relative_l2": 4.058816433057585e-06,
+      "snr_db": 107.83201179904432,
+      "max_abs_error": 2.205371856689453e-06,
+      "clipped_ref": 0,
+      "clipped_cand": 0
+    },
+    "pcm_vs_fp32_onnx": {
+      "relative_l2": 0.002889601076373303,
+      "snr_db": 50.78324219184658,
+      "max_abs_error": 0.0021298378705978394,
+      "clipped_ref": 0,
+      "clipped_cand": 0
+    },
+    "stock_pcm_vs_fp32_onnx": {
+      "relative_l2": 0.0028895092488082346,
+      "snr_db": 50.78351822191042,
+      "max_abs_error": 0.002129167318344116,
+      "clipped_ref": 0,
+      "clipped_cand": 0
+    }
+  }
+]

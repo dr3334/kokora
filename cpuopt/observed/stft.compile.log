@@ -1,0 +1,23 @@
+===Graph[0] has 1 Execution Step(s)===
+Graph[0] Step[0]
+ExecutionStep
+ ├ StepId: 0
+ ├ Target: MDLA_5_0
+ └ Subgraph:
+   ├ Conv2DLayer<0>{CONV_2D}
+   └ Output: OpResult (external)
+
+===End of Graph[0]===
+
+DRAM Usage:
+       Target       Input  Output  Temp  Static  Code  Total
+ [ 0]: eDPA 1.0     152K   121K    0     0       64    274K
+ [ 1]: MDLA 5.0     121K   670K    0     2.0K    368   794K
+
+Total Memory:
+  DRAM: 1.0M
+  L1:   0
+TargetExecutionOrder: 
+ ├ EDPA_1_0
+ └ MDLA_5_0
+

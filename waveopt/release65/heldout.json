@@ -1,0 +1,22 @@
+{
+  "test0": {
+    "voice": "af_heart",
+    "samples": 39000,
+    "snr_db": 42.89739300354426
+  },
+  "test1": {
+    "voice": "am_adam",
+    "samples": 30600,
+    "snr_db": 40.71580508777907
+  },
+  "test2": {
+    "voice": "af_bella",
+    "samples": 33000,
+    "snr_db": 42.749170491784625
+  },
+  "test3": {
+    "voice": "am_michael",
+    "samples": 18600,
+    "snr_db": 40.978065100089445
+  }
+}

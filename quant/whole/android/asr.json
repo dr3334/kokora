@@ -1,0 +1,14 @@
+{
+  "fp32": {
+    "text": "Hello, world.",
+    "word_edits": 0
+  },
+  "official_q8": {
+    "text": "Hello, world.",
+    "word_edits": 0
+  },
+  "gen_linear": {
+    "text": "Hello, world.",
+    "word_edits": 0
+  }
+}

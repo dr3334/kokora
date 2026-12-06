@@ -1,0 +1,20 @@
+[
+  "/decoder/decoder/generator/resblocks.0/Mul_2_output_0.ohwi",
+  "/decoder/decoder/generator/resblocks.1/Mul_2_output_0.ohwi",
+  "/decoder/decoder/generator/resblocks.2/Mul_2_output_0.ohwi",
+  "/decoder/decoder/generator/resblocks.0/Mul_5_output_0.ohwi",
+  "/decoder/decoder/generator/resblocks.1/Mul_5_output_0.ohwi",
+  "/decoder/decoder/generator/resblocks.2/Mul_5_output_0.ohwi",
+  "/decoder/decoder/generator/resblocks.0/Mul_8_output_0.ohwi",
+  "/decoder/decoder/generator/resblocks.1/Mul_8_output_0.ohwi",
+  "/decoder/decoder/generator/resblocks.2/Mul_8_output_0.ohwi",
+  "/decoder/decoder/generator/resblocks.0/Mul_11_output_0.ohwi",
+  "/decoder/decoder/generator/resblocks.1/Mul_11_output_0.ohwi",
+  "/decoder/decoder/generator/resblocks.2/Mul_11_output_0.ohwi",
+  "/decoder/decoder/generator/resblocks.0/Mul_14_output_0.ohwi",
+  "/decoder/decoder/generator/resblocks.1/Mul_14_output_0.ohwi",
+  "/decoder/decoder/generator/resblocks.2/Mul_14_output_0.ohwi",
+  "/decoder/decoder/generator/resblocks.0/Mul_17_output_0.ohwi",
+  "/decoder/decoder/generator/resblocks.1/Mul_17_output_0.ohwi",
+  "/decoder/decoder/generator/resblocks.2/Mul_17_output_0.ohwi"
+]

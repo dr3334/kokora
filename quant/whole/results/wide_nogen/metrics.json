@@ -1,0 +1,34 @@
+{
+  "dev_name": {
+    "samples": 38400,
+    "rms": 0.06731671839952469,
+    "ms_single": 452.18280001427047,
+    "delta_samples": 0,
+    "rel_duration": 0.0,
+    "rms_ratio": 1.0307115715265278,
+    "mel_db_mae_scaled_time": 3.4198323865022915,
+    "wave_snr_db": -3.287216872404939,
+    "durations": [
+      16,
+      2,
+      2,
+      1,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      3,
+      13,
+      7,
+      1
+    ],
+    "changed_durations": 0
+  }
+}

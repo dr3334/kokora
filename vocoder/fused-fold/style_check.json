@@ -1,0 +1,22 @@
+{
+  "14": {
+    "max_abs_sin_arg": 64.68782043457031,
+    "fold_bound": 50.26548245743669,
+    "above_bound": {
+      "/decoder/decoder/generator/resblocks.1/Mul_15_output_0": 64.68782043457031
+    },
+    "terms_over_bound": 1,
+    "style_effect_l2_vs_row14": 0.0,
+    "lite_relative_l2_vs_same_style": 0.00030784649425186217
+  },
+  "50": {
+    "max_abs_sin_arg": 61.93545913696289,
+    "fold_bound": 50.26548245743669,
+    "above_bound": {
+      "/decoder/decoder/generator/resblocks.1/Mul_15_output_0": 61.93545913696289
+    },
+    "terms_over_bound": 1,
+    "style_effect_l2_vs_row14": 0.2042335569858551,
+    "lite_relative_l2_vs_same_style": 0.0004533704777713865
+  }
+}

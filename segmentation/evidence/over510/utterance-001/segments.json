@@ -1,0 +1,76 @@
+{
+  "job": 0,
+  "iteration": 0,
+  "ms": 9421.624,
+  "samples": 565800,
+  "npu_runs": 7,
+  "duration_only_runs": 3,
+  "npu_ms": 6412.441,
+  "input_bytes": 11932404,
+  "output_bytes": 8279480,
+  "segments": [
+    {
+      "begin": 0,
+      "end": 120,
+      "frames": 196,
+      "head_trim": 0,
+      "tail_trim": 0,
+      "file": "001.wav",
+      "phonemes": "həlˈoʊ wˈɜɹld. ɡʊd mˈɔɹnɪŋ. hˌaʊ kʊd aɪ nˈoʊ? həlˈoʊ wˈɜɹld. ɡʊd mˈɔɹnɪŋ. hˌaʊ kʊd aɪ nˈoʊ? həlˈoʊ wˈɜɹld. ɡʊd mˈɔɹnɪŋ. "
+    },
+    {
+      "begin": 120,
+      "end": 199,
+      "frames": 135,
+      "head_trim": 0,
+      "tail_trim": 0,
+      "file": "002.wav",
+      "phonemes": "hˌaʊ kʊd aɪ nˈoʊ? həlˈoʊ wˈɜɹld. ɡʊd mˈɔɹnɪŋ. hˌaʊ kʊd aɪ nˈoʊ? həlˈoʊ wˈɜɹld. "
+    },
+    {
+      "begin": 199,
+      "end": 258,
+      "frames": 102,
+      "head_trim": 0,
+      "tail_trim": 0,
+      "file": "003.wav",
+      "phonemes": "ɡʊd mˈɔɹnɪŋ. hˌaʊ kʊd aɪ nˈoʊ? həlˈoʊ wˈɜɹld. ɡʊd mˈɔɹnɪŋ. "
+    },
+    {
+      "begin": 258,
+      "end": 337,
+      "frames": 135,
+      "head_trim": 0,
+      "tail_trim": 0,
+      "file": "004.wav",
+      "phonemes": "hˌaʊ kʊd aɪ nˈoʊ? həlˈoʊ wˈɜɹld. ɡʊd mˈɔɹnɪŋ. hˌaʊ kʊd aɪ nˈoʊ? həlˈoʊ wˈɜɹld. "
+    },
+    {
+      "begin": 337,
+      "end": 396,
+      "frames": 102,
+      "head_trim": 0,
+      "tail_trim": 0,
+      "file": "005.wav",
+      "phonemes": "ɡʊd mˈɔɹnɪŋ. hˌaʊ kʊd aɪ nˈoʊ? həlˈoʊ wˈɜɹld. ɡʊd mˈɔɹnɪŋ. "
+    },
+    {
+      "begin": 396,
+      "end": 506,
+      "frames": 184,
+      "head_trim": 0,
+      "tail_trim": 0,
+      "file": "006.wav",
+      "phonemes": "hˌaʊ kʊd aɪ nˈoʊ? həlˈoʊ wˈɜɹld. ɡʊd mˈɔɹnɪŋ. hˌaʊ kʊd aɪ nˈoʊ? həlˈoʊ wˈɜɹld. ɡʊd mˈɔɹnɪŋ. hˌaʊ kʊd aɪ nˈoʊ? "
+    },
+    {
+      "begin": 506,
+      "end": 551,
+      "frames": 89,
+      "head_trim": 0,
+      "tail_trim": 0,
+      "file": "007.wav",
+      "phonemes": "həlˈoʊ wˈɜɹld. ɡʊd mˈɔɹnɪŋ. hˌaʊ kʊd aɪ nˈoʊ?"
+    }
+  ]
+}

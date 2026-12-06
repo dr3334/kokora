@@ -1,0 +1,5 @@
+one_session=1 distinct_inputs=3 matched_int8=192/192 short_input=rejected
+session_load_ms=31.2878
+sample=0 run_ms=2.1182
+sample=1 run_ms=0.9720
+sample=2 run_ms=13.0715

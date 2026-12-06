@@ -1,0 +1,101 @@
+{
+  "sin": "fold",
+  "scope": "bucket",
+  "inputs": [
+    "/decoder/decoder/decode.3/Div_4_output_0",
+    "/decoder/decoder/generator/Concat_3_output_0",
+    "/decoder/Slice_output_0"
+  ],
+  "input_shapes": [
+    [
+      1,
+      512,
+      256
+    ],
+    [
+      1,
+      22,
+      15361
+    ],
+    [
+      1,
+      128
+    ]
+  ],
+  "output": "/decoder/decoder/generator/conv_post/Conv_output_0",
+  "shape_out": [
+    1,
+    22,
+    15361
+  ],
+  "ort_version": "1.32.0",
+  "onnx_nodes": 973,
+  "folded_style_terms": 0,
+  "style_guard": null,
+  "rmse": 0.0020364888478070498,
+  "peak_error": 0.02313232421875,
+  "relative_l2": 0.0003334030625410378,
+  "runtime_inputs": [
+    "/decoder/decoder/decode.3/Div_4_output_0",
+    "/decoder/decoder/generator/Concat_3_output_0",
+    "/decoder/Slice_output_0",
+    "bucket_info"
+  ],
+  "runtime_input_shapes": [
+    [
+      1,
+      512,
+      256
+    ],
+    [
+      1,
+      22,
+      15361
+    ],
+    [
+      1,
+      128
+    ],
+    [
+      1,
+      17923
+    ]
+  ],
+  "capacity": 128,
+  "fixture_dir": "hybrid\\build\\long",
+  "fixture_input_shapes": [
+    [
+      1,
+      512,
+      184
+    ],
+    [
+      1,
+      22,
+      11041
+    ],
+    [
+      1,
+      128
+    ]
+  ],
+  "fixture_output_shape": [
+    1,
+    22,
+    11041
+  ],
+  "info_offsets": {
+    "mean_scales": [
+      0,
+      2
+    ],
+    "mask_20d": [
+      2,
+      2562
+    ],
+    "mask_120d_plus_1": [
+      2562,
+      17923
+    ]
+  }
+}

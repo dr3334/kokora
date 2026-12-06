@@ -1,0 +1,31 @@
+{
+  "job": 1,
+  "iteration": 0,
+  "ms": 1846.689,
+  "samples": 152400,
+  "npu_runs": 2,
+  "duration_only_runs": 1,
+  "npu_ms": 1323.162,
+  "input_bytes": 3896520,
+  "output_bytes": 2703536,
+  "segments": [
+    {
+      "begin": 0,
+      "end": 46,
+      "frames": 127,
+      "head_trim": 0,
+      "tail_trim": 0,
+      "file": "001.wav",
+      "phonemes": "həlˈoʊ wˈɜɹld. ɡʊd mˈɔɹnɪŋ. hˌaʊ kʊd aɪ nˈoʊ? "
+    },
+    {
+      "begin": 46,
+      "end": 91,
+      "frames": 127,
+      "head_trim": 0,
+      "tail_trim": 0,
+      "file": "002.wav",
+      "phonemes": "həlˈoʊ wˈɜɹld. ɡʊd mˈɔɹnɪŋ. hˌaʊ kʊd aɪ nˈoʊ?"
+    }
+  ]
+}

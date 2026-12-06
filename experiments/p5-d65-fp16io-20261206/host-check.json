@@ -1,0 +1,74 @@
+{
+  "test0": {
+    "fp32_vs_device_cpu": {
+      "snr_db": 26.240274112370024,
+      "finite": true,
+      "abs_gt_1_samples": 0
+    },
+    "fp16_vs_device_cpu": {
+      "snr_db": 26.23614255066855,
+      "finite": true,
+      "abs_gt_1_samples": 0
+    },
+    "host_fp16_vs_host_fp32": {
+      "snr_db": 68.70467331420724,
+      "finite": true,
+      "abs_gt_1_samples": 0
+    },
+    "samples": 39000
+  },
+  "test1": {
+    "fp32_vs_device_cpu": {
+      "snr_db": 24.390768500871474,
+      "finite": true,
+      "abs_gt_1_samples": 0
+    },
+    "fp16_vs_device_cpu": {
+      "snr_db": 24.369436684811106,
+      "finite": true,
+      "abs_gt_1_samples": 0
+    },
+    "host_fp16_vs_host_fp32": {
+      "snr_db": 64.40082066760459,
+      "finite": true,
+      "abs_gt_1_samples": 0
+    },
+    "samples": 30600
+  },
+  "test2": {
+    "fp32_vs_device_cpu": {
+      "snr_db": 26.602883693225028,
+      "finite": true,
+      "abs_gt_1_samples": 0
+    },
+    "fp16_vs_device_cpu": {
+      "snr_db": 26.587998054902627,
+      "finite": true,
+      "abs_gt_1_samples": 0
+    },
+    "host_fp16_vs_host_fp32": {
+      "snr_db": 59.2520134317622,
+      "finite": true,
+      "abs_gt_1_samples": 0
+    },
+    "samples": 33000
+  },
+  "test3": {
+    "fp32_vs_device_cpu": {
+      "snr_db": 28.571395075971523,
+      "finite": true,
+      "abs_gt_1_samples": 0
+    },
+    "fp16_vs_device_cpu": {
+      "snr_db": 28.659972814452633,
+      "finite": true,
+      "abs_gt_1_samples": 0
+    },
+    "host_fp16_vs_host_fp32": {
+      "snr_db": 51.761738826121764,
+      "finite": true,
+      "abs_gt_1_samples": 0
+    },
+    "samples": 18600
+  }
+}

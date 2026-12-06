@@ -1,0 +1,7 @@
+{"model":"bucket.onnx","init_ms":1314.014}
+{"job":0,"tokens":16,"iteration":-2,"ms":581.400,"samples":39000,"last_archive":"generator_65.dla","npu_runs":1,"npu_ms":375.455,"input_bytes":989652,"output_bytes":686488}
+{"job":0,"tokens":16,"iteration":-1,"ms":464.183,"samples":39000,"last_archive":"generator_65.dla","npu_runs":1,"npu_ms":330.526,"input_bytes":989652,"output_bytes":686488}
+{"job":0,"tokens":16,"iteration":0,"ms":462.153,"samples":39000,"last_archive":"generator_65.dla","npu_runs":1,"npu_ms":330.950,"input_bytes":989652,"output_bytes":686488}
+{"job":0,"tokens":16,"iteration":1,"ms":463.074,"samples":39000,"last_archive":"generator_65.dla","npu_runs":1,"npu_ms":325.383,"input_bytes":989652,"output_bytes":686488}
+{"job":0,"tokens":16,"iteration":2,"ms":469.726,"samples":39000,"last_archive":"generator_65.dla","npu_runs":1,"npu_ms":338.911,"input_bytes":989652,"output_bytes":686488}
+{"job":0,"tokens":16,"iteration":3,"ms":460.489,"samples":39000,"last_archive":"generator_65.dla","npu_runs":1,"npu_ms":327.934,"input_bytes":989652,"output_bytes":686488}

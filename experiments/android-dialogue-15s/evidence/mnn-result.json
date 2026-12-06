@@ -1,0 +1,58 @@
+{
+  "wav": "dialogue-mnn.wav",
+  "seconds": 15.045,
+  "wall_ms": 14290.7,
+  "synth_ms": 13119.720000000001,
+  "model_init_ms": [
+    204.225,
+    204.83,
+    224.46,
+    216.251
+  ],
+  "turns": [
+    {
+      "job": 0,
+      "iteration": 0,
+      "ms": 3409.31,
+      "samples": 98400,
+      "wall_ms": 3614.35,
+      "speaker": 0,
+      "text": "明天的 demo 准备好了吗？先试一遍。",
+      "seconds": 4.1,
+      "clipped": 0
+    },
+    {
+      "job": 1,
+      "iteration": 0,
+      "ms": 3022.21,
+      "samples": 81000,
+      "wall_ms": 3227.74,
+      "speaker": 1,
+      "text": "好了。打开 Settings，然后点 Continue。",
+      "seconds": 3.375,
+      "clipped": 0
+    },
+    {
+      "job": 2,
+      "iteration": 0,
+      "ms": 3975.3,
+      "samples": 103800,
+      "wall_ms": 4200.59,
+      "speaker": 0,
+      "text": "我听见了。Hello world，中文也很清楚。",
+      "seconds": 4.325,
+      "clipped": 0
+    },
+    {
+      "job": 3,
+      "iteration": 0,
+      "ms": 2712.9,
+      "samples": 67800,
+      "wall_ms": 2929.77,
+      "speaker": 1,
+      "text": "那就按 Save。明天见，bye！",
+      "seconds": 2.825,
+      "clipped": 0
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "url": "https://modelscope.cn/api/v1/models/onnx-community/Kokoro-82M-v1.0-ONNX/repo?Revision=342bdb72ac003fa6ea7de2526a2bcece78cd6575&FilePath=onnx%2Fmodel_quantized.onnx",
+  "revision": "342bdb72ac003fa6ea7de2526a2bcece78cd6575",
+  "bytes": 92361116,
+  "path": "onnx/model_quantized.onnx"
+}

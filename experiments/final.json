@@ -1,0 +1,70 @@
+{
+  "device": "Titan_1 / MT6897",
+  "ort": "1.24.3",
+  "rows": [
+    {
+      "d": 26,
+      "capacity": 32,
+      "seconds": 0.65,
+      "cpu_ms": 378.20349999999996,
+      "mixed_ms": 240.10899999999998,
+      "speedup": 1.5751325439696138,
+      "mixed_p95_ms": 245.9016,
+      "snr_db": 41.99798314910436,
+      "logical_bytes": 825532,
+      "source": "final26-abba/summary.json"
+    },
+    {
+      "d": 65,
+      "capacity": 65,
+      "seconds": 1.625,
+      "cpu_ms": 1023.07,
+      "mixed_ms": 474.04499999999996,
+      "speedup": 2.158170637808647,
+      "mixed_p95_ms": 490.45795,
+      "snr_db": 43.3706963101519,
+      "logical_bytes": 1676140,
+      "source": "final65-abba/summary.json"
+    },
+    {
+      "d": 92,
+      "capacity": 128,
+      "seconds": 2.3,
+      "cpu_ms": 1505.527,
+      "mixed_ms": 878.1785,
+      "speedup": 1.7143746971714748,
+      "mixed_p95_ms": 906.68115,
+      "snr_db": 42.16789371187371,
+      "logical_bytes": 3300028,
+      "source": "final92-abba/summary.json"
+    },
+    {
+      "d": 146,
+      "capacity": 200,
+      "seconds": 3.65,
+      "cpu_ms": 2258.0575,
+      "mixed_ms": 1367.165,
+      "speedup": 1.6516349526209346,
+      "mixed_p95_ms": 1396.42965,
+      "snr_db": 41.772463019470784,
+      "logical_bytes": 2577950,
+      "source": "auto146-abba/summary.json"
+    }
+  ],
+  "boundaries": [
+    {
+      "d": 200,
+      "samples": 120000,
+      "npu_runs": 1,
+      "relative_l2": 0.007238528862306262,
+      "bitwise_equal": false
+    },
+    {
+      "d": 201,
+      "samples": 120600,
+      "npu_runs": 0,
+      "relative_l2": 0.0,
+      "bitwise_equal": true
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "text": "Hello world.",
+  "phonemes": "həlˈoʊ wˈɜɹld.",
+  "input_ids": [
+    0,
+    50,
+    83,
+    54,
+    156,
+    57,
+    135,
+    16,
+    65,
+    156,
+    87,
+    123,
+    54,
+    46,
+    4,
+    0
+  ],
+  "voice": "af_heart",
+  "voice_row": 14,
+  "speed": 1.0,
+  "output": {
+    "shape": [
+      1,
+      39000
+    ],
+    "dtype": "float32",
+    "bytes": 156000
+  },
+  "sample_rate_hz": 24000,
+  "peak": 0.3854317367076874,
+  "rms": 0.06654060631990433,
+  "desktop_ms": [
+    371.788,
+    354.363,
+    385.458
+  ],
+  "ort_version": "1.23.2",
+  "intra_op_threads": 4,
+  "repeat_bitwise_equal": true,
+  "token_durations": [
+    17,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    3,
+    4,
+    3,
+    13,
+    7,
+    1
+  ],
+  "probes": {
+    "/encoder/MatMul_1_output_0": {
+      "shape": [
+        1,
+        512,
+        65
+      ],
+      "dtype": "float32",
+      "bytes": 133120
+    },
+    "/encoder/Reshape_1_output_0": {
+      "shape": [
+        1,
+        130
+      ],
+      "dtype": "float32",
+      "bytes": 520
+    },
+    "/encoder/Reshape_output_0": {
+      "shape": [
+        1,
+        130
+      ],
+      "dtype": "float32",
+      "bytes": 520
+    },
+    "/encoder/Gather_output_0": {
+      "shape": [
+        16
+      ],
+      "dtype": "int64",
+      "bytes": 128
+    },
+    "/decoder/decoder/generator/Add_5_output_0": {
+      "shape": [
+        1,
+        128,
+        7801
+      ],
+      "dtype": "float32",
+      "bytes": 3994112
+    },
+    "/decoder/decoder/generator/conv_post/Conv_output_0": {
+      "shape": [
+        1,
+        22,
+        7801
+      ],
+      "dtype": "float32",
+      "bytes": 686488
+    }
+  }
+}

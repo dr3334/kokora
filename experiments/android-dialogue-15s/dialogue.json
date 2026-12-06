@@ -1,0 +1,14 @@
+{
+  "target_seconds": 15,
+  "gap_ms": 140,
+  "speakers": [
+    {"name": "小北", "voice": "zf_xiaobei", "community_sid": 45},
+    {"name": "云希", "voice": "zm_yunxi", "community_sid": 50}
+  ],
+  "turns": [
+    {"speaker": 0, "text": "明天的 demo 准备好了吗？先试一遍。"},
+    {"speaker": 1, "text": "好了。打开 Settings，然后点 Continue。"},
+    {"speaker": 0, "text": "我听见了。Hello world，中文也很清楚。"},
+    {"speaker": 1, "text": "那就按 Save。明天见，bye！"}
+  ]
+}

@@ -1,0 +1,12 @@
+quality cpu
+quality base
+quality candidate
+timed 0 base
+timed 1 candidate
+timed 2 candidate
+timed 3 base
+timed 4 candidate
+timed 5 base
+timed 6 base
+timed 7 candidate
+{'host': '0123456789ABCDEF', 'conditions': {'base': {'n': 16, 'p50_ms': 472.53150000000005, 'p95_ms': 510.85825, 'npu_p50_ms': 345.182, 'quality': {'test0': {'samples': 39000, 'voice': 'af_heart', 'snr_db': 42.89739300354426, 'relative_l2': 0.00716358386872486, 'finite': True}, 'test1': {'samples': 30600, 'voice': 'am_adam', 'snr_db': 40.71580508777907, 'relative_l2': 0.009208942167885805, 'finite': True}, 'test2': {'samples': 33000, 'voice': 'af_bella', 'snr_db': 42.749170491784625, 'relative_l2': 0.007286877613543904, 'finite': True}, 'test3': {'samples': 18600, 'voice': 'am_michael', 'snr_db': 40.978065100089445, 'relative_l2': 0.00893504501831096, 'finite': True}, 'new0': {'samples': 33600, 'voice': 'af_nicole', 'snr_db': 45.38474573811645, 'relative_l2': 0.005379757666117047, 'finite': True}, 'new1': {'samples': 24600, 'voice': 'am_fenrir', 'snr_db': 40.80191611725552, 'relative_l2': 0.009118096709044253, 'finite': True}}}, 'candidate': {'n': 16, 'p50_ms': 479.2585, 'p95_ms': 505.52475, 'npu_p50_ms': 351.321, 'quality': {'test0': {'samples': 39000, 'voice': 'af_heart', 'snr_db': 42.80766912212919, 'relative_l2': 0.007237966086566362, 'finite': True}, 'test1': {'samples': 30600, 'voice': 'am_adam', 'snr_db': 34.85850792345034, 'relative_l2': 0.018074845920495086, 'finite': True}, 'test2': {'samples': 33000, 'voice': 'af_bella', 'snr_db': 42.92865272904058, 'relative_l2': 0.007137849119291715, 'finite': True}, 'test3': {'samples': 18600, 'voice': 'am_michael', 'snr_db': 40.49685150343083, 'relative_l2': 0.009444031453381293, 'finite': True}, 'new0': {'samples': 33600, 'voice': 'af_nicole', 'snr_db': 29.986530985441064, 'relative_l2': 0.03167185137297302, 'finite': True}, 'new1': {'samples': 24600, 'voice': 'am_fenrir', 'snr_db': 39.151756292889296, 'relative_l2': 0.011025852678050096, 'finite': True}}}}, 'p50_gain_pct': -1.423608796450604, 'gates': {'six_snr_ge35': False, 'p50_gain_ge3pct': False, 'p95_no_regression': True}}

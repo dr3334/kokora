@@ -1,0 +1,70 @@
+{
+  "ort": "1.24.3",
+  "cases": [
+    "test_hello"
+  ],
+  "cpu_affinity": "f0",
+  "threads": 4,
+  "measured": {
+    "fp32": {
+      "samples": 39000,
+      "n": 10,
+      "p50_ms": 960.9435,
+      "p95_ms": 1043.0827
+    },
+    "official_q8": {
+      "samples": 39000,
+      "n": 10,
+      "p50_ms": 1474.2785,
+      "p95_ms": 1549.9289,
+      "delta_samples": 0,
+      "rel_duration": 0.0,
+      "rms_ratio": 0.9810618873912174,
+      "mel_db_mae_scaled_time": 1.0031362771729968,
+      "wave_snr_db": -2.3923709728543967
+    },
+    "gen_linear": {
+      "samples": 39000,
+      "n": 10,
+      "p50_ms": 526.8455,
+      "p95_ms": 550.7763,
+      "delta_samples": 0,
+      "rel_duration": 0.0,
+      "rms_ratio": 0.9792571208571745,
+      "mel_db_mae_scaled_time": 1.073427377585619,
+      "wave_snr_db": 14.947518375433255
+    }
+  },
+  "temperatures": [
+    [
+      0,
+      "fp32",
+      "temperature: 260"
+    ],
+    [
+      1,
+      "official_q8",
+      "temperature: 260"
+    ],
+    [
+      2,
+      "gen_linear",
+      "temperature: 260"
+    ],
+    [
+      3,
+      "gen_linear",
+      "temperature: 270"
+    ],
+    [
+      4,
+      "official_q8",
+      "temperature: 260"
+    ],
+    [
+      5,
+      "fp32",
+      "temperature: 260"
+    ]
+  ]
+}

@@ -1,0 +1,1096 @@
+[
+  {
+    "op": "DequantizeLinear",
+    "inputs": [
+      "int8",
+      "float",
+      "int8"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 1543
+  },
+  {
+    "op": "QuantizeLinear",
+    "inputs": [
+      "float",
+      "float",
+      "uint8"
+    ],
+    "outputs": [
+      "uint8"
+    ],
+    "count": 1075
+  },
+  {
+    "op": "DequantizeLinear",
+    "inputs": [
+      "uint8",
+      "float",
+      "uint8"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 935
+  },
+  {
+    "op": "Add",
+    "inputs": [
+      "float",
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 401
+  },
+  {
+    "op": "QuantizeLinear",
+    "inputs": [
+      "float",
+      "float",
+      "int8"
+    ],
+    "outputs": [
+      "int8"
+    ],
+    "count": 370
+  },
+  {
+    "op": "Mul",
+    "inputs": [
+      "float",
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 238
+  },
+  {
+    "op": "DequantizeLinear",
+    "inputs": [
+      "int32",
+      "float",
+      "int32"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 150
+  },
+  {
+    "op": "Slice",
+    "inputs": [
+      "float",
+      "int64",
+      "int64",
+      "int64"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 146
+  },
+  {
+    "op": "ReduceMean",
+    "inputs": [
+      "float",
+      "int64"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 130
+  },
+  {
+    "op": "Unsqueeze",
+    "inputs": [
+      "int64",
+      "int64"
+    ],
+    "outputs": [
+      "int64"
+    ],
+    "count": 114
+  },
+  {
+    "op": "Gather",
+    "inputs": [
+      "int64",
+      "int64"
+    ],
+    "outputs": [
+      "int64"
+    ],
+    "count": 112
+  },
+  {
+    "op": "Div",
+    "inputs": [
+      "float",
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 94
+  },
+  {
+    "op": "Sqrt",
+    "inputs": [
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 90
+  },
+  {
+    "op": "QLinearMul",
+    "inputs": [
+      "uint8",
+      "float",
+      "uint8",
+      "uint8",
+      "float",
+      "uint8",
+      "float",
+      "uint8"
+    ],
+    "outputs": [
+      "uint8"
+    ],
+    "count": 77
+  },
+  {
+    "op": "Unsqueeze",
+    "inputs": [
+      "float",
+      "int64"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 76
+  },
+  {
+    "op": "Transpose",
+    "inputs": [
+      "uint8"
+    ],
+    "outputs": [
+      "uint8"
+    ],
+    "count": 75
+  },
+  {
+    "op": "Gemm",
+    "inputs": [
+      "float",
+      "float",
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 73
+  },
+  {
+    "op": "Shape",
+    "inputs": [
+      "float"
+    ],
+    "outputs": [
+      "int64"
+    ],
+    "count": 71
+  },
+  {
+    "op": "Sub",
+    "inputs": [
+      "float",
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 68
+  },
+  {
+    "op": "Pow",
+    "inputs": [
+      "float",
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 62
+  },
+  {
+    "op": "Sin",
+    "inputs": [
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 51
+  },
+  {
+    "op": "MatMul",
+    "inputs": [
+      "float",
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 50
+  },
+  {
+    "op": "Conv",
+    "inputs": [
+      "float",
+      "float",
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 41
+  },
+  {
+    "op": "Reshape",
+    "inputs": [
+      "float",
+      "int64"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 40
+  },
+  {
+    "op": "QLinearConv",
+    "inputs": [
+      "uint8",
+      "float",
+      "uint8",
+      "float",
+      "int8",
+      "float",
+      "uint8",
+      "int32"
+    ],
+    "outputs": [
+      "uint8"
+    ],
+    "count": 40
+  },
+  {
+    "op": "QLinearAdd",
+    "inputs": [
+      "uint8",
+      "float",
+      "uint8",
+      "uint8",
+      "float",
+      "uint8",
+      "float",
+      "uint8"
+    ],
+    "outputs": [
+      "uint8"
+    ],
+    "count": 39
+  },
+  {
+    "op": "Concat",
+    "inputs": [
+      "int64",
+      "int64",
+      "int64",
+      "int64"
+    ],
+    "outputs": [
+      "int64"
+    ],
+    "count": 37
+  },
+  {
+    "op": "LayerNormalization",
+    "inputs": [
+      "float",
+      "float",
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 31
+  },
+  {
+    "op": "Transpose",
+    "inputs": [
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 30
+  },
+  {
+    "op": "QLinearLeakyRelu",
+    "inputs": [
+      "uint8",
+      "float",
+      "uint8",
+      "float",
+      "uint8"
+    ],
+    "outputs": [
+      "uint8"
+    ],
+    "count": 28
+  },
+  {
+    "op": "QLinearMatMul",
+    "inputs": [
+      "uint8",
+      "float",
+      "uint8",
+      "float",
+      "int8",
+      "float",
+      "uint8"
+    ],
+    "outputs": [
+      "uint8"
+    ],
+    "count": 27
+  },
+  {
+    "op": "QLinearMatMul",
+    "inputs": [
+      "uint8",
+      "float",
+      "uint8",
+      "uint8",
+      "float",
+      "uint8",
+      "float",
+      "uint8"
+    ],
+    "outputs": [
+      "uint8"
+    ],
+    "count": 24
+  },
+  {
+    "op": "Reshape",
+    "inputs": [
+      "uint8",
+      "int64"
+    ],
+    "outputs": [
+      "uint8"
+    ],
+    "count": 20
+  },
+  {
+    "op": "Concat",
+    "inputs": [
+      "int64",
+      "int64",
+      "int64"
+    ],
+    "outputs": [
+      "int64"
+    ],
+    "count": 19
+  },
+  {
+    "op": "Cast",
+    "inputs": [
+      "int64"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 14
+  },
+  {
+    "op": "Tanh",
+    "inputs": [
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 13
+  },
+  {
+    "op": "Slice",
+    "inputs": [
+      "int64",
+      "int64",
+      "int64"
+    ],
+    "outputs": [
+      "int64"
+    ],
+    "count": 12
+  },
+  {
+    "op": "QLinearSoftmax",
+    "inputs": [
+      "uint8",
+      "float",
+      "uint8",
+      "float",
+      "uint8"
+    ],
+    "outputs": [
+      "uint8"
+    ],
+    "count": 12
+  },
+  {
+    "op": "Gather",
+    "inputs": [
+      "float",
+      "int64"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 9
+  },
+  {
+    "op": "Slice",
+    "inputs": [
+      "float",
+      "int64",
+      "int64",
+      "int64",
+      "int64"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 7
+  },
+  {
+    "op": "ConstantOfShape",
+    "inputs": [
+      "int64"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 6
+  },
+  {
+    "op": "LSTM",
+    "inputs": [
+      "float",
+      "float",
+      "float",
+      "float"
+    ],
+    "outputs": [
+      "float",
+      "float",
+      "float"
+    ],
+    "count": 6
+  },
+  {
+    "op": "Concat",
+    "inputs": [
+      "float",
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 6
+  },
+  {
+    "op": "Resize",
+    "inputs": [
+      "float",
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 6
+  },
+  {
+    "op": "ConvTranspose",
+    "inputs": [
+      "float",
+      "float",
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 5
+  },
+  {
+    "op": "Concat",
+    "inputs": [
+      "int64",
+      "int64"
+    ],
+    "outputs": [
+      "int64"
+    ],
+    "count": 4
+  },
+  {
+    "op": "Equal",
+    "inputs": [
+      "int64",
+      "int64"
+    ],
+    "outputs": [
+      "bool"
+    ],
+    "count": 4
+  },
+  {
+    "op": "Where",
+    "inputs": [
+      "bool",
+      "int64",
+      "int64"
+    ],
+    "outputs": [
+      "int64"
+    ],
+    "count": 4
+  },
+  {
+    "op": "Transpose",
+    "inputs": [
+      "int8"
+    ],
+    "outputs": [
+      "int8"
+    ],
+    "count": 4
+  },
+  {
+    "op": "Conv",
+    "inputs": [
+      "float",
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 4
+  },
+  {
+    "op": "Concat",
+    "inputs": [
+      "float",
+      "float",
+      "float",
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 4
+  },
+  {
+    "op": "Slice",
+    "inputs": [
+      "int64",
+      "int64",
+      "int64",
+      "int64",
+      "int64"
+    ],
+    "outputs": [
+      "int64"
+    ],
+    "count": 3
+  },
+  {
+    "op": "Expand",
+    "inputs": [
+      "int64",
+      "int64"
+    ],
+    "outputs": [
+      "int64"
+    ],
+    "count": 3
+  },
+  {
+    "op": "Where",
+    "inputs": [
+      "bool",
+      "float",
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 3
+  },
+  {
+    "op": "QLinearConv",
+    "inputs": [
+      "uint8",
+      "float",
+      "uint8",
+      "float",
+      "int8",
+      "float",
+      "uint8"
+    ],
+    "outputs": [
+      "uint8"
+    ],
+    "count": 3
+  },
+  {
+    "op": "Greater",
+    "inputs": [
+      "float",
+      "float"
+    ],
+    "outputs": [
+      "bool"
+    ],
+    "count": 3
+  },
+  {
+    "op": "Shape",
+    "inputs": [
+      "int64"
+    ],
+    "outputs": [
+      "int64"
+    ],
+    "count": 2
+  },
+  {
+    "op": "Unsqueeze",
+    "inputs": [
+      "uint8",
+      "int64"
+    ],
+    "outputs": [
+      "uint8"
+    ],
+    "count": 2
+  },
+  {
+    "op": "Range",
+    "inputs": [
+      "int64",
+      "int64",
+      "int64"
+    ],
+    "outputs": [
+      "int64"
+    ],
+    "count": 2
+  },
+  {
+    "op": "Cast",
+    "inputs": [
+      "bool"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 2
+  },
+  {
+    "op": "Squeeze",
+    "inputs": [
+      "uint8",
+      "int64"
+    ],
+    "outputs": [
+      "uint8"
+    ],
+    "count": 2
+  },
+  {
+    "op": "Squeeze",
+    "inputs": [
+      "float",
+      "int64"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 2
+  },
+  {
+    "op": "Pad",
+    "inputs": [
+      "float",
+      "int64"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 2
+  },
+  {
+    "op": "Slice",
+    "inputs": [
+      "int64",
+      "int64",
+      "int64",
+      "int64"
+    ],
+    "outputs": [
+      "int64"
+    ],
+    "count": 2
+  },
+  {
+    "op": "Expand",
+    "inputs": [
+      "float",
+      "int64"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 1
+  },
+  {
+    "op": "Cast",
+    "inputs": [
+      "float"
+    ],
+    "outputs": [
+      "bool"
+    ],
+    "count": 1
+  },
+  {
+    "op": "Expand",
+    "inputs": [
+      "int8",
+      "int64"
+    ],
+    "outputs": [
+      "int8"
+    ],
+    "count": 1
+  },
+  {
+    "op": "QLinearConcat",
+    "inputs": [
+      "float",
+      "int8",
+      "int8",
+      "float",
+      "int8",
+      "int8",
+      "float",
+      "int8"
+    ],
+    "outputs": [
+      "int8"
+    ],
+    "count": 1
+  },
+  {
+    "op": "QLinearSigmoid",
+    "inputs": [
+      "uint8",
+      "float",
+      "uint8",
+      "float",
+      "uint8"
+    ],
+    "outputs": [
+      "uint8"
+    ],
+    "count": 1
+  },
+  {
+    "op": "ReduceSum",
+    "inputs": [
+      "float",
+      "int64"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 1
+  },
+  {
+    "op": "Round",
+    "inputs": [
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 1
+  },
+  {
+    "op": "Clip",
+    "inputs": [
+      "float",
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 1
+  },
+  {
+    "op": "Cast",
+    "inputs": [
+      "float"
+    ],
+    "outputs": [
+      "int64"
+    ],
+    "count": 1
+  },
+  {
+    "op": "CumSum",
+    "inputs": [
+      "int64",
+      "int32"
+    ],
+    "outputs": [
+      "int64"
+    ],
+    "count": 1
+  },
+  {
+    "op": "GreaterOrEqual",
+    "inputs": [
+      "float",
+      "float"
+    ],
+    "outputs": [
+      "bool"
+    ],
+    "count": 1
+  },
+  {
+    "op": "Less",
+    "inputs": [
+      "int64",
+      "int64"
+    ],
+    "outputs": [
+      "bool"
+    ],
+    "count": 1
+  },
+  {
+    "op": "And",
+    "inputs": [
+      "bool",
+      "bool"
+    ],
+    "outputs": [
+      "bool"
+    ],
+    "count": 1
+  },
+  {
+    "op": "QLinearConcat",
+    "inputs": [
+      "float",
+      "int8",
+      "int8",
+      "float",
+      "int8",
+      "int8",
+      "float",
+      "int8",
+      "int8",
+      "float",
+      "int8"
+    ],
+    "outputs": [
+      "int8"
+    ],
+    "count": 1
+  },
+  {
+    "op": "Floor",
+    "inputs": [
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 1
+  },
+  {
+    "op": "CumSum",
+    "inputs": [
+      "float",
+      "int32"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 1
+  },
+  {
+    "op": "MatMul",
+    "inputs": [
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 1
+  },
+  {
+    "op": "STFT",
+    "inputs": [
+      "float",
+      "int64",
+      "float",
+      "int64"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 1
+  },
+  {
+    "op": "Atan",
+    "inputs": [
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 1
+  },
+  {
+    "op": "Less",
+    "inputs": [
+      "float",
+      "float"
+    ],
+    "outputs": [
+      "bool"
+    ],
+    "count": 1
+  },
+  {
+    "op": "Exp",
+    "inputs": [
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 1
+  },
+  {
+    "op": "Cos",
+    "inputs": [
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 1
+  },
+  {
+    "op": "ConvTranspose",
+    "inputs": [
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 1
+  },
+  {
+    "op": "Squeeze",
+    "inputs": [
+      "int64",
+      "int64"
+    ],
+    "outputs": [
+      "int64"
+    ],
+    "count": 1
+  },
+  {
+    "op": "NonZero",
+    "inputs": [
+      "bool"
+    ],
+    "outputs": [
+      "int64"
+    ],
+    "count": 1
+  },
+  {
+    "op": "Transpose",
+    "inputs": [
+      "int64"
+    ],
+    "outputs": [
+      "int64"
+    ],
+    "count": 1
+  },
+  {
+    "op": "Reshape",
+    "inputs": [
+      "int64",
+      "int64"
+    ],
+    "outputs": [
+      "int64"
+    ],
+    "count": 1
+  },
+  {
+    "op": "Add",
+    "inputs": [
+      "int64",
+      "int64"
+    ],
+    "outputs": [
+      "int64"
+    ],
+    "count": 1
+  },
+  {
+    "op": "ScatterND",
+    "inputs": [
+      "float",
+      "int64",
+      "float"
+    ],
+    "outputs": [
+      "float"
+    ],
+    "count": 1
+  }
+]

@@ -1,0 +1,6 @@
+ai-edge-litert==2.4.1
+flatbuffers==25.12.19
+numpy==2.4.6
+onnx==1.23.2
+onnxruntime==1.32.0
+tflite==2.18.0

@@ -1,0 +1,85 @@
+{
+  "projection": {
+    "relative_l2": 0.00029442735968679027,
+    "bos_relative_l2": 0.00028820335915802104
+  },
+  "context": {
+    "relative_l2": 0.0009058653217021174,
+    "bos_relative_l2": 0.0008511114037497848
+  },
+  "attention_norm": {
+    "relative_l2": 0.0008325038105513469,
+    "bos_relative_l2": 0.0005608538679119921
+  },
+  "ffn_in": {
+    "relative_l2": 0.0006422206960273855,
+    "bos_relative_l2": 0.0005704265722351049
+  },
+  "gelu": {
+    "relative_l2": 0.0009571648733839243,
+    "bos_relative_l2": 0.0008360011126285514
+  },
+  "layer_1": {
+    "relative_l2": 0.0011243568082211447,
+    "bos_relative_l2": 0.0010354575279572617
+  },
+  "layer_2": {
+    "relative_l2": 0.0038569755664860975,
+    "bos_relative_l2": 0.0017565104603625653
+  },
+  "layer_3": {
+    "relative_l2": 0.00451319456329013,
+    "bos_relative_l2": 0.0021696585896571166
+  },
+  "layer_4": {
+    "relative_l2": 0.005180467534895575,
+    "bos_relative_l2": 0.0026343886817417777
+  },
+  "layer_5": {
+    "relative_l2": 0.00556725608101257,
+    "bos_relative_l2": 0.0028256189476750983
+  },
+  "layer_6": {
+    "relative_l2": 0.005177791226876906,
+    "bos_relative_l2": 0.0025087662564338455
+  },
+  "layer_7": {
+    "relative_l2": 0.006500562986597953,
+    "bos_relative_l2": 0.0024983765302648633
+  },
+  "layer_8": {
+    "relative_l2": 0.005606768532424552,
+    "bos_relative_l2": 0.003235668286795454
+  },
+  "layer_9": {
+    "relative_l2": 0.006087406115909823,
+    "bos_relative_l2": 0.004369467570449481
+  },
+  "layer_10": {
+    "relative_l2": 0.005771446871466556,
+    "bos_relative_l2": 0.003995725591638197
+  },
+  "layer_11": {
+    "relative_l2": 0.22406618652621801,
+    "bos_relative_l2": 1.2293435766248761
+  },
+  "layer_12": {
+    "relative_l2": 0.13047614935997556,
+    "bos_relative_l2": 0.5466998053851307
+  },
+  "output": {
+    "relative_l2": 0.17134629065690307,
+    "bos_relative_l2": 1.2634068577098698
+  },
+  "residual": {
+    "tensor": "/encoder/bert/encoder/albert_layer_groups.0/albert_layers.0_10/Add_output_0",
+    "max_abs_index": [
+      0,
+      0,
+      504
+    ],
+    "centered": -257.9525451660156,
+    "square": 66539.515625,
+    "n_above_fp16_max": 1
+  }
+}

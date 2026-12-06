@@ -1,0 +1,68 @@
+{
+  "order": [
+    {
+      "batch": 0,
+      "mode": "cpu",
+      "battery": "temperature: 260",
+      "init_ms": 1039.72
+    },
+    {
+      "batch": 1,
+      "mode": "bucket",
+      "battery": "temperature: 260",
+      "init_ms": 1391.685
+    },
+    {
+      "batch": 2,
+      "mode": "bucket",
+      "battery": "temperature: 260",
+      "init_ms": 1265.646
+    },
+    {
+      "batch": 3,
+      "mode": "cpu",
+      "battery": "temperature: 260",
+      "init_ms": 1124.372
+    }
+  ],
+  "conditions": {
+    "cpu": {
+      "n": 8,
+      "p50_ms": 2258.0575,
+      "p95_ms": 2311.0508,
+      "samples": [
+        87600
+      ],
+      "rtf": 0.6186458904109589,
+      "npu_runs": [
+        0
+      ],
+      "logical_bytes": [
+        0
+      ],
+      "wave_relative_l2": 0.0,
+      "cosine": 0.9999999999999999,
+      "snr_db": null,
+      "speedup": 1.0
+    },
+    "bucket": {
+      "n": 8,
+      "p50_ms": 1367.165,
+      "p95_ms": 1396.42965,
+      "samples": [
+        87600
+      ],
+      "rtf": 0.37456575342465753,
+      "npu_runs": [
+        1
+      ],
+      "logical_bytes": [
+        2577950
+      ],
+      "wave_relative_l2": 0.008154115316894393,
+      "cosine": 0.9999668796426787,
+      "snr_db": 41.772463019470784,
+      "speedup": 1.6516349526209346
+    }
+  }
+}

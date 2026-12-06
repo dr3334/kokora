@@ -1,0 +1,3 @@
+{"model":"smart.onnx","init_ms":1534.617}
+{"job":0,"iteration":0,"ms":1419.886,"samples":120000,"npu_runs":1,"duration_only_runs":0,"npu_ms":1062.661,"input_bytes":1521906,"output_bytes":1056044,"segments":[{"begin":0,"end":45,"frames":200,"head_trim":0,"tail_trim":0}]}
+D:\kokora\segmentation\evidence\edge200.wav  (5.000 s)

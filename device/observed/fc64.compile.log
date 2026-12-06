@@ -1,0 +1,21 @@
+===Graph[0] has 1 Execution Step(s)===
+Graph[0] Step[0]
+ExecutionStep
+ ├ StepId: 0
+ ├ Target: MDLA_5_0
+ └ Subgraph:
+   ├ FullyConnectedLayer<0>{FULLY_CONNECTED}
+   └ Output: OpResult (external)
+
+===End of Graph[0]===
+
+DRAM Usage:
+       Target       Input  Output  Temp  Static  Code  Total
+ [ 0]: MDLA 5.0     64     64      0     4.2K    400   4.8K
+
+Total Memory:
+  DRAM: 4.8K
+  L1:   0
+TargetExecutionOrder: 
+ └ MDLA_5_0
+

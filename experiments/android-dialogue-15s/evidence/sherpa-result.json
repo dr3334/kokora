@@ -1,0 +1,55 @@
+{
+  "wav": "dialogue-sherpa.wav",
+  "seconds": 15.045,
+  "wall_ms": 10134.9,
+  "synth_ms": 9030.01,
+  "model_init_ms": [
+    1101.9
+  ],
+  "turns": [
+    {
+      "job": 0,
+      "iteration": 0,
+      "ms": 2331.14,
+      "samples": 98400,
+      "wall_ms": 3433.84,
+      "speaker": 0,
+      "text": "明天的 demo 准备好了吗？先试一遍。",
+      "seconds": 4.1,
+      "clipped": 0
+    },
+    {
+      "job": 1,
+      "iteration": 0,
+      "ms": 2097.73,
+      "samples": 81000,
+      "wall_ms": 5532.23,
+      "speaker": 1,
+      "text": "好了。打开 Settings，然后点 Continue。",
+      "seconds": 3.375,
+      "clipped": 0
+    },
+    {
+      "job": 2,
+      "iteration": 0,
+      "ms": 2729.41,
+      "samples": 103800,
+      "wall_ms": 8262.52,
+      "speaker": 0,
+      "text": "我听见了。Hello world，中文也很清楚。",
+      "seconds": 4.325,
+      "clipped": 0
+    },
+    {
+      "job": 3,
+      "iteration": 0,
+      "ms": 1871.73,
+      "samples": 67800,
+      "wall_ms": 10134.9,
+      "speaker": 1,
+      "text": "那就按 Save。明天见，bye！",
+      "seconds": 2.825,
+      "clipped": 0
+    }
+  ]
+}

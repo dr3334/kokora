@@ -1,0 +1,4 @@
+{"model":"bucket.onnx","init_ms":1159.092}
+{"job":0,"tokens":16,"iteration":-1,"ms":524.648,"samples":39000,"last_archive":"generator_65.dla","npu_runs":1,"npu_ms":326.329,"input_bytes":989652,"output_bytes":686488}
+{"job":0,"tokens":16,"iteration":0,"ms":467.739,"samples":39000,"last_archive":"generator_65.dla","npu_runs":1,"npu_ms":331.122,"input_bytes":989652,"output_bytes":686488}
+{"profile":"profile_2026-12-01_00-26-53.json"}

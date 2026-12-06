@@ -1,0 +1,15 @@
+staged /data/local/tmp/kokoro.quantgen.ZzJk0D
+segment reciprocal-strict done
+segment r2 done
+segment fc_noise done
+whole quality cpu
+whole quality base
+whole quality r2
+whole quality fc_noise
+timed 0 base
+timed 1 r2
+timed 2 fc_noise
+timed 3 fc_noise
+timed 4 r2
+timed 5 base
+{'base': 488.502, 'r2': 481.44449999999995, 'fc_noise': 467.0955}

@@ -1,0 +1,5 @@
+{"model":"bucket.onnx","init_ms":1169.745}
+{"job":0,"tokens":16,"iteration":0,"ms":539.635,"samples":39000,"last_archive":"generator_65.dla","npu_runs":1,"npu_ms":349.292,"input_bytes":989652,"output_bytes":686488}
+{"job":1,"tokens":14,"iteration":0,"ms":468.321,"samples":36600,"last_archive":"generator_65.dla","npu_runs":1,"npu_ms":359.602,"input_bytes":989652,"output_bytes":686488}
+D:\kokora\examples\001.wav  (1.625 s)
+D:\kokora\examples\002.wav  (1.525 s)

@@ -1,0 +1,7 @@
+{"model":"cpu.onnx","init_ms":1183.990}
+{"job":0,"tokens":29,"iteration":-2,"ms":1351.092,"samples":55200,"last_archive":"","npu_runs":0,"npu_ms":0.000,"input_bytes":0,"output_bytes":0}
+{"job":0,"tokens":29,"iteration":-1,"ms":1454.918,"samples":55200,"last_archive":"","npu_runs":0,"npu_ms":0.000,"input_bytes":0,"output_bytes":0}
+{"job":0,"tokens":29,"iteration":0,"ms":1443.470,"samples":55200,"last_archive":"","npu_runs":0,"npu_ms":0.000,"input_bytes":0,"output_bytes":0}
+{"job":0,"tokens":29,"iteration":1,"ms":1547.622,"samples":55200,"last_archive":"","npu_runs":0,"npu_ms":0.000,"input_bytes":0,"output_bytes":0}
+{"job":0,"tokens":29,"iteration":2,"ms":1513.091,"samples":55200,"last_archive":"","npu_runs":0,"npu_ms":0.000,"input_bytes":0,"output_bytes":0}
+{"job":0,"tokens":29,"iteration":3,"ms":1528.239,"samples":55200,"last_archive":"","npu_runs":0,"npu_ms":0.000,"input_bytes":0,"output_bytes":0}

@@ -1,0 +1,102 @@
+{
+  "test0-cpu.wav": {
+    "samples": 39000,
+    "peak_before_pcm": 0.38350793719291687,
+    "clipped_samples": 0
+  },
+  "test0-base.wav": {
+    "samples": 39000,
+    "peak_before_pcm": 0.38258999586105347,
+    "clipped_samples": 0
+  },
+  "test0-fc_noise.wav": {
+    "samples": 39000,
+    "peak_before_pcm": 0.38413381576538086,
+    "clipped_samples": 0
+  },
+  "test0-r2.wav": {
+    "samples": 39000,
+    "peak_before_pcm": 0.3926372528076172,
+    "clipped_samples": 0
+  },
+  "test0-strict.wav": {
+    "samples": 39000,
+    "peak_before_pcm": 1.6534268856048584,
+    "clipped_samples": 28
+  },
+  "test1-cpu.wav": {
+    "samples": 30600,
+    "peak_before_pcm": 0.9457767009735107,
+    "clipped_samples": 0
+  },
+  "test1-base.wav": {
+    "samples": 30600,
+    "peak_before_pcm": 0.9448988437652588,
+    "clipped_samples": 0
+  },
+  "test1-fc_noise.wav": {
+    "samples": 30600,
+    "peak_before_pcm": 0.9464085102081299,
+    "clipped_samples": 0
+  },
+  "test1-r2.wav": {
+    "samples": 30600,
+    "peak_before_pcm": 0.947808027267456,
+    "clipped_samples": 0
+  },
+  "test1-strict.wav": {
+    "samples": 30600,
+    "peak_before_pcm": 3.806696653366089,
+    "clipped_samples": 636
+  },
+  "test2-cpu.wav": {
+    "samples": 33000,
+    "peak_before_pcm": 0.4677649140357971,
+    "clipped_samples": 0
+  },
+  "test2-base.wav": {
+    "samples": 33000,
+    "peak_before_pcm": 0.4689781963825226,
+    "clipped_samples": 0
+  },
+  "test2-fc_noise.wav": {
+    "samples": 33000,
+    "peak_before_pcm": 0.4680616855621338,
+    "clipped_samples": 0
+  },
+  "test2-r2.wav": {
+    "samples": 33000,
+    "peak_before_pcm": 0.4723324775695801,
+    "clipped_samples": 0
+  },
+  "test2-strict.wav": {
+    "samples": 33000,
+    "peak_before_pcm": 1.537813663482666,
+    "clipped_samples": 18
+  },
+  "test3-cpu.wav": {
+    "samples": 18600,
+    "peak_before_pcm": 0.5599781274795532,
+    "clipped_samples": 0
+  },
+  "test3-base.wav": {
+    "samples": 18600,
+    "peak_before_pcm": 0.55824875831604,
+    "clipped_samples": 0
+  },
+  "test3-fc_noise.wav": {
+    "samples": 18600,
+    "peak_before_pcm": 0.5610398054122925,
+    "clipped_samples": 0
+  },
+  "test3-r2.wav": {
+    "samples": 18600,
+    "peak_before_pcm": 0.5577052235603333,
+    "clipped_samples": 0
+  },
+  "test3-strict.wav": {
+    "samples": 18600,
+    "peak_before_pcm": 1.4324640035629272,
+    "clipped_samples": 16
+  }
+}

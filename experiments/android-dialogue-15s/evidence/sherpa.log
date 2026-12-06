@@ -1,0 +1,5 @@
+{"init_ms":1101.9}
+{"job":0,"iteration":0,"ms":2331.14,"samples":98400,"wall_ms":3433.84}
+{"job":1,"iteration":0,"ms":2097.73,"samples":81000,"wall_ms":5532.23}
+{"job":2,"iteration":0,"ms":2729.41,"samples":103800,"wall_ms":8262.52}
+{"job":3,"iteration":0,"ms":1871.73,"samples":67800,"wall_ms":10134.9}

@@ -1,0 +1,9 @@
+{"init_job":0,"init_ms":204.225}
+{"job":0,"iteration":0,"ms":3409.31,"samples":98400,"wall_ms":3614.35}
+{"init_job":1,"init_ms":204.83}
+{"job":1,"iteration":0,"ms":3022.21,"samples":81000,"wall_ms":3227.74}
+{"init_job":2,"init_ms":224.46}
+{"job":2,"iteration":0,"ms":3975.3,"samples":103800,"wall_ms":4200.59}
+{"init_job":3,"init_ms":216.251}
+{"job":3,"iteration":0,"ms":2712.9,"samples":67800,"wall_ms":2929.77}
+{"dialogue_wall_ms":14290.7}

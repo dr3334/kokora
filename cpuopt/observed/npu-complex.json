@@ -1,0 +1,7 @@
+{
+  "complex_elements": 85811,
+  "cpu_zero_pairs": 0,
+  "npu_zero_pairs": 3,
+  "npu_nonfinite_real_values": 0,
+  "relative_complex_l2": 0.0002998273412231356
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "file": "onnx/model.onnx",
+    "bytes": 325532232,
+    "revision": "342bdb72ac003fa6ea7de2526a2bcece78cd6575",
+    "url": "https://modelscope.cn/api/v1/models/onnx-community/Kokoro-82M-v1.0-ONNX/repo?Revision=342bdb72ac003fa6ea7de2526a2bcece78cd6575&FilePath=onnx%2Fmodel.onnx"
+  },
+  {
+    "file": "voices/af_heart.bin",
+    "bytes": 522240,
+    "revision": "342bdb72ac003fa6ea7de2526a2bcece78cd6575",
+    "url": "https://modelscope.cn/api/v1/models/onnx-community/Kokoro-82M-v1.0-ONNX/repo?Revision=342bdb72ac003fa6ea7de2526a2bcece78cd6575&FilePath=voices%2Faf_heart.bin"
+  },
+  {
+    "file": "tokenizer.json",
+    "bytes": 3497,
+    "revision": "342bdb72ac003fa6ea7de2526a2bcece78cd6575",
+    "url": "https://modelscope.cn/api/v1/models/onnx-community/Kokoro-82M-v1.0-ONNX/repo?Revision=342bdb72ac003fa6ea7de2526a2bcece78cd6575&FilePath=tokenizer.json"
+  },
+  {
+    "file": "tokenizer_config.json",
+    "bytes": 113,
+    "revision": "342bdb72ac003fa6ea7de2526a2bcece78cd6575",
+    "url": "https://modelscope.cn/api/v1/models/onnx-community/Kokoro-82M-v1.0-ONNX/repo?Revision=342bdb72ac003fa6ea7de2526a2bcece78cd6575&FilePath=tokenizer_config.json"
+  },
+  {
+    "file": "config.json",
+    "bytes": 44,
+    "revision": "342bdb72ac003fa6ea7de2526a2bcece78cd6575",
+    "url": "https://modelscope.cn/api/v1/models/onnx-community/Kokoro-82M-v1.0-ONNX/repo?Revision=342bdb72ac003fa6ea7de2526a2bcece78cd6575&FilePath=config.json"
+  },
+  {
+    "file": "README.md",
+    "bytes": 10627,
+    "revision": "6874c86e40d508f7527fa512b263b054a6b81aa8",
+    "url": "https://modelscope.cn/api/v1/models/onnx-community/Kokoro-82M-v1.0-ONNX/repo?Revision=6874c86e40d508f7527fa512b263b054a6b81aa8&FilePath=README.md"
+  }
+]

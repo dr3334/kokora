@@ -1,0 +1,20 @@
+[
+  {
+    "case": "new0",
+    "text": "Take care.",
+    "phonemes": "tˈeɪk kˈɛɹ.",
+    "speed": 1.25,
+    "voice": "af_nicole",
+    "d": 56,
+    "samples": 33600
+  },
+  {
+    "case": "new1",
+    "text": "Is that so?",
+    "phonemes": "ɪz ðæt sˈoʊ?",
+    "speed": 1.35,
+    "voice": "am_fenrir",
+    "d": 41,
+    "samples": 24600
+  }
+]

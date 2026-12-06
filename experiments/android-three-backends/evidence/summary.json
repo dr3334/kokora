@@ -1,0 +1,211 @@
+{
+  "device": "Titan 1",
+  "platform": "mt6897",
+  "abi": "arm64-v8a",
+  "affinity": "f0",
+  "threads": 4,
+  "hot_boundary": "resident model, prepared phonemes to waveform; 6 samples per case",
+  "wall_boundary": "fresh model init to first raw PCM file close; 3 starts per case; excludes ADB and PCM16 export",
+  "cases": {
+    "d26": {
+      "smart": {
+        "p50_ms": 232.7545,
+        "p95_ms": 253.13400000000001,
+        "samples": 15600,
+        "rtf": 0.35808384615384614,
+        "n": 6,
+        "peak": 0.36898142099380493,
+        "clipped": 0,
+        "wall_samples_ms": [
+          2080.0,
+          2140.0,
+          2160.0
+        ],
+        "wall_p50_ms": 2140.0,
+        "wav": "audio/d26-hybrid.wav"
+      },
+      "mnn": {
+        "p50_ms": 630.5844999999999,
+        "p95_ms": 675.07725,
+        "samples": 15600,
+        "rtf": 0.9701299999999999,
+        "n": 6,
+        "peak": 0.2722891867160797,
+        "clipped": 0,
+        "wall_samples_ms": [
+          998.403,
+          1060.97,
+          1146.55
+        ],
+        "wall_p50_ms": 1060.97,
+        "wav": "audio/d26-mnn.wav"
+      },
+      "sherpa": {
+        "p50_ms": 445.59299999999996,
+        "p95_ms": 455.3952499999999,
+        "samples": 15600,
+        "rtf": 0.6855276923076923,
+        "n": 6,
+        "peak": 0.37057948112487793,
+        "clipped": 0,
+        "wall_samples_ms": [
+          1463.33,
+          1489.81,
+          1513.98
+        ],
+        "wall_p50_ms": 1489.81,
+        "wav": "audio/d26-sherpa-onnx.wav"
+      }
+    },
+    "d65": {
+      "smart": {
+        "p50_ms": 463.1395,
+        "p95_ms": 474.3175,
+        "samples": 39000,
+        "rtf": 0.28500892307692305,
+        "n": 6,
+        "peak": 0.38232421875,
+        "clipped": 0,
+        "wall_samples_ms": [
+          2280.0,
+          2350.0,
+          2390.0
+        ],
+        "wall_p50_ms": 2350.0,
+        "wav": "audio/d65-hybrid.wav"
+      },
+      "mnn": {
+        "p50_ms": 1452.58,
+        "p95_ms": 1506.5825,
+        "samples": 39000,
+        "rtf": 0.8938953846153845,
+        "n": 6,
+        "peak": 0.2985609173774719,
+        "clipped": 0,
+        "wall_samples_ms": [
+          1715.9,
+          1964.49,
+          1983.91
+        ],
+        "wall_p50_ms": 1964.49,
+        "wav": "audio/d65-mnn.wav"
+      },
+      "sherpa": {
+        "p50_ms": 1142.5149999999999,
+        "p95_ms": 1172.4575,
+        "samples": 39000,
+        "rtf": 0.7030861538461538,
+        "n": 6,
+        "peak": 0.38157570362091064,
+        "clipped": 0,
+        "wall_samples_ms": [
+          2093.83,
+          2152.52,
+          2267.45
+        ],
+        "wall_p50_ms": 2152.52,
+        "wav": "audio/d65-sherpa-onnx.wav"
+      }
+    },
+    "d92": {
+      "smart": {
+        "p50_ms": 860.8040000000001,
+        "p95_ms": 873.3485000000001,
+        "samples": 55200,
+        "rtf": 0.3742626086956522,
+        "n": 6,
+        "peak": 0.4329265356063843,
+        "clipped": 0,
+        "wall_samples_ms": [
+          2720.0,
+          2770.0,
+          2790.0
+        ],
+        "wall_p50_ms": 2770.0,
+        "wav": "audio/d92-hybrid.wav"
+      },
+      "mnn": {
+        "p50_ms": 2175.53,
+        "p95_ms": 2243.2425000000003,
+        "samples": 55200,
+        "rtf": 0.9458826086956522,
+        "n": 6,
+        "peak": 0.31703415513038635,
+        "clipped": 0,
+        "wall_samples_ms": [
+          2362.15,
+          2597.02,
+          2674.23
+        ],
+        "wall_p50_ms": 2597.02,
+        "wav": "audio/d92-mnn.wav"
+      },
+      "sherpa": {
+        "p50_ms": 1626.73,
+        "p95_ms": 1647.0175,
+        "samples": 55200,
+        "rtf": 0.7072739130434783,
+        "n": 6,
+        "peak": 0.43081027269363403,
+        "clipped": 0,
+        "wall_samples_ms": [
+          2627.69,
+          2744.55,
+          2808.86
+        ],
+        "wall_p50_ms": 2744.55,
+        "wav": "audio/d92-sherpa-onnx.wav"
+      }
+    },
+    "d146": {
+      "smart": {
+        "p50_ms": 1312.1465,
+        "p95_ms": 1347.3122500000002,
+        "samples": 87600,
+        "rtf": 0.359492191780822,
+        "n": 6,
+        "peak": 0.6666558384895325,
+        "clipped": 0,
+        "wall_samples_ms": [
+          3250.0,
+          3260.0,
+          3300.0
+        ],
+        "wall_p50_ms": 3260.0,
+        "wav": "audio/d146-hybrid.wav"
+      },
+      "mnn": {
+        "p50_ms": 3566.1450000000004,
+        "p95_ms": 3664.78,
+        "samples": 87600,
+        "rtf": 0.9770260273972604,
+        "n": 6,
+        "peak": 0.4290328323841095,
+        "clipped": 0,
+        "wall_samples_ms": [
+          3703.16,
+          3855.86,
+          4046.15
+        ],
+        "wall_p50_ms": 3855.86,
+        "wav": "audio/d146-mnn.wav"
+      },
+      "sherpa": {
+        "p50_ms": 2584.87,
+        "p95_ms": 2625.2225,
+        "samples": 87600,
+        "rtf": 0.7081835616438356,
+        "n": 6,
+        "peak": 0.6624832153320312,
+        "clipped": 0,
+        "wall_samples_ms": [
+          3600.35,
+          3717.97,
+          3735.59
+        ],
+        "wall_p50_ms": 3717.97,
+        "wav": "audio/d146-sherpa-onnx.wav"
+      }
+    }
+  }
+}

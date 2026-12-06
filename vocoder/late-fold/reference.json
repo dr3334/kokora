@@ -1,0 +1,21 @@
+{
+  "sin": "fold",
+  "input": "/decoder/decoder/generator/Add_5_output_0",
+  "output": "/decoder/decoder/generator/conv_post/Conv_output_0",
+  "shape_in": [
+    1,
+    128,
+    7801
+  ],
+  "shape_out": [
+    1,
+    22,
+    7801
+  ],
+  "onnx_nodes": 270,
+  "folded_style_terms": 36,
+  "style_guard": "exact baseline/fixture/style.npy",
+  "rmse": 0.0008037574007175863,
+  "peak_error": 0.01737213134765625,
+  "relative_l2": 0.00011909577006008476
+}

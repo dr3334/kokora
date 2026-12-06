@@ -1,0 +1,8 @@
+{"model":"late.onnx","tokens":16,"init_ms":1198.490}
+{"iteration":-2,"ms":755.398,"samples":39000,"npu_runs":1,"npu_ms":184.946,"input_bytes":3994112,"output_bytes":686488}
+{"iteration":-1,"ms":763.566,"samples":39000,"npu_runs":1,"npu_ms":184.428,"input_bytes":3994112,"output_bytes":686488}
+{"iteration":0,"ms":755.994,"samples":39000,"npu_runs":1,"npu_ms":173.400,"input_bytes":3994112,"output_bytes":686488}
+{"iteration":1,"ms":747.899,"samples":39000,"npu_runs":1,"npu_ms":160.512,"input_bytes":3994112,"output_bytes":686488}
+{"iteration":2,"ms":772.956,"samples":39000,"npu_runs":1,"npu_ms":174.929,"input_bytes":3994112,"output_bytes":686488}
+{"iteration":3,"ms":793.893,"samples":39000,"npu_runs":1,"npu_ms":181.201,"input_bytes":3994112,"output_bytes":686488}
+{"iteration":4,"ms":793.200,"samples":39000,"npu_runs":1,"npu_ms":178.210,"input_bytes":3994112,"output_bytes":686488}

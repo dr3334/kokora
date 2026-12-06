@@ -1,0 +1,3 @@
+test_hello {'samples': 39000, 'rms': 0.06513750553131104, 'ms_single': 339.13599999505095, 'delta_samples': 0, 'rel_duration': 0.0, 'rms_ratio': 0.978913613089802, 'mel_db_mae_scaled_time': 1.0714604680300306, 'wave_snr_db': 14.895124688162012}
+test_morning {'samples': 34200, 'rms': 0.07103576511144638, 'ms_single': 296.4415999886114, 'delta_samples': 0, 'rel_duration': 0.0, 'rms_ratio': 0.9859192954200975, 'mel_db_mae_scaled_time': 0.9516428014311262, 'wave_snr_db': 16.60608162773839}
+test_call {'samples': 43800, 'rms': 0.06769054383039474, 'ms_single': 376.8675999890547, 'delta_samples': 0, 'rel_duration': 0.0, 'rms_ratio': 0.9750593628556395, 'mel_db_mae_scaled_time': 0.9958229303832231, 'wave_snr_db': 14.169933055947022}

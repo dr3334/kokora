@@ -1,0 +1,4 @@
+dev_name {'samples': 38400, 'rms': 0.06531091779470444, 'ms_single': 434.9653999961447}
+test_hello {'samples': 39000, 'rms': 0.06654060631990433, 'ms_single': 421.3286000012886}
+test_morning {'samples': 34200, 'rms': 0.07205027341842651, 'ms_single': 370.8925000100862}
+test_call {'samples': 43800, 'rms': 0.06942196935415268, 'ms_single': 473.1209999881685}

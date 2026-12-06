@@ -1,0 +1,2 @@
+{"model":"bucket.onnx","init_ms":1169.771}
+{"job":0,"tokens":12,"iteration":0,"ms":532.647,"samples":33000,"last_archive":"bucket.dla","npu_runs":1,"npu_ms":359.832,"input_bytes":989652,"output_bytes":686488}

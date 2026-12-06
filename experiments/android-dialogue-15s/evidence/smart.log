@@ -1,0 +1,8 @@
+{"model":"smart.onnx","init_ms":1467.900}
+{"job":0,"iteration":0,"ms":1415.154,"samples":98400,"npu_runs":1,"duration_only_runs":0,"npu_ms":1091.188,"input_bytes":1521906,"output_bytes":1056044,"segments":[{"begin":0,"end":54,"frames":164,"head_trim":0,"tail_trim":0}]}
+{"job":1,"iteration":0,"ms":1299.310,"samples":81000,"npu_runs":1,"duration_only_runs":0,"npu_ms":1090.175,"input_bytes":1521906,"output_bytes":1056044,"segments":[{"begin":0,"end":49,"frames":135,"head_trim":0,"tail_trim":0}]}
+{"job":2,"iteration":0,"ms":1306.132,"samples":103800,"npu_runs":1,"duration_only_runs":0,"npu_ms":1059.969,"input_bytes":1521906,"output_bytes":1056044,"segments":[{"begin":0,"end":55,"frames":173,"head_trim":0,"tail_trim":0}]}
+{"job":3,"iteration":0,"ms":915.461,"samples":67800,"npu_runs":1,"duration_only_runs":0,"npu_ms":708.480,"input_bytes":1948260,"output_bytes":1351768,"segments":[{"begin":0,"end":38,"frames":113,"head_trim":0,"tail_trim":0}]}
+real     6.72
+user     4.45
+sys      0.75

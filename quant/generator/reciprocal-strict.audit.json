@@ -1,0 +1,41 @@
+{
+  "activation_outputs": {
+    "INT8": 2542
+  },
+  "affines": {
+    "FULLY_CONNECTED:INT8": 48,
+    "CONV_2D:INT8": 51,
+    "TRANSPOSE_CONV:INT8": 2
+  },
+  "affine_weight_bytes": {
+    "INT8": 19619840
+  },
+  "ops": {
+    "TRANSPOSE:INT8,INT32->INT8": 3,
+    "RESHAPE:INT8,INT32->INT8": 56,
+    "SLICE:INT8,INT32,INT32->INT8": 101,
+    "FULLY_CONNECTED:INT8,INT8,INT32->INT8": 48,
+    "ADD:INT8,INT8->INT8": 266,
+    "PAD:INT8,INT32->INT8": 1,
+    "CONV_2D:INT8,INT8,INT32->INT8": 51,
+    "MUL:INT8,INT8->INT8": 748,
+    "MEAN:INT8,INT32->INT8": 88,
+    "SUB:INT8,INT8->INT8": 333,
+    "RSQRT:INT8->INT8": 44,
+    "ABS:INT8->INT8": 48,
+    "QUANTIZE:INT8->INT8": 460,
+    "MINIMUM:INT8,INT8->INT8": 289,
+    "LEAKY_RELU:INT8->INT8": 3,
+    "TRANSPOSE_CONV:INT32,INT8,INT8,INT32->INT8": 2,
+    "CONCATENATION:INT8,INT8->INT8": 1
+  },
+  "inputs": [
+    "INT8",
+    "INT8",
+    "INT8",
+    "INT8"
+  ],
+  "outputs": [
+    "INT8"
+  ]
+}
