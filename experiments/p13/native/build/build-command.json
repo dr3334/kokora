@@ -1,0 +1,25 @@
+{
+  "command": "C:\\Users\\local\\AppData\\Local/Android/Sdk/ndk/28.1.13356709/toolchains/llvm/prebuilt/windows-x86_64/bin/clang++.exe",
+  "args": [
+    "--target=aarch64-linux-android29",
+    "-O2",
+    "-std=c++17",
+    "-fno-fast-math",
+    "-static-libstdc++",
+    "-ID:\\kokora/experiments/p12/build",
+    "-ID:\\kokora/hybrid/build/headers",
+    "-ID:\\kokora/device",
+    "-ID:\\kokora/hybrid",
+    "-ID:\\kokora/cpuopt",
+    "-ID:\\kokora/experiments/p6-p11",
+    "-ID:/np7/neuropilot-sdk-basic-7.0.8-build20240807/neuron_sdk/mt6897/include",
+    "D:\\kokora\\experiments\\p13\\native/p13_worker.cc",
+    "D:\\kokora/device/neuron_session.cpp",
+    "-LD:\\kokora/hybrid/build/jni/arm64-v8a",
+    "-lonnxruntime",
+    "-ldl",
+    "-pthread",
+    "-o",
+    "D:\\kokora\\experiments\\p13\\native/build/p13-worker"
+  ]
+}

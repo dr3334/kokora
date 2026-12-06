@@ -1,0 +1,7 @@
+Starting: Intent { cmp=org.kokora.usdkprobe/.Main }
+Status: ok
+LaunchState: COLD
+Activity: org.kokora.usdkprobe/.Main
+TotalTime: 987
+WaitTime: 987
+Complete

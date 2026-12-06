@@ -1,0 +1,128 @@
+[
+  {
+    "stage": "compile-java",
+    "argv": [
+      "C:\\Users\\local\\.jdks\\jdk-17.0.20.1+1\\bin\\javac.exe",
+      "-source",
+      "8",
+      "-target",
+      "8",
+      "-encoding",
+      "UTF-8",
+      "-classpath",
+      "C:\\Users\\local\\AppData\\Local\\Android\\Sdk\\platforms\\android-36\\android.jar",
+      "-d",
+      "D:\\kokora\\experiments\\p13\\usdk\\build\\apk-kw6dkz_7\\classes",
+      "D:\\kokora\\experiments\\p13\\usdk\\src\\org\\kokora\\usdkprobe\\Main.java"
+    ]
+  },
+  {
+    "stage": "d8",
+    "argv": [
+      "C:\\Users\\local\\AppData\\Local\\Android\\Sdk\\build-tools\\35.0.0\\d8.bat",
+      "--lib",
+      "C:\\Users\\local\\AppData\\Local\\Android\\Sdk\\platforms\\android-36\\android.jar",
+      "--min-api",
+      "29",
+      "--output",
+      "D:\\kokora\\experiments\\p13\\usdk\\build\\apk-kw6dkz_7\\dex",
+      "D:\\kokora\\experiments\\p13\\usdk\\build\\apk-kw6dkz_7\\classes\\org\\kokora\\usdkprobe\\Main.class"
+    ]
+  },
+  {
+    "stage": "compile-probe",
+    "argv": [
+      "C:\\Users\\local\\AppData\\Local\\Android\\Sdk\\ndk\\28.1.13356709\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe",
+      "--target=aarch64-linux-android29",
+      "-std=c++17",
+      "-O2",
+      "-shared",
+      "-fPIC",
+      "-static-libstdc++",
+      "-Wl,-z,max-page-size=16384",
+      "-ID:\\np7\\neuropilot-sdk-basic-7.0.8-build20240807\\neuron_sdk\\mt6897\\include",
+      "D:\\kokora\\experiments\\p13\\usdk\\probe.cc",
+      "-landroid",
+      "-llog",
+      "-ldl",
+      "-o",
+      "D:\\kokora\\experiments\\p13\\usdk\\build\\apk-kw6dkz_7\\libkokorausdkprobe.so"
+    ]
+  },
+  {
+    "stage": "aapt",
+    "argv": [
+      "C:\\Users\\local\\AppData\\Local\\Android\\Sdk\\build-tools\\35.0.0\\aapt2.exe",
+      "link",
+      "-I",
+      "C:\\Users\\local\\AppData\\Local\\Android\\Sdk\\platforms\\android-36\\android.jar",
+      "--manifest",
+      "D:\\kokora\\experiments\\p13\\usdk\\AndroidManifest.xml",
+      "-A",
+      "D:\\kokora\\experiments\\p13\\usdk\\build\\assets",
+      "-o",
+      "D:\\kokora\\experiments\\p13\\usdk\\build\\apk-kw6dkz_7\\unsigned.apk"
+    ]
+  },
+  {
+    "stage": "zipalign",
+    "argv": [
+      "C:\\Users\\local\\AppData\\Local\\Android\\Sdk\\build-tools\\35.0.0\\zipalign.exe",
+      "-P",
+      "16",
+      "-f",
+      "4",
+      "D:\\kokora\\experiments\\p13\\usdk\\build\\apk-kw6dkz_7\\unsigned.apk",
+      "D:\\kokora\\experiments\\p13\\usdk\\build\\apk-kw6dkz_7\\aligned.apk"
+    ]
+  },
+  {
+    "stage": "test-key",
+    "argv": [
+      "C:\\Users\\local\\.jdks\\jdk-17.0.20.1+1\\bin\\keytool.exe",
+      "-genkeypair",
+      "-keystore",
+      "D:\\kokora\\experiments\\p13\\usdk\\build\\apk-kw6dkz_7\\one-run-test.p12",
+      "-storetype",
+      "PKCS12",
+      "-storepass:env",
+      "KOKORO_USDK_SIGN_PASS",
+      "-keypass:env",
+      "KOKORO_USDK_SIGN_PASS",
+      "-alias",
+      "usdk",
+      "-dname",
+      "CN=Kokoro USDK isolated test",
+      "-keyalg",
+      "RSA",
+      "-keysize",
+      "2048",
+      "-validity",
+      "3"
+    ]
+  },
+  {
+    "stage": "sign",
+    "argv": [
+      "C:\\Users\\local\\AppData\\Local\\Android\\Sdk\\build-tools\\35.0.0\\apksigner.bat",
+      "sign",
+      "--ks",
+      "D:\\kokora\\experiments\\p13\\usdk\\build\\apk-kw6dkz_7\\one-run-test.p12",
+      "--ks-key-alias",
+      "usdk",
+      "--ks-pass",
+      "env:KOKORO_USDK_SIGN_PASS",
+      "--out",
+      "D:\\kokora\\experiments\\p13\\usdk\\build\\usdk-probe.apk",
+      "D:\\kokora\\experiments\\p13\\usdk\\build\\apk-kw6dkz_7\\aligned.apk"
+    ]
+  },
+  {
+    "stage": "verify-signature",
+    "argv": [
+      "C:\\Users\\local\\AppData\\Local\\Android\\Sdk\\build-tools\\35.0.0\\apksigner.bat",
+      "verify",
+      "D:\\kokora\\experiments\\p13\\usdk\\build\\usdk-probe.apk"
+    ]
+  }
+]

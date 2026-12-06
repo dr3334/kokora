@@ -1,0 +1,135 @@
+[
+  {
+    "stage": "compile-java",
+    "argv": [
+      "C:\\Users\\local\\.jdks\\jdk-17.0.20.1+1\\bin\\javac.exe",
+      "-source",
+      "8",
+      "-target",
+      "8",
+      "-encoding",
+      "UTF-8",
+      "-classpath",
+      "C:\\Users\\local\\AppData\\Local\\Android\\Sdk\\platforms\\android-36\\android.jar",
+      "-d",
+      "D:\\kokora\\experiments\\p13\\app\\build\\apk-8dmeg9q6\\classes",
+      "D:\\kokora\\experiments\\p13\\app\\src\\kokoro\\p13\\Bench.java",
+      "D:\\kokora\\experiments\\p13\\app\\src\\kokoro\\p13\\BenchActivity.java",
+      "D:\\kokora\\experiments\\p13\\app\\src\\kokoro\\p13\\TrackSink.java",
+      "D:\\kokora\\experiments\\p13\\app\\src\\kokoro\\p13\\TtsService.java"
+    ]
+  },
+  {
+    "stage": "d8",
+    "argv": [
+      "C:\\Users\\local\\AppData\\Local\\Android\\Sdk\\build-tools\\35.0.0\\d8.bat",
+      "--lib",
+      "C:\\Users\\local\\AppData\\Local\\Android\\Sdk\\platforms\\android-36\\android.jar",
+      "--min-api",
+      "29",
+      "--output",
+      "D:\\kokora\\experiments\\p13\\app\\build\\apk-8dmeg9q6\\dex",
+      "D:\\kokora\\experiments\\p13\\app\\build\\apk-8dmeg9q6\\classes\\kokoro\\p13\\Bench$1.class",
+      "D:\\kokora\\experiments\\p13\\app\\build\\apk-8dmeg9q6\\classes\\kokoro\\p13\\Bench.class",
+      "D:\\kokora\\experiments\\p13\\app\\build\\apk-8dmeg9q6\\classes\\kokoro\\p13\\BenchActivity.class",
+      "D:\\kokora\\experiments\\p13\\app\\build\\apk-8dmeg9q6\\classes\\kokoro\\p13\\TrackSink$Stamp.class",
+      "D:\\kokora\\experiments\\p13\\app\\build\\apk-8dmeg9q6\\classes\\kokoro\\p13\\TrackSink$Underrun.class",
+      "D:\\kokora\\experiments\\p13\\app\\build\\apk-8dmeg9q6\\classes\\kokoro\\p13\\TrackSink.class",
+      "D:\\kokora\\experiments\\p13\\app\\build\\apk-8dmeg9q6\\classes\\kokoro\\p13\\TtsService$Local.class",
+      "D:\\kokora\\experiments\\p13\\app\\build\\apk-8dmeg9q6\\classes\\kokoro\\p13\\TtsService.class"
+    ]
+  },
+  {
+    "stage": "compile-probe",
+    "argv": [
+      "C:\\Users\\local\\AppData\\Local\\Android\\Sdk\\ndk\\28.1.13356709\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe",
+      "--target=aarch64-linux-android29",
+      "-std=c++17",
+      "-O2",
+      "-shared",
+      "-fPIC",
+      "-static-libstdc++",
+      "-Wl,-z,max-page-size=16384",
+      "D:\\kokora\\experiments\\p13\\app\\probe.cc",
+      "-ldl",
+      "-o",
+      "D:\\kokora\\experiments\\p13\\app\\build\\apk-8dmeg9q6\\libp13probe.so"
+    ]
+  },
+  {
+    "stage": "aapt",
+    "argv": [
+      "C:\\Users\\local\\AppData\\Local\\Android\\Sdk\\build-tools\\35.0.0\\aapt2.exe",
+      "link",
+      "-I",
+      "C:\\Users\\local\\AppData\\Local\\Android\\Sdk\\platforms\\android-36\\android.jar",
+      "--manifest",
+      "D:\\kokora\\experiments\\p13\\app\\AndroidManifest.xml",
+      "-A",
+      "D:\\kokora\\experiments\\p13\\app\\build\\assets",
+      "-o",
+      "D:\\kokora\\experiments\\p13\\app\\build\\apk-8dmeg9q6\\unsigned.apk"
+    ]
+  },
+  {
+    "stage": "zipalign",
+    "argv": [
+      "C:\\Users\\local\\AppData\\Local\\Android\\Sdk\\build-tools\\35.0.0\\zipalign.exe",
+      "-P",
+      "16",
+      "-f",
+      "4",
+      "D:\\kokora\\experiments\\p13\\app\\build\\apk-8dmeg9q6\\unsigned.apk",
+      "D:\\kokora\\experiments\\p13\\app\\build\\apk-8dmeg9q6\\aligned.apk"
+    ]
+  },
+  {
+    "stage": "test-key",
+    "argv": [
+      "C:\\Users\\local\\.jdks\\jdk-17.0.20.1+1\\bin\\keytool.exe",
+      "-genkeypair",
+      "-keystore",
+      "D:\\kokora\\experiments\\p13\\app\\build\\apk-8dmeg9q6\\one-run-test.p12",
+      "-storetype",
+      "PKCS12",
+      "-storepass:env",
+      "P13_KEY_PASS",
+      "-keypass:env",
+      "P13_KEY_PASS",
+      "-alias",
+      "p13",
+      "-dname",
+      "CN=Kokoro P13 isolated test",
+      "-keyalg",
+      "RSA",
+      "-keysize",
+      "2048",
+      "-validity",
+      "3"
+    ]
+  },
+  {
+    "stage": "sign",
+    "argv": [
+      "C:\\Users\\local\\AppData\\Local\\Android\\Sdk\\build-tools\\35.0.0\\apksigner.bat",
+      "sign",
+      "--ks",
+      "D:\\kokora\\experiments\\p13\\app\\build\\apk-8dmeg9q6\\one-run-test.p12",
+      "--ks-key-alias",
+      "p13",
+      "--ks-pass",
+      "env:P13_KEY_PASS",
+      "--out",
+      "D:\\kokora\\experiments\\p13\\app\\build\\p13-test.apk",
+      "D:\\kokora\\experiments\\p13\\app\\build\\apk-8dmeg9q6\\aligned.apk"
+    ]
+  },
+  {
+    "stage": "verify-signature",
+    "argv": [
+      "C:\\Users\\local\\AppData\\Local\\Android\\Sdk\\build-tools\\35.0.0\\apksigner.bat",
+      "verify",
+      "D:\\kokora\\experiments\\p13\\app\\build\\p13-test.apk"
+    ]
+  }
+]

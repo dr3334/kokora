@@ -1,0 +1,178 @@
+[
+  {
+    "first_pcm_ms": 1195.690769,
+    "first_write_ms": 1197.597,
+    "last_write_ms": 1749.442769,
+    "first_play_ms": 1197.862538,
+    "first_present_ms": 1362.045846,
+    "last_present_ms": 2023.603385,
+    "onset_present_ms": 1584.320077,
+    "onset_frame_1pct": 5335,
+    "onset_timestamp": {
+      "frame": 5164,
+      "time_mono_ns": 431327545238170
+    },
+    "timestamp_valid": true,
+    "timestamp_count": 21,
+    "first_timestamp": {
+      "frame": 291,
+      "time_mono_ns": 431327342213939
+    },
+    "last_timestamp": {
+      "frame": 15446,
+      "time_mono_ns": 431327985271478
+    },
+    "request_start_mono_ns": 431325968043093,
+    "head_eos_observed_ms": 1924.961308,
+    "underruns_during_content": 0,
+    "underruns_including_end": 1,
+    "underruns_after_final_write": 1,
+    "underrun_events": [
+      {
+        "delta": 1,
+        "at_ms": 1921.867077,
+        "played_frames": 15600,
+        "written_frames": 15600,
+        "completed_segment_writes": 1,
+        "in_segment_write": false,
+        "before_final_write": false
+      }
+    ],
+    "frames_written": 15600,
+    "frames_played": 15600,
+    "head_polls": 189,
+    "route_type": 2,
+    "route_changed": false,
+    "route_device_id": 3,
+    "stream_volume": 5,
+    "max_stream_volume": 15,
+    "stream_muted": false,
+    "buffer_capacity_frames": 3084,
+    "buffer_size_frames": 3084,
+    "requested_buffer_bytes": 6168,
+    "start_threshold_frames": 1200,
+    "fixture": "short",
+    "lifecycle": "cold",
+    "app_pid": 12653,
+    "java_entry_ms": 3.412384,
+    "pcm_bit_exact": true,
+    "pcm_bytes": 31200,
+    "app_peak_rss_kib": 204568,
+    "app_pss_kib": 43409,
+    "native": {
+      "ok": true,
+      "backend": "onnx",
+      "fallback": true,
+      "session_created": true,
+      "session_load_count": 1,
+      "request_no": 1,
+      "session_ms": 850.414,
+      "generation_ms": 299.853,
+      "native_first_segment_ms": 1170.205,
+      "request_ms": 1180.614,
+      "samples": 15600,
+      "npu_runs": 1,
+      "npu_ms": 178.303,
+      "duration_only_runs": 0,
+      "input_bytes": 487524,
+      "output_bytes": 338008,
+      "peak_rss_kib": 453584,
+      "pss_kib": 382480,
+      "frames": [
+        26
+      ],
+      "segments_end": [
+        5
+      ]
+    },
+    "binding_ms": 3.005846,
+    "prebind_app_uptime_ms": 678
+  },
+  {
+    "first_pcm_ms": 257.244,
+    "first_write_ms": 258.160538,
+    "last_write_ms": 815.359692,
+    "first_play_ms": 258.393231,
+    "first_present_ms": 426.559488,
+    "last_present_ms": 1077.803435,
+    "onset_present_ms": 648.856717,
+    "onset_frame_1pct": 5335,
+    "onset_timestamp": {
+      "frame": 5168,
+      "time_mono_ns": 431328697416631
+    },
+    "timestamp_valid": true,
+    "timestamp_count": 19,
+    "first_timestamp": {
+      "frame": 52,
+      "time_mono_ns": 431328484244401
+    },
+    "last_timestamp": {
+      "frame": 15370,
+      "time_mono_ns": 431329123780016
+    },
+    "request_start_mono_ns": 431328055518247,
+    "head_eos_observed_ms": 987.313154,
+    "underruns_during_content": 0,
+    "underruns_including_end": 1,
+    "underruns_after_final_write": 1,
+    "underrun_events": [
+      {
+        "delta": 1,
+        "at_ms": 986.923077,
+        "played_frames": 15600,
+        "written_frames": 15600,
+        "completed_segment_writes": 1,
+        "in_segment_write": false,
+        "before_final_write": false
+      }
+    ],
+    "frames_written": 15600,
+    "frames_played": 15600,
+    "head_polls": 185,
+    "route_type": 2,
+    "route_changed": false,
+    "route_device_id": 3,
+    "stream_volume": 5,
+    "max_stream_volume": 15,
+    "stream_muted": false,
+    "buffer_capacity_frames": 3084,
+    "buffer_size_frames": 3084,
+    "requested_buffer_bytes": 6168,
+    "start_threshold_frames": 1200,
+    "fixture": "short",
+    "lifecycle": "resident",
+    "app_pid": 12653,
+    "java_entry_ms": 0.471615,
+    "pcm_bit_exact": true,
+    "pcm_bytes": 31200,
+    "app_peak_rss_kib": 204568,
+    "app_pss_kib": 43992,
+    "native": {
+      "ok": true,
+      "backend": "onnx",
+      "fallback": true,
+      "session_created": false,
+      "session_load_count": 1,
+      "request_no": 2,
+      "session_ms": 0,
+      "generation_ms": 232.618,
+      "native_first_segment_ms": 231.893,
+      "request_ms": 241.862,
+      "samples": 15600,
+      "npu_runs": 1,
+      "npu_ms": 177.286,
+      "duration_only_runs": 0,
+      "input_bytes": 487524,
+      "output_bytes": 338008,
+      "peak_rss_kib": 453584,
+      "pss_kib": 383120,
+      "frames": [
+        26
+      ],
+      "segments_end": [
+        5
+      ]
+    }
+  }
+]

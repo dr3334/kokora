@@ -1,0 +1,2 @@
+{"model":"smart.onnx","init_ms":790.824,"offline_ort":true}
+{"job":0,"iteration":0,"ms":297.336,"samples":15600,"npu_runs":1,"duration_only_runs":0,"npu_ms":172.956,"input_bytes":487524,"output_bytes":338008,"segments":[{"begin":0,"end":5,"frames":26,"head_trim":0,"tail_trim":0}]}

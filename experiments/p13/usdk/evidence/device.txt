@@ -1,0 +1,8 @@
+Titan 1
+mt6897
+36
+library:libneuron_graph_delegate.mtk.so
+library:libneuron_sys_util.mtk.so
+library:libneuronservice_adapter.mtk.so
+library:libneuronusdk_adapter.9.mtk.so
+library:libneuronusdk_adapter.mtk.so

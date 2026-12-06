@@ -1,0 +1,67 @@
+{
+  "p13-worker": {
+    "path": "experiments\\p13\\native\\build\\p13-worker",
+    "size": 5925304,
+    "sha256": "ceff26089ba0b2892144eaa39dcb9d894143f387efccfbd1c1cce9230a1b471c",
+    "reused_read_only": null
+  },
+  "p0-cli": {
+    "path": "experiments\\p0-ort-offline-20261206\\kokora",
+    "size": 5922552,
+    "sha256": "aa8f010358d2e168f3cab2e030fdd612173d4eaad0b38d25bac1e83227ee1692",
+    "reused_read_only": "/data/local/tmp/kokora.p0p5.V3IhLD/offline/native"
+  },
+  "verified.onnx": {
+    "path": "experiments\\p0-ort-offline-20261206\\smart-optimized.onnx",
+    "size": 325991750,
+    "sha256": "c493039d28aedc6c29c696144b9e8de41f125dadb06f4815c4a7541ae5326448",
+    "reused_read_only": "/data/local/tmp/kokora.p0p5.V3IhLD/offline/smart-verified.onnx"
+  },
+  "verified.ort": {
+    "path": "experiments\\p6-p11\\p10\\smart-lab.ort",
+    "size": 326498536,
+    "sha256": "4694d937a675af027861a0b730b208558db7e5b81f88d0129268f7d8d2d6a431",
+    "reused_read_only": null
+  },
+  "libonnxruntime.so": {
+    "path": "hybrid\\build\\jni\\arm64-v8a\\libonnxruntime.so",
+    "size": 25831632,
+    "sha256": "4d2318b3849abb8862133d3068fc7e807ed8b2671cc6d83657fff2fcb9e1caad",
+    "reused_read_only": "/data/local/tmp/kokora.p0p5.V3IhLD/offline/libonnxruntime.so"
+  },
+  "voice.bin": {
+    "path": "models\\kokoro-v1.0\\voices\\af_heart.bin",
+    "size": 522240,
+    "sha256": "d583ccff3cdca2f7fae535cb998ac07e9fcb90f09737b9a41fa2734ec44a8f0b",
+    "reused_read_only": "/data/local/tmp/kokora.p0p5.V3IhLD/offline/../af_heart.bin"
+  },
+  "generator_32.dla": {
+    "path": "vocoder\\bucket32-fold\\late.dla",
+    "size": 40751725,
+    "sha256": "6859ed815de997d931f8ad6ae2eb6a04a5b903205791442ce5d9890477c071f7",
+    "reused_read_only": "/data/local/tmp/kokora.p0p5.V3IhLD/offline/generator_32.dla"
+  },
+  "generator_65.dla": {
+    "path": "waveopt\\release65\\wave.dla",
+    "size": 41000087,
+    "sha256": "71e92794790fb25c88b51e5184ced0e0e62730530e891f166f1d0824c0f1b5f3",
+    "reused_read_only": "/data/local/tmp/kokora.p0p5.V3IhLD/offline/generator_65.dla"
+  },
+  "generator_128.dla": {
+    "path": "vocoder\\bucket128-fold\\late.dla",
+    "size": 40876666,
+    "sha256": "e579b124838f419114d636f1d3073fff870b81bfd72dd3ff010a8da1e7bd74da",
+    "reused_read_only": "/data/local/tmp/kokora.p0p5.V3IhLD/offline/generator_128.dla"
+  },
+  "generator_200.dla": {
+    "path": "vocoder\\bucket200-fold-fp16io\\late.dla",
+    "size": 40900379,
+    "sha256": "85ae58d73433ff13fc6d8d16c06fc9b1b7ffa1e51ed48636354952c7833ffba8",
+    "reused_read_only": "/data/local/tmp/kokora.p0p5.V3IhLD/offline/generator_200.dla"
+  },
+  "p13-test.apk": {
+    "path": "experiments\\p13\\app\\build\\p13-test.apk",
+    "size": 258642,
+    "sha256": "ff0980c8e39e919d2c6aa5e4a6e42b9866a93c582e61b8b94324c3b392e66614"
+  }
+}

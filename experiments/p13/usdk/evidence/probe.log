@@ -1,0 +1,7 @@
+--------- beginning of main
+12-06 11:43:41.932 12886 12916 I neuron  : AndroidBufferAllocator enabled successfully
+12-06 11:43:41.941 12886 12916 I KokoroUSDK: DONE uid=10240 libneuronusdk_adapter.mtk.so version=8.2.26 path=/system_ext/lib64/libneuronusdk_adapter.mtk.so restore=1 compute=1
+12-06 11:43:41.941 12886 12916 I KokoroUSDK: libneuronusdk_adapter.9.mtk.so version=9.2.0 path=/system_ext/lib64/libneuronusdk_adapter.9.mtk.so restore=1 compute=1
+12-06 11:43:41.941 12886 12916 I KokoroUSDK: selected=libneuronusdk_adapter.mtk.so
+12-06 11:43:41.941 12886 12916 I KokoroUSDK: cache_control restored own Adapter cache, bytes=2870, y=[5,5,5,5]
+12-06 11:43:41.941 12886 12916 I KokoroUSDK: D65 not attempted: no matching NP7 API major

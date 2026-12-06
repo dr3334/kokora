@@ -1,0 +1,7 @@
+adb shell getprop ro.board.platform
+adb shell pm list libraries
+adb install <probe>/build/usdk-probe.apk
+adb shell am start -W -n org.kokora.usdkprobe/.Main
+adb logcat -d --pid=<probe> -s KokoroUSDK neuron AndroidRuntime
+adb uninstall org.kokora.usdkprobe
+adb shell pm list packages org.kokora.usdkprobe

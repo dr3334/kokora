@@ -1,0 +1,20 @@
+D:\np7
+D:/np7\neuropilot-sdk-basic-7.0.8-build20240807\neuron_sdk\mt6989\lib\libneuron_adapter.so
+D:/np7\neuropilot-sdk-basic-7.0.8-build20240807\neuron_sdk\mt6989\lib\libneuron_adapter.7.so
+D:/np7\neuropilot-sdk-basic-7.0.8-build20240807\neuron_sdk\mt6878\lib\libneuron_adapter.so
+D:/np7\neuropilot-sdk-basic-7.0.8-build20240807\neuron_sdk\mt6878\lib\libneuron_adapter.7.so
+D:/np7\neuropilot-sdk-basic-7.0.8-build20240807\neuron_sdk\mt6886\lib\libneuron_adapter.so
+D:/np7\neuropilot-sdk-basic-7.0.8-build20240807\neuron_sdk\mt6886\lib\libneuron_adapter.7.so
+D:/np7\neuropilot-sdk-basic-7.0.8-build20240807\neuron_sdk\host\lib\libneuron_adapter.so
+D:/np7\neuropilot-sdk-basic-7.0.8-build20240807\neuron_sdk\host\lib\libneuron_adapter.7.so
+D:/np7\neuropilot-sdk-basic-7.0.8-build20240807\neuron_sdk\host\bin\ncc-tflite
+D:/np7\neuropilot-sdk-basic-7.0.8-build20240807\neuron_sdk\mt6989\bin\ncc-tflite
+D:/np7\neuropilot-sdk-basic-7.0.8-build20240807\neuron_sdk\mt6878\bin\ncc-tflite
+D:/np7\neuropilot-sdk-basic-7.0.8-build20240807\neuron_sdk\mt6886\bin\ncc-tflite
+D:/np7\neuropilot-sdk-basic-7.0.8-build20240807\neuron_sdk\mt6897\lib\libneuron_adapter.so
+D:/np7\neuropilot-sdk-basic-7.0.8-build20240807\neuron_sdk\mt6897\lib\libneuron_adapter.7.so
+D:/np7\neuropilot-sdk-basic-7.0.8-build20240807\neuron_sdk\mt6985\lib\libneuron_adapter.so
+D:/np7\neuropilot-sdk-basic-7.0.8-build20240807\neuron_sdk\mt6985\lib\libneuron_adapter.7.so
+D:/np7\neuropilot-sdk-basic-7.0.8-build20240807\neuron_sdk\mt6897\bin\ncc-tflite
+D:/np7\neuropilot-sdk-basic-7.0.8-build20240807\neuron_sdk\mt6985\bin\ncc-tflite
+Version: 7.3.15 (bundled host ncc-tflite --version)

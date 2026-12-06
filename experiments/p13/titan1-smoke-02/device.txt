@@ -1,0 +1,4 @@
+Titan 1
+mt6897
+36
+package:/data/app/~~OZPk_8iisMeMW9lMdRWy6w==/kokoro.p13-GjM_ASlq3nu3JLqTCjs3WQ==/base.apk

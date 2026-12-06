@@ -1,0 +1,400 @@
+{
+  "short_cold": {
+    "n": 32,
+    "first_present_ms": {
+      "n": 32,
+      "p50": 1021.0756934999999,
+      "p95": 1073.02204235
+    },
+    "onset_present_ms": {
+      "n": 32,
+      "p50": 1243.3786409999998,
+      "p95": 1295.30394295
+    },
+    "last_present_ms": {
+      "n": 32,
+      "p50": 1672.9943210000001,
+      "p95": 1728.7979911
+    },
+    "first_pcm_ms": {
+      "n": 32,
+      "p50": 857.358461,
+      "p95": 895.46923065
+    },
+    "last_write_ms": {
+      "n": 32,
+      "p50": 1409.6601925,
+      "p95": 1462.02670395
+    },
+    "head_eos_observed_ms": {
+      "n": 32,
+      "p50": 1584.134423,
+      "p95": 1637.03490765
+    },
+    "binding_ms": {
+      "n": 32,
+      "p50": 5.2021535,
+      "p95": 6.9104038999999995
+    },
+    "java_entry_ms": {
+      "n": 32,
+      "p50": 6.355885000000001,
+      "p95": 8.021157749999999
+    },
+    "app_peak_rss_kib": {
+      "n": 32,
+      "p50": 207318.0,
+      "p95": 207768.8
+    },
+    "app_pss_kib": {
+      "n": 32,
+      "p50": 43538.0,
+      "p95": 43611.15
+    },
+    "underruns_during_content": {
+      "n": 32,
+      "p50": 0.0,
+      "p95": 0.0
+    },
+    "underruns_after_final_write": {
+      "n": 32,
+      "p50": 1.0,
+      "p95": 1.0
+    },
+    "timestamp_valid_n": 32,
+    "nonmuted_speaker_n": 0,
+    "route_types": [
+      2
+    ],
+    "route_change_n": 0,
+    "volume": [
+      0
+    ],
+    "content_underrun_trials": 0,
+    "content_underruns": 0,
+    "drain_only_underruns": 32,
+    "max_app_rss_kib": 208232,
+    "max_worker_rss_kib": 454228,
+    "worker_pss_kib": {
+      "n": 32,
+      "p50": 382639.0,
+      "p95": 382801.15
+    },
+    "session_ms": {
+      "n": 32,
+      "p50": 523.4114999999999,
+      "p95": 544.5932
+    },
+    "native_generation_ms": {
+      "n": 32,
+      "p50": 291.695,
+      "p95": 310.8465
+    },
+    "temperature_c": [
+      33.0,
+      35.0
+    ],
+    "frames": [
+      26
+    ],
+    "samples": 15600,
+    "pcm_bit_exact": true
+  },
+  "short_resident": {
+    "n": 32,
+    "first_present_ms": {
+      "n": 32,
+      "p50": 422.963975,
+      "p95": 431.88553055
+    },
+    "onset_present_ms": {
+      "n": 32,
+      "p50": 645.247218,
+      "p95": 654.16820445
+    },
+    "last_present_ms": {
+      "n": 32,
+      "p50": 1074.7489615,
+      "p95": 1089.2527863
+    },
+    "first_pcm_ms": {
+      "n": 32,
+      "p50": 263.068769,
+      "p95": 275.3885537
+    },
+    "last_write_ms": {
+      "n": 32,
+      "p50": 810.2924615,
+      "p95": 820.0736423000001
+    },
+    "head_eos_observed_ms": {
+      "n": 32,
+      "p50": 985.0960385000001,
+      "p95": 997.9648149
+    },
+    "binding_ms": null,
+    "java_entry_ms": {
+      "n": 32,
+      "p50": 0.9144615,
+      "p95": 1.59696585
+    },
+    "app_peak_rss_kib": {
+      "n": 32,
+      "p50": 207318.0,
+      "p95": 207768.8
+    },
+    "app_pss_kib": {
+      "n": 32,
+      "p50": 44119.5,
+      "p95": 44209.85
+    },
+    "underruns_during_content": {
+      "n": 32,
+      "p50": 0.0,
+      "p95": 0.0
+    },
+    "underruns_after_final_write": {
+      "n": 32,
+      "p50": 1.0,
+      "p95": 1.0
+    },
+    "timestamp_valid_n": 32,
+    "nonmuted_speaker_n": 0,
+    "route_types": [
+      2
+    ],
+    "route_change_n": 0,
+    "volume": [
+      0
+    ],
+    "content_underrun_trials": 0,
+    "content_underruns": 0,
+    "drain_only_underruns": 32,
+    "max_app_rss_kib": 208232,
+    "max_worker_rss_kib": 454228,
+    "worker_pss_kib": {
+      "n": 32,
+      "p50": 383250.5,
+      "p95": 383456.0
+    },
+    "session_ms": {
+      "n": 32,
+      "p50": 0.0,
+      "p95": 0.0
+    },
+    "native_generation_ms": {
+      "n": 32,
+      "p50": 235.0935,
+      "p95": 239.53355
+    },
+    "temperature_c": [
+      33.0,
+      35.0
+    ],
+    "frames": [
+      26
+    ],
+    "samples": 15600,
+    "pcm_bit_exact": true
+  },
+  "long_cold": {
+    "n": 32,
+    "first_present_ms": {
+      "n": 32,
+      "p50": 1803.572449,
+      "p95": 1834.2415377500001
+    },
+    "onset_present_ms": {
+      "n": 32,
+      "p50": 2097.619885,
+      "p95": 2128.28444655
+    },
+    "last_present_ms": {
+      "n": 32,
+      "p50": 8156.0265005,
+      "p95": 8186.78914525
+    },
+    "first_pcm_ms": {
+      "n": 32,
+      "p50": 1646.6178850000001,
+      "p95": 1674.38581165
+    },
+    "last_write_ms": {
+      "n": 32,
+      "p50": 7866.930039,
+      "p95": 7897.85270405
+    },
+    "head_eos_observed_ms": {
+      "n": 32,
+      "p50": 8043.8315395,
+      "p95": 8073.3591853
+    },
+    "binding_ms": {
+      "n": 32,
+      "p50": 5.0892305,
+      "p95": 6.5593656
+    },
+    "java_entry_ms": {
+      "n": 32,
+      "p50": 6.154192,
+      "p95": 7.6406424
+    },
+    "app_peak_rss_kib": {
+      "n": 32,
+      "p50": 207326.0,
+      "p95": 207847.4
+    },
+    "app_pss_kib": {
+      "n": 32,
+      "p50": 46375.0,
+      "p95": 46480.95
+    },
+    "underruns_during_content": {
+      "n": 32,
+      "p50": 0.0,
+      "p95": 0.0
+    },
+    "underruns_after_final_write": {
+      "n": 32,
+      "p50": 1.0,
+      "p95": 1.0
+    },
+    "timestamp_valid_n": 32,
+    "nonmuted_speaker_n": 0,
+    "route_types": [
+      2
+    ],
+    "route_change_n": 0,
+    "volume": [
+      0
+    ],
+    "content_underrun_trials": 0,
+    "content_underruns": 0,
+    "drain_only_underruns": 32,
+    "max_app_rss_kib": 207904,
+    "max_worker_rss_kib": 466020,
+    "worker_pss_kib": {
+      "n": 32,
+      "p50": 395170.0,
+      "p95": 395403.25
+    },
+    "session_ms": {
+      "n": 32,
+      "p50": 527.5905,
+      "p95": 550.3893
+    },
+    "native_generation_ms": {
+      "n": 32,
+      "p50": 2020.2095,
+      "p95": 2046.0588
+    },
+    "temperature_c": [
+      33.0,
+      35.0
+    ],
+    "frames": [
+      127,
+      127
+    ],
+    "samples": 152400,
+    "pcm_bit_exact": true
+  },
+  "long_resident": {
+    "n": 32,
+    "first_present_ms": {
+      "n": 32,
+      "p50": 1201.6077955,
+      "p95": 1221.4139001
+    },
+    "onset_present_ms": {
+      "n": 32,
+      "p50": 1495.665551,
+      "p95": 1515.4672864000001
+    },
+    "last_present_ms": {
+      "n": 32,
+      "p50": 7554.151615000001,
+      "p95": 7573.882610500001
+    },
+    "first_pcm_ms": {
+      "n": 32,
+      "p50": 1039.4695004999999,
+      "p95": 1056.7697425000001
+    },
+    "last_write_ms": {
+      "n": 32,
+      "p50": 7265.078731,
+      "p95": 7285.05995835
+    },
+    "head_eos_observed_ms": {
+      "n": 32,
+      "p50": 7437.721692499999,
+      "p95": 7459.0945816
+    },
+    "binding_ms": null,
+    "java_entry_ms": {
+      "n": 32,
+      "p50": 0.818923,
+      "p95": 1.5969384
+    },
+    "app_peak_rss_kib": {
+      "n": 32,
+      "p50": 207326.0,
+      "p95": 207847.4
+    },
+    "app_pss_kib": {
+      "n": 32,
+      "p50": 49708.5,
+      "p95": 49907.45
+    },
+    "underruns_during_content": {
+      "n": 32,
+      "p50": 0.0,
+      "p95": 0.0
+    },
+    "underruns_after_final_write": {
+      "n": 32,
+      "p50": 1.0,
+      "p95": 1.0
+    },
+    "timestamp_valid_n": 32,
+    "nonmuted_speaker_n": 0,
+    "route_types": [
+      2
+    ],
+    "route_change_n": 0,
+    "volume": [
+      0
+    ],
+    "content_underrun_trials": 0,
+    "content_underruns": 0,
+    "drain_only_underruns": 32,
+    "max_app_rss_kib": 207904,
+    "max_worker_rss_kib": 466020,
+    "worker_pss_kib": {
+      "n": 32,
+      "p50": 395206.0,
+      "p95": 395447.65
+    },
+    "session_ms": {
+      "n": 32,
+      "p50": 0.0,
+      "p95": 0.0
+    },
+    "native_generation_ms": {
+      "n": 32,
+      "p50": 1945.0065,
+      "p95": 1958.19345
+    },
+    "temperature_c": [
+      33.0,
+      35.0
+    ],
+    "frames": [
+      127,
+      127
+    ],
+    "samples": 152400,
+    "pcm_bit_exact": true
+  }
+}

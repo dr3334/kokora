@@ -1,0 +1,14 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="kokoro.p13"
+    android:versionCode="1"
+    android:versionName="p13-experiment">
+    <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="36" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <application android:label="Kokoro P13 laboratory" android:debuggable="true"
+        android:allowBackup="false" android:extractNativeLibs="true"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <activity android:name=".BenchActivity" android:exported="false" />
+        <service android:name=".TtsService" android:exported="false" />
+    </application>
+    <instrumentation android:name=".Bench" android:targetPackage="kokoro.p13" />
+</manifest>
