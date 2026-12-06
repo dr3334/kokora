@@ -1,0 +1,8 @@
+{
+  "case": "demo-0220",
+  "label": "smoke",
+  "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && DEMO_APK='/data/app/~~6EnQhbEFnAPN5GAv1kfnIg==/com.example.qwenasrdemo-CDOEKrLdmkJtTb6qhxcNjA==/base.apk' taskset 80 /data/local/tmp/zipformer-phone-compare.oD8W9djV/recognize /data/local/tmp/mnn_models/sherpa-mnn-streaming-zipformer-bilingual-zh-en-2023-02-20/encoder-epoch-99-avg-1.int8.mnn /data/local/tmp/mnn_models/sherpa-mnn-streaming-zipformer-bilingual-zh-en-2023-02-20/decoder-epoch-99-avg-1.int8.mnn /data/local/tmp/mnn_models/sherpa-mnn-streaming-zipformer-bilingual-zh-en-2023-02-20/joiner-epoch-99-avg-1.int8.mnn /data/local/tmp/mnn_models/sherpa-mnn-streaming-zipformer-bilingual-zh-en-2023-02-20/tokens.txt smoke.list 1 0",
+  "exit_code": 0,
+  "battery_before_c": 28.0,
+  "battery_after_c": 28.0
+}

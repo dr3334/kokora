@@ -1,0 +1,4 @@
+ZIP_TRACE {"stage":"encoder","calls":1597,"ms":21832.538284}
+ZIP_TRACE {"stage":"decoder","calls":2555,"ms":855.100498}
+ZIP_TRACE {"stage":"joiner","calls":12776,"ms":5453.825981}
+ZIP_TRACE {"archive":"float-core.dla","calls":1597,"bytes_in":1763739576,"bytes_out":1769424896,"dla_load_ms":68.372615,"ms":20503.349059}

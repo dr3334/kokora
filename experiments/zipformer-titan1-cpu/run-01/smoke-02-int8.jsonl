@@ -1,0 +1,3 @@
+{"kind":"load","ms":1175.125308,"threads":1,"provider":"cpu","mode":"fast","version":"2.0.3"}
+{"kind":"wav","round":0,"wav":"wav/official-mixed.wav","samples":160850,"ms":392.886077,"decode_ms":382.701615,"steps":32,"text":"昨天是 MONDAY TODAY IS THEY AFTER TOMORROW是星期三"}
+{"kind":"memory","peak_rss_kib":167768,"end_pss_kib":119513}

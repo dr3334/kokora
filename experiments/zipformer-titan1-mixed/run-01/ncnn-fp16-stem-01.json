@@ -1,0 +1,8 @@
+{
+  "case": "ncnn-fp16-stem",
+  "block": 1,
+  "cmd": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=/data/local/tmp/zipformer-ncnn-fp16-stem.y0cbEVPg/lib taskset 80 /data/local/tmp/zipformer-ncnn-fp16-stem.y0cbEVPg/recognize /data/local/tmp/zipformer-ncnn-fp16-stem.y0cbEVPg/model mixed-precision/trial.list 1 1 2",
+  "battery_before_c": 28.0,
+  "battery_after_c": 29.0,
+  "exit_code": 0
+}

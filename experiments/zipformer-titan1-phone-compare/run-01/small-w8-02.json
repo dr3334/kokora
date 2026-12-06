@@ -1,0 +1,8 @@
+{
+  "case": "small-w8",
+  "label": "02",
+  "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && DEMO_APK='/data/app/~~6EnQhbEFnAPN5GAv1kfnIg==/com.example.qwenasrdemo-CDOEKrLdmkJtTb6qhxcNjA==/base.apk' taskset 80 /data/local/tmp/zipformer-phone-compare.yq9ikC6S/recognize /data/local/tmp/zipformer-phone-compare.yq9ikC6S/model/small-w8/encoder.mnn /data/local/tmp/zipformer-phone-compare.yq9ikC6S/model/small-w8/decoder.mnn /data/local/tmp/zipformer-phone-compare.yq9ikC6S/model/small-w8/joiner.mnn /data/local/tmp/zipformer-phone-compare.yq9ikC6S/model/small-w8/tokens.txt fast.list 1 2",
+  "exit_code": 0,
+  "battery_before_c": 29.0,
+  "battery_after_c": 28.0
+}

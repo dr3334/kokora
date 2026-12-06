@@ -1,0 +1,140 @@
+{
+  "npu": {
+    "wav_ms": {
+      "n": 144,
+      "mean": 444.6753792777778,
+      "p50": 340.9826155,
+      "p95": 1003.6324654499997
+    },
+    "load_ms_mean": 106.33753899999999,
+    "peak_rss_kib": 156892,
+    "end_pss_kib": [
+      87466,
+      87643
+    ],
+    "phases_per_chunk_ms_incl_warmup": {
+      "encoder": 10.153428967752035,
+      "decoder": 0.3386399558547276,
+      "joiner": 8.233543355040702
+    },
+    "calls_per_chunk_incl_warmup": {
+      "encoder": 1.0,
+      "decoder": 1.6061365059486536,
+      "joiner": 8.0
+    },
+    "npu_calls_per_chunk_incl_warmup": 1.0,
+    "npu_run_ms_per_chunk_incl_warmup": 9.024017215716968,
+    "npu_bytes_in_per_chunk": 552204.0,
+    "npu_bytes_out_per_chunk": 553984.0,
+    "rtf": 0.06433787838568662,
+    "quality": {
+      "aishell1-test": {
+        "errors": 6,
+        "reference_units": 168,
+        "pct": 3.5714285714285716
+      },
+      "librispeech-test-clean": {
+        "errors": 30,
+        "reference_units": 208,
+        "pct": 14.423076923076923
+      },
+      "librispeech-test-other": {
+        "errors": 78,
+        "reference_units": 309,
+        "pct": 25.24271844660194
+      }
+    }
+  },
+  "fp32": {
+    "wav_ms": {
+      "n": 144,
+      "mean": 481.43463674305553,
+      "p50": 368.1,
+      "p95": 1166.2813578999992
+    },
+    "load_ms_mean": 1121.2137309999998,
+    "peak_rss_kib": 235904,
+    "end_pss_kib": [
+      185077,
+      185072
+    ],
+    "phases_per_chunk_ms_incl_warmup": {
+      "encoder": 16.56355597683156,
+      "decoder": 0.19734953412648715,
+      "joiner": 4.276790053224796
+    },
+    "calls_per_chunk_incl_warmup": {
+      "encoder": 1.0,
+      "decoder": 1.6061365059486536,
+      "joiner": 8.0
+    },
+    "npu_calls_per_chunk_incl_warmup": 0.0,
+    "npu_run_ms_per_chunk_incl_warmup": 0.0,
+    "npu_bytes_in_per_chunk": 0.0,
+    "npu_bytes_out_per_chunk": 0.0,
+    "rtf": 0.06965639329917325,
+    "quality": {
+      "aishell1-test": {
+        "errors": 6,
+        "reference_units": 168,
+        "pct": 3.5714285714285716
+      },
+      "librispeech-test-clean": {
+        "errors": 30,
+        "reference_units": 208,
+        "pct": 14.423076923076923
+      },
+      "librispeech-test-other": {
+        "errors": 78,
+        "reference_units": 309,
+        "pct": 25.24271844660194
+      }
+    }
+  },
+  "int8": {
+    "wav_ms": {
+      "n": 144,
+      "mean": 289.06462771527777,
+      "p50": 219.134038,
+      "p95": 699.0673728499995
+    },
+    "load_ms_mean": 1182.1990385,
+    "peak_rss_kib": 182788,
+    "end_pss_kib": [
+      134533,
+      134786
+    ],
+    "phases_per_chunk_ms_incl_warmup": {
+      "encoder": 11.120782103944897,
+      "decoder": 0.16488500688791483,
+      "joiner": 1.021036565122104
+    },
+    "calls_per_chunk_incl_warmup": {
+      "encoder": 1.0,
+      "decoder": 1.5892298058860364,
+      "joiner": 8.0
+    },
+    "npu_calls_per_chunk_incl_warmup": 0.0,
+    "npu_run_ms_per_chunk_incl_warmup": 0.0,
+    "npu_bytes_in_per_chunk": 0.0,
+    "npu_bytes_out_per_chunk": 0.0,
+    "rtf": 0.04182332939987606,
+    "quality": {
+      "aishell1-test": {
+        "errors": 8,
+        "reference_units": 168,
+        "pct": 4.761904761904762
+      },
+      "librispeech-test-clean": {
+        "errors": 32,
+        "reference_units": 208,
+        "pct": 15.384615384615385
+      },
+      "librispeech-test-other": {
+        "errors": 87,
+        "reference_units": 309,
+        "pct": 28.155339805825243
+      }
+    }
+  }
+}

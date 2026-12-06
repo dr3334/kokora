@@ -1,0 +1,1 @@
+cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=/data/local/tmp/zipformer-ncnn-fp16-conv130.MePywj5w/lib ZIPFORMER_FP16_AUDIT=1 taskset 80 /data/local/tmp/zipformer-ncnn-fp16-conv130.MePywj5w/recognize /data/local/tmp/zipformer-ncnn-fp16-conv130.MePywj5w/model smoke.list 1 1 0

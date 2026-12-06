@@ -1,0 +1,8 @@
+{
+  "candidate": "stem",
+  "backend": "int8",
+  "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=./lib LD_PRELOAD=./npu/lib/libzipneuron.so ZIP_ORT_ENCODER=model/encoder-epoch-99-avg-1.int8.onnx taskset 80 ./zipformer_bench model/encoder-epoch-99-avg-1.int8.onnx model/decoder-epoch-99-avg-1.onnx model/joiner-epoch-99-avg-1.int8.onnx model/tokens.txt 1 fast.list 2 2 fast",
+  "exit": 0,
+  "battery_before_c": 27.0,
+  "battery_after_c": 27.0
+}

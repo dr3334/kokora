@@ -1,0 +1,3 @@
+{"kind":"load","ms":798.248308,"threads":1,"provider":"cpu","mode":"fast","version":"qwen-asr-demo-sherpa-mnn"}
+{"kind":"wav","round":0,"wav":"wav/official-mixed.wav","samples":160850,"steps":32,"ms":699.897461,"text":"昨天是 MONDAY TODAY IS THEY AFTER TOMORROW是星期三"}
+{"kind":"memory","peak_rss_kib":490888,"end_pss_kib":230506}

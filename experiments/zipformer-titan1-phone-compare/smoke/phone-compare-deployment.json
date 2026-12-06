@@ -1,0 +1,20 @@
+{
+  "backend": "phone-compare",
+  "staging_dir": "/data/local/tmp/zipformer-phone-compare.oD8W9djV",
+  "free_before_bytes": 5687152640,
+  "package_total_bytes": 187170879,
+  "files": {
+    "lib/bench.jar": 5431,
+    "lib/libMNN.so": 7874456,
+    "lib/libsherpa-mnn-jni.so": 3755168,
+    "model/small-fp32/decoder.mnn": 13921784,
+    "model/small-fp32/encoder.mnn": 88789996,
+    "model/small-fp32/joiner.mnn": 12835868,
+    "model/small-fp32/tokens.txt": 56317,
+    "model/small-w8/decoder.mnn": 13921784,
+    "model/small-w8/encoder.mnn": 33117664,
+    "model/small-w8/joiner.mnn": 12835868,
+    "model/small-w8/tokens.txt": 56317,
+    "recognize": 226
+  }
+}

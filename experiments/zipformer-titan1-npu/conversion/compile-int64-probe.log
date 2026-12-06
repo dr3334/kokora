@@ -1,0 +1,11 @@
+wsl: 检测到 localhost 代理配置，但未镜像到 WSL。NAT 模式下的 WSL 不支持 localhost 代理。
+OP[0]: ADD
+ ├ MDLA: Cannot support Int64 input
+ ├ MDLA: Cannot support Int64 input
+ ├ MDLA: Cannot support Int64 output
+ ├ EDPA: unsupported operation
+OP[1]: CAST
+ ├ MDLA: Cannot support Int64 input
+ ├ EDPA: CheckConversion(srcType, dstType) Unsupported data type conversion: Int64 -> Float16.
+ERROR: Cannot find an execution plan because of unsupported operations
+ERROR: Fail to compile /mnt/d/kokora/experiments/zipformer-titan1-npu/conversion/int64-len-probe.tflite

@@ -1,0 +1,12 @@
+wsl: 检测到 localhost 代理配置，但未镜像到 WSL。NAT 模式下的 WSL 不支持 localhost 代理。
+The device supports: i8sdot:0, fp16:0, i8mm: 0, sve2: 0, sme2: 0, perfCores: 0
+The device supports: i8sdot:0, fp16:0, i8mm: 0, sve2: 0, sme2: 0, perfCores: 0
+Start to Convert Other Model Format To MNN Model..., target version: 3.6
+[08:30:09] :60: ONNX Model ir version: 7
+[08:30:09] :61: ONNX Model opset version: 13
+[08:30:09] :163: Check it out ==> /decoder/Clip_output_0 has empty input, the index is 2
+Set y batch = 1
+Start to Optimize the MNN Net...
+inputTensors : [ y, ]
+outputTensors: [ decoder_out, ]
+Converted Success!

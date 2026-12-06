@@ -1,0 +1,14 @@
+Both candidates link the same pinned ncnn static ARM82 kernel object.
+recognize.unstripped
+000000000010bc5c t ncnn::cpu_support_arm_asimdhp()
+00000000001a90a0 t ncnn::Convolution_arm::forward_fp16sa(ncnn::Mat const&, ncnn::Mat&, ncnn::Option const&) const
+recognize-conv130.unstripped
+000000000010bb1c t ncnn::cpu_support_arm_asimdhp()
+00000000001a8f60 t ncnn::Convolution_arm::forward_fp16sa(ncnn::Mat const&, ncnn::Mat&, ncnn::Option const&) const
+Sample half-precision fused multiply-add operations in convolution_arm_asimdhp.cpp.o:
+    1000: 4e420c61     	fmla	v1.8h, v3.8h, v2.8h
+    1004: 4e420c80     	fmla	v0.8h, v4.8h, v2.8h
+    1034: 4e420c61     	fmla	v1.8h, v3.8h, v2.8h
+    1038: 4e420c80     	fmla	v0.8h, v4.8h, v2.8h
+    10c0: 4e420c61     	fmla	v1.8h, v3.8h, v2.8h
+    10c4: 4e420c80     	fmla	v0.8h, v4.8h, v2.8h

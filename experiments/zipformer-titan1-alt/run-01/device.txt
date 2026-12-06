@@ -1,0 +1,5 @@
+Titan 1
+mt6897
+36
+arm64-v8a
+Cpus_allowed_list:	7

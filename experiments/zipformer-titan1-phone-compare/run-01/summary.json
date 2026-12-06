@@ -1,0 +1,170 @@
+{
+  "wav_count": 36,
+  "audio_s": 248.8163125,
+  "cases": {
+    "demo-0220": {
+      "model_bytes": 295336874,
+      "blocks": [
+        {
+          "case": "demo-0220",
+          "label": "01",
+          "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && DEMO_APK='/data/app/~~6EnQhbEFnAPN5GAv1kfnIg==/com.example.qwenasrdemo-CDOEKrLdmkJtTb6qhxcNjA==/base.apk' taskset 80 /data/local/tmp/zipformer-phone-compare.yq9ikC6S/recognize /data/local/tmp/mnn_models/sherpa-mnn-streaming-zipformer-bilingual-zh-en-2023-02-20/encoder-epoch-99-avg-1.int8.mnn /data/local/tmp/mnn_models/sherpa-mnn-streaming-zipformer-bilingual-zh-en-2023-02-20/decoder-epoch-99-avg-1.int8.mnn /data/local/tmp/mnn_models/sherpa-mnn-streaming-zipformer-bilingual-zh-en-2023-02-20/joiner-epoch-99-avg-1.int8.mnn /data/local/tmp/mnn_models/sherpa-mnn-streaming-zipformer-bilingual-zh-en-2023-02-20/tokens.txt fast.list 1 2",
+          "exit_code": 0,
+          "battery_before_c": 28.0,
+          "battery_after_c": 28.0,
+          "rtf": 0.13943103757314945,
+          "load_ms": 1874.353231,
+          "peak_rss_kib": 1043060,
+          "end_pss_kib": 435886
+        },
+        {
+          "case": "demo-0220",
+          "label": "02",
+          "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && DEMO_APK='/data/app/~~6EnQhbEFnAPN5GAv1kfnIg==/com.example.qwenasrdemo-CDOEKrLdmkJtTb6qhxcNjA==/base.apk' taskset 80 /data/local/tmp/zipformer-phone-compare.yq9ikC6S/recognize /data/local/tmp/mnn_models/sherpa-mnn-streaming-zipformer-bilingual-zh-en-2023-02-20/encoder-epoch-99-avg-1.int8.mnn /data/local/tmp/mnn_models/sherpa-mnn-streaming-zipformer-bilingual-zh-en-2023-02-20/decoder-epoch-99-avg-1.int8.mnn /data/local/tmp/mnn_models/sherpa-mnn-streaming-zipformer-bilingual-zh-en-2023-02-20/joiner-epoch-99-avg-1.int8.mnn /data/local/tmp/mnn_models/sherpa-mnn-streaming-zipformer-bilingual-zh-en-2023-02-20/tokens.txt fast.list 1 2",
+          "exit_code": 0,
+          "battery_before_c": 29.0,
+          "battery_after_c": 29.0,
+          "rtf": 0.14787504244119848,
+          "load_ms": 2002.92123,
+          "peak_rss_kib": 1042744,
+          "end_pss_kib": 435893
+        }
+      ],
+      "quality": {
+        "librispeech-test-clean": {
+          "edits": 24,
+          "reference_units": 208,
+          "rate_pct": 11.538461538461538
+        },
+        "librispeech-test-other": {
+          "edits": 59,
+          "reference_units": 309,
+          "rate_pct": 19.093851132686083
+        },
+        "aishell1-test": {
+          "edits": 14,
+          "reference_units": 168,
+          "rate_pct": 8.333333333333334
+        }
+      },
+      "rtf": 0.14365304000717397,
+      "latency_ms": {
+        "n": 72,
+        "mean": 992.8672137222222,
+        "p50": 754.450654,
+        "p95": 2288.7576462000006
+      },
+      "peak_rss_kib": 1043060
+    },
+    "small-fp32": {
+      "model_bytes": 115603965,
+      "blocks": [
+        {
+          "case": "small-fp32",
+          "label": "01",
+          "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && DEMO_APK='/data/app/~~6EnQhbEFnAPN5GAv1kfnIg==/com.example.qwenasrdemo-CDOEKrLdmkJtTb6qhxcNjA==/base.apk' taskset 80 /data/local/tmp/zipformer-phone-compare.yq9ikC6S/recognize /data/local/tmp/zipformer-phone-compare.yq9ikC6S/model/small-fp32/encoder.mnn /data/local/tmp/zipformer-phone-compare.yq9ikC6S/model/small-fp32/decoder.mnn /data/local/tmp/zipformer-phone-compare.yq9ikC6S/model/small-fp32/joiner.mnn /data/local/tmp/zipformer-phone-compare.yq9ikC6S/model/small-fp32/tokens.txt fast.list 1 2",
+          "exit_code": 0,
+          "battery_before_c": 28.0,
+          "battery_after_c": 29.0,
+          "rtf": 0.06947439372971176,
+          "load_ms": 845.742461,
+          "peak_rss_kib": 508656,
+          "end_pss_kib": 251701
+        },
+        {
+          "case": "small-fp32",
+          "label": "02",
+          "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && DEMO_APK='/data/app/~~6EnQhbEFnAPN5GAv1kfnIg==/com.example.qwenasrdemo-CDOEKrLdmkJtTb6qhxcNjA==/base.apk' taskset 80 /data/local/tmp/zipformer-phone-compare.yq9ikC6S/recognize /data/local/tmp/zipformer-phone-compare.yq9ikC6S/model/small-fp32/encoder.mnn /data/local/tmp/zipformer-phone-compare.yq9ikC6S/model/small-fp32/decoder.mnn /data/local/tmp/zipformer-phone-compare.yq9ikC6S/model/small-fp32/joiner.mnn /data/local/tmp/zipformer-phone-compare.yq9ikC6S/model/small-fp32/tokens.txt fast.list 1 2",
+          "exit_code": 0,
+          "battery_before_c": 28.0,
+          "battery_after_c": 29.0,
+          "rtf": 0.07021550548459318,
+          "load_ms": 861.120923,
+          "peak_rss_kib": 508316,
+          "end_pss_kib": 251404
+        }
+      ],
+      "quality": {
+        "librispeech-test-clean": {
+          "edits": 30,
+          "reference_units": 208,
+          "rate_pct": 14.423076923076923
+        },
+        "librispeech-test-other": {
+          "edits": 78,
+          "reference_units": 309,
+          "rate_pct": 25.24271844660194
+        },
+        "aishell1-test": {
+          "edits": 6,
+          "reference_units": 168,
+          "rate_pct": 3.5714285714285716
+        }
+      },
+      "rtf": 0.06984494960715246,
+      "latency_ms": {
+        "n": 72,
+        "mean": 482.7378557777778,
+        "p50": 366.84584600000005,
+        "p95": 1105.5593848500005
+      },
+      "peak_rss_kib": 508656
+    },
+    "small-w8": {
+      "model_bytes": 59931633,
+      "blocks": [
+        {
+          "case": "small-w8",
+          "label": "01",
+          "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && DEMO_APK='/data/app/~~6EnQhbEFnAPN5GAv1kfnIg==/com.example.qwenasrdemo-CDOEKrLdmkJtTb6qhxcNjA==/base.apk' taskset 80 /data/local/tmp/zipformer-phone-compare.yq9ikC6S/recognize /data/local/tmp/zipformer-phone-compare.yq9ikC6S/model/small-w8/encoder.mnn /data/local/tmp/zipformer-phone-compare.yq9ikC6S/model/small-w8/decoder.mnn /data/local/tmp/zipformer-phone-compare.yq9ikC6S/model/small-w8/joiner.mnn /data/local/tmp/zipformer-phone-compare.yq9ikC6S/model/small-w8/tokens.txt fast.list 1 2",
+          "exit_code": 0,
+          "battery_before_c": 29.0,
+          "battery_after_c": 29.0,
+          "rtf": 0.05204622770462448,
+          "load_ms": 583.542846,
+          "peak_rss_kib": 346324,
+          "end_pss_kib": 198588
+        },
+        {
+          "case": "small-w8",
+          "label": "02",
+          "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && DEMO_APK='/data/app/~~6EnQhbEFnAPN5GAv1kfnIg==/com.example.qwenasrdemo-CDOEKrLdmkJtTb6qhxcNjA==/base.apk' taskset 80 /data/local/tmp/zipformer-phone-compare.yq9ikC6S/recognize /data/local/tmp/zipformer-phone-compare.yq9ikC6S/model/small-w8/encoder.mnn /data/local/tmp/zipformer-phone-compare.yq9ikC6S/model/small-w8/decoder.mnn /data/local/tmp/zipformer-phone-compare.yq9ikC6S/model/small-w8/joiner.mnn /data/local/tmp/zipformer-phone-compare.yq9ikC6S/model/small-w8/tokens.txt fast.list 1 2",
+          "exit_code": 0,
+          "battery_before_c": 29.0,
+          "battery_after_c": 28.0,
+          "rtf": 0.05233841640909295,
+          "load_ms": 588.176846,
+          "peak_rss_kib": 346768,
+          "end_pss_kib": 198618
+        }
+      ],
+      "quality": {
+        "librispeech-test-clean": {
+          "edits": 29,
+          "reference_units": 208,
+          "rate_pct": 13.942307692307692
+        },
+        "librispeech-test-other": {
+          "edits": 81,
+          "reference_units": 309,
+          "rate_pct": 26.21359223300971
+        },
+        "aishell1-test": {
+          "edits": 6,
+          "reference_units": 168,
+          "rate_pct": 3.5714285714285716
+        }
+      },
+      "rtf": 0.05219232205685871,
+      "latency_ms": {
+        "n": 72,
+        "mean": 360.7305865277778,
+        "p50": 272.3753845,
+        "p95": 828.8220273000004
+      },
+      "peak_rss_kib": 346768
+    }
+  },
+  "demo_vs_small_fp32_normalized_matches": 11,
+  "same_decode_steps_all_cases": 36
+}

@@ -1,0 +1,16 @@
+{
+  "backend": "ncnn",
+  "staging_dir": "/data/local/tmp/zipformer-ncnn.t8lnbB8x",
+  "free_before_bytes": 174645248,
+  "package_total_bytes": 57508288,
+  "files": {
+    "model/decoder_jit_trace-pnnx.ncnn.bin": 6412296,
+    "model/decoder_jit_trace-pnnx.ncnn.param": 439,
+    "model/encoder_jit_trace-pnnx.ncnn.bin": 39222748,
+    "model/encoder_jit_trace-pnnx.ncnn.param": 111810,
+    "model/joiner_jit_trace-pnnx.ncnn.bin": 7219652,
+    "model/joiner_jit_trace-pnnx.ncnn.param": 490,
+    "model/tokens.txt": 56317,
+    "recognize": 4484536
+  }
+}

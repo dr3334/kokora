@@ -1,0 +1,335 @@
+{
+  "blocks": [
+    {
+      "mode": "fast",
+      "block": 1,
+      "precision": "fp32",
+      "temperature_before_c": 28.0,
+      "temperature_after_c": 28.0,
+      "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=./lib taskset 80 ./zipformer_bench model/encoder-epoch-99-avg-1.onnx model/decoder-epoch-99-avg-1.onnx model/joiner-epoch-99-avg-1.onnx model/tokens.txt 1 fast.list 2 2 fast",
+      "file": "fast-01-fp32.jsonl",
+      "load_ms": 1159.529923,
+      "first_after_load_ms": 412.346231,
+      "peak_rss_kib": 236368,
+      "end_pss_kib": 184955,
+      "rtf": 0.0694733980936238
+    },
+    {
+      "mode": "fast",
+      "block": 2,
+      "precision": "int8",
+      "temperature_before_c": 28.0,
+      "temperature_after_c": 28.0,
+      "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=./lib taskset 80 ./zipformer_bench model/encoder-epoch-99-avg-1.int8.onnx model/decoder-epoch-99-avg-1.onnx model/joiner-epoch-99-avg-1.int8.onnx model/tokens.txt 1 fast.list 2 2 fast",
+      "file": "fast-02-int8.jsonl",
+      "load_ms": 1207.946693,
+      "first_after_load_ms": 264.232308,
+      "peak_rss_kib": 183032,
+      "end_pss_kib": 134886,
+      "rtf": 0.04234117348515885
+    },
+    {
+      "mode": "fast",
+      "block": 3,
+      "precision": "int8",
+      "temperature_before_c": 28.0,
+      "temperature_after_c": 28.0,
+      "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=./lib taskset 80 ./zipformer_bench model/encoder-epoch-99-avg-1.int8.onnx model/decoder-epoch-99-avg-1.onnx model/joiner-epoch-99-avg-1.int8.onnx model/tokens.txt 1 fast.list 2 2 fast",
+      "file": "fast-03-int8.jsonl",
+      "load_ms": 1222.447,
+      "first_after_load_ms": 267.024077,
+      "peak_rss_kib": 182528,
+      "end_pss_kib": 134547,
+      "rtf": 0.042561820501620044
+    },
+    {
+      "mode": "fast",
+      "block": 4,
+      "precision": "fp32",
+      "temperature_before_c": 28.0,
+      "temperature_after_c": 28.0,
+      "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=./lib taskset 80 ./zipformer_bench model/encoder-epoch-99-avg-1.onnx model/decoder-epoch-99-avg-1.onnx model/joiner-epoch-99-avg-1.onnx model/tokens.txt 1 fast.list 2 2 fast",
+      "file": "fast-04-fp32.jsonl",
+      "load_ms": 1244.88123,
+      "first_after_load_ms": 458.034154,
+      "peak_rss_kib": 235780,
+      "end_pss_kib": 185078,
+      "rtf": 0.07303436485097817
+    }
+  ],
+  "unique_wavs": 36,
+  "unique_audio_s": 248.8163125,
+  "metrics": {
+    "fp32": {
+      "all": {
+        "wav_ms": {
+          "n": 144,
+          "mean": 492.47577886805556,
+          "p50": 373.959423,
+          "p95": 1169.6273993499992
+        },
+        "decode_ms": {
+          "n": 144,
+          "mean": 484.43930649305554,
+          "p50": 367.8319215,
+          "p95": 1151.5783535999994
+        },
+        "decode_step_weighted_mean_ms": 22.24466203284439,
+        "rtf": 0.07125388147230098,
+        "unique_wavs": 36
+      },
+      "aishell1-test": {
+        "wav_ms": {
+          "n": 48,
+          "mean": 343.24755608333334,
+          "p50": 350.239769,
+          "p95": 473.3843311
+        },
+        "decode_ms": {
+          "n": 48,
+          "mean": 337.42284610416664,
+          "p50": 344.28315299999997,
+          "p95": 465.4899524
+        },
+        "decode_step_weighted_mean_ms": 22.370575432320443,
+        "rtf": 0.07211548667466934,
+        "unique_wavs": 12,
+        "errors": 6,
+        "reference_units": 168,
+        "error_rate_pct": 3.5714285714285716,
+        "error_metric": "CER"
+      },
+      "librispeech-test-clean": {
+        "wav_ms": {
+          "n": 48,
+          "mean": 476.07646797916664,
+          "p50": 340.1800385,
+          "p95": 1225.5966695
+        },
+        "decode_ms": {
+          "n": 48,
+          "mean": 468.3640031666667,
+          "p50": 334.4565,
+          "p95": 1206.6334095
+        },
+        "decode_step_weighted_mean_ms": 22.040658972549018,
+        "rtf": 0.07076135029107573,
+        "unique_wavs": 12,
+        "errors": 30,
+        "reference_units": 208,
+        "error_rate_pct": 14.423076923076923,
+        "error_metric": "WER"
+      },
+      "librispeech-test-other": {
+        "wav_ms": {
+          "n": 48,
+          "mean": 658.1033125416667,
+          "p50": 648.407692,
+          "p95": 1209.9663537000001
+        },
+        "decode_ms": {
+          "n": 48,
+          "mean": 647.5310702083333,
+          "p50": 637.8435784999999,
+          "p95": 1190.8377157
+        },
+        "decode_step_weighted_mean_ms": 22.328657593390805,
+        "rtf": 0.07116874465371964,
+        "unique_wavs": 12,
+        "errors": 78,
+        "reference_units": 309,
+        "error_rate_pct": 25.24271844660194,
+        "error_metric": "WER"
+      },
+      "libri_mean_split_wer_pct": 19.83289768483943
+    },
+    "int8": {
+      "all": {
+        "wav_ms": {
+          "n": 144,
+          "mean": 293.4062483888889,
+          "p50": 223.524923,
+          "p95": 713.5877805499994
+        },
+        "decode_ms": {
+          "n": 144,
+          "mean": 285.43355204166664,
+          "p50": 217.273538,
+          "p95": 694.6295972999994
+        },
+        "decode_step_weighted_mean_ms": 13.106642695790816,
+        "rtf": 0.04245149699338945,
+        "unique_wavs": 36
+      },
+      "aishell1-test": {
+        "wav_ms": {
+          "n": 48,
+          "mean": 202.27466341666667,
+          "p50": 206.18903799999998,
+          "p95": 279.6912461
+        },
+        "decode_ms": {
+          "n": 48,
+          "mean": 196.5918479375,
+          "p50": 200.474461,
+          "p95": 271.8888235
+        },
+        "decode_step_weighted_mean_ms": 13.033713675414365,
+        "rtf": 0.04249742069745836,
+        "unique_wavs": 12,
+        "errors": 8,
+        "reference_units": 168,
+        "error_rate_pct": 4.761904761904762,
+        "error_metric": "CER"
+      },
+      "librispeech-test-clean": {
+        "wav_ms": {
+          "n": 48,
+          "mean": 285.5598141666667,
+          "p50": 202.7483075,
+          "p95": 742.5932001499999
+        },
+        "decode_ms": {
+          "n": 48,
+          "mean": 277.826639625,
+          "p50": 197.092692,
+          "p95": 723.09723675
+        },
+        "decode_step_weighted_mean_ms": 13.074194805882351,
+        "rtf": 0.04244401771226853,
+        "unique_wavs": 12,
+        "errors": 32,
+        "reference_units": 208,
+        "error_rate_pct": 15.384615384615385,
+        "error_metric": "WER"
+      },
+      "librispeech-test-other": {
+        "wav_ms": {
+          "n": 48,
+          "mean": 392.3842675833333,
+          "p50": 382.4686155,
+          "p95": 730.2445189
+        },
+        "decode_ms": {
+          "n": 48,
+          "mean": 381.8821685625,
+          "p50": 372.2505375,
+          "p95": 710.8371988499999
+        },
+        "decode_step_weighted_mean_ms": 13.168350640086206,
+        "rtf": 0.042433300689406574,
+        "unique_wavs": 12,
+        "errors": 87,
+        "reference_units": 309,
+        "error_rate_pct": 28.155339805825243,
+        "error_metric": "WER"
+      },
+      "libri_mean_split_wer_pct": 21.769977595220315
+    }
+  },
+  "paced": {
+    "int8": [
+      {
+        "kind": "wav",
+        "round": 0,
+        "wav": "wav/librispeech-test-clean-1320-122617-0031.wav",
+        "samples": 100560,
+        "ms": 6300.98677,
+        "decode_ms": 544.101541,
+        "steps": 20,
+        "text": "BRAVELY IN GENEROUSLY HAS HE BATTLED IN MY BEHALF AND THIS AND MORE WILL ID ARE IN HIS SERVICE",
+        "eof_to_final_ms": 15.135692,
+        "first_partial_ms": 828.979385
+      },
+      {
+        "kind": "wav",
+        "round": 0,
+        "wav": "wav/librispeech-test-other-7902-96595-0013.wav",
+        "samples": 67440,
+        "ms": 4241.889539,
+        "decode_ms": 358.046157,
+        "steps": 13,
+        "text": "THE MAN SHOULDERED AS IF HE DIDNT HAVE UNDERSTAND THE DRIFT OF WHAT SAID",
+        "eof_to_final_ms": 26.131308,
+        "first_partial_ms": 1129.734154
+      },
+      {
+        "kind": "wav",
+        "round": 0,
+        "wav": "wav/aishell1-test-BAC009S0770W0483.wav",
+        "samples": 65457,
+        "ms": 4108.278385,
+        "decode_ms": 353.921003,
+        "steps": 13,
+        "text": "他的一举感动了四里八乡",
+        "eof_to_final_ms": 14.774154,
+        "first_partial_ms": 1128.617538
+      }
+    ],
+    "fp32": [
+      {
+        "kind": "wav",
+        "round": 0,
+        "wav": "wav/librispeech-test-clean-1320-122617-0031.wav",
+        "samples": 100560,
+        "ms": 6308.020846,
+        "decode_ms": 668.667155,
+        "steps": 20,
+        "text": "BRAVELY AND GENEROUSLY AS HE BATTLED IN MY BEHALF AND THIS AND MORE WILLI DARE IN HIS SERVICE",
+        "eof_to_final_ms": 21.118769,
+        "first_partial_ms": 834.721538
+      },
+      {
+        "kind": "wav",
+        "round": 0,
+        "wav": "wav/librispeech-test-other-7902-96595-0013.wav",
+        "samples": 67440,
+        "ms": 4250.310077,
+        "decode_ms": 445.193847,
+        "steps": 13,
+        "text": "THE MAN SHOOK HIS HEAD AND STARED AS IF HE DIDNT HAVE UNDERSTAND THE DRIFT OF WHAT SAID",
+        "eof_to_final_ms": 33.234077,
+        "first_partial_ms": 1135.092308
+      },
+      {
+        "kind": "wav",
+        "round": 0,
+        "wav": "wav/aishell1-test-BAC009S0770W0483.wav",
+        "samples": 65457,
+        "ms": 4112.590154,
+        "decode_ms": 430.250925,
+        "steps": 13,
+        "text": "他的一举感动了四里八乡",
+        "eof_to_final_ms": 20.911462,
+        "first_partial_ms": 1133.724
+      }
+    ]
+  },
+  "smoke": {
+    "fp32": [
+      {
+        "kind": "wav",
+        "round": 0,
+        "wav": "wav/official-mixed.wav",
+        "samples": 160850,
+        "ms": 645.741538,
+        "decode_ms": 634.950461,
+        "steps": 32,
+        "text": "昨天是 MONDAY TODAY IS THEY AFTER TOMORROW是星期三"
+      }
+    ],
+    "int8": [
+      {
+        "kind": "wav",
+        "round": 0,
+        "wav": "wav/official-mixed.wav",
+        "samples": 160850,
+        "ms": 392.886077,
+        "decode_ms": 382.701615,
+        "steps": 32,
+        "text": "昨天是 MONDAY TODAY IS THEY AFTER TOMORROW是星期三"
+      }
+    ]
+  },
+  "raw_transcripts_differ_on_n_wavs": 17
+}

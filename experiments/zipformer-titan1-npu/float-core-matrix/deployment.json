@@ -1,0 +1,7 @@
+{
+  "archives": {
+    "encoder-neuron.onnx": 16122,
+    "float-core.dla": 40285105
+  },
+  "free_before_bytes": 265244672
+}

@@ -1,0 +1,9 @@
+Titan 1
+mt6897
+36
+arm64-v8a
+HEADWOLF/F8/F8:16/BP2A.250605.031.A3/1766461355:userdebug/release-keys
+3350000
+MemTotal:       11319740 kB
+Filesystem       1K-blocks      Used Available Use% Mounted on
+/dev/block/dm-55 202930144 202377732    552412 100% /mnt/pass_through/0/emulated

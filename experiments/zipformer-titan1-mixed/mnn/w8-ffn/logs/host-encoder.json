@@ -1,0 +1,271 @@
+{
+  "chunks": 32,
+  "first": {
+    "chunk": 0,
+    "encoder_out": {
+      "relative_l2": 0.0023158700205385685,
+      "max_abs": 0.005567073822021484
+    },
+    "all_state_max_relative_l2": 0.006118199322372675
+  },
+  "max_relative_l2": 0.010455556213855743,
+  "all_state_max_relative_l2": 0.010455556213855743,
+  "samples": [
+    {
+      "chunk": 0,
+      "encoder_out": {
+        "relative_l2": 0.0023158700205385685,
+        "max_abs": 0.005567073822021484
+      },
+      "all_state_max_relative_l2": 0.006118199322372675
+    },
+    {
+      "chunk": 1,
+      "encoder_out": {
+        "relative_l2": 0.0015299742808565497,
+        "max_abs": 0.005862712860107422
+      },
+      "all_state_max_relative_l2": 0.006098543759435415
+    },
+    {
+      "chunk": 2,
+      "encoder_out": {
+        "relative_l2": 0.005717199761420488,
+        "max_abs": 0.012325525283813477
+      },
+      "all_state_max_relative_l2": 0.005838719196617603
+    },
+    {
+      "chunk": 3,
+      "encoder_out": {
+        "relative_l2": 0.0061994134448468685,
+        "max_abs": 0.015035293996334076
+      },
+      "all_state_max_relative_l2": 0.006609528791159391
+    },
+    {
+      "chunk": 4,
+      "encoder_out": {
+        "relative_l2": 0.00402373680844903,
+        "max_abs": 0.010005772113800049
+      },
+      "all_state_max_relative_l2": 0.006921540945768356
+    },
+    {
+      "chunk": 5,
+      "encoder_out": {
+        "relative_l2": 0.008357184939086437,
+        "max_abs": 0.018473178148269653
+      },
+      "all_state_max_relative_l2": 0.008357184939086437
+    },
+    {
+      "chunk": 6,
+      "encoder_out": {
+        "relative_l2": 0.006768993567675352,
+        "max_abs": 0.011708617210388184
+      },
+      "all_state_max_relative_l2": 0.0076898010447621346
+    },
+    {
+      "chunk": 7,
+      "encoder_out": {
+        "relative_l2": 0.0067211659625172615,
+        "max_abs": 0.014765560626983643
+      },
+      "all_state_max_relative_l2": 0.006881211884319782
+    },
+    {
+      "chunk": 8,
+      "encoder_out": {
+        "relative_l2": 0.005022781435400248,
+        "max_abs": 0.01009368896484375
+      },
+      "all_state_max_relative_l2": 0.006897034123539925
+    },
+    {
+      "chunk": 9,
+      "encoder_out": {
+        "relative_l2": 0.005156100261956453,
+        "max_abs": 0.012656927108764648
+      },
+      "all_state_max_relative_l2": 0.006606560666114092
+    },
+    {
+      "chunk": 10,
+      "encoder_out": {
+        "relative_l2": 0.005480816587805748,
+        "max_abs": 0.012895643711090088
+      },
+      "all_state_max_relative_l2": 0.006890606600791216
+    },
+    {
+      "chunk": 11,
+      "encoder_out": {
+        "relative_l2": 0.005216346587985754,
+        "max_abs": 0.011647462844848633
+      },
+      "all_state_max_relative_l2": 0.006479887757450342
+    },
+    {
+      "chunk": 12,
+      "encoder_out": {
+        "relative_l2": 0.006432095542550087,
+        "max_abs": 0.013326883316040039
+      },
+      "all_state_max_relative_l2": 0.006432095542550087
+    },
+    {
+      "chunk": 13,
+      "encoder_out": {
+        "relative_l2": 0.00780424615368247,
+        "max_abs": 0.01903712749481201
+      },
+      "all_state_max_relative_l2": 0.00780424615368247
+    },
+    {
+      "chunk": 14,
+      "encoder_out": {
+        "relative_l2": 0.007141315843909979,
+        "max_abs": 0.010627835988998413
+      },
+      "all_state_max_relative_l2": 0.007141315843909979
+    },
+    {
+      "chunk": 15,
+      "encoder_out": {
+        "relative_l2": 0.0052275932393968105,
+        "max_abs": 0.007288247346878052
+      },
+      "all_state_max_relative_l2": 0.006504361052066088
+    },
+    {
+      "chunk": 16,
+      "encoder_out": {
+        "relative_l2": 0.0057561323046684265,
+        "max_abs": 0.010706260800361633
+      },
+      "all_state_max_relative_l2": 0.0063734520226716995
+    },
+    {
+      "chunk": 17,
+      "encoder_out": {
+        "relative_l2": 0.005904398858547211,
+        "max_abs": 0.013226509094238281
+      },
+      "all_state_max_relative_l2": 0.005970372352749109
+    },
+    {
+      "chunk": 18,
+      "encoder_out": {
+        "relative_l2": 0.005879191681742668,
+        "max_abs": 0.008744120597839355
+      },
+      "all_state_max_relative_l2": 0.005931303836405277
+    },
+    {
+      "chunk": 19,
+      "encoder_out": {
+        "relative_l2": 0.008628617972135544,
+        "max_abs": 0.025512592867016792
+      },
+      "all_state_max_relative_l2": 0.008628617972135544
+    },
+    {
+      "chunk": 20,
+      "encoder_out": {
+        "relative_l2": 0.004478053189814091,
+        "max_abs": 0.008987009525299072
+      },
+      "all_state_max_relative_l2": 0.0058822971768677235
+    },
+    {
+      "chunk": 21,
+      "encoder_out": {
+        "relative_l2": 0.006254537031054497,
+        "max_abs": 0.008389681577682495
+      },
+      "all_state_max_relative_l2": 0.006254537031054497
+    },
+    {
+      "chunk": 22,
+      "encoder_out": {
+        "relative_l2": 0.005409139208495617,
+        "max_abs": 0.012014627456665039
+      },
+      "all_state_max_relative_l2": 0.006038290448486805
+    },
+    {
+      "chunk": 23,
+      "encoder_out": {
+        "relative_l2": 0.005028311163187027,
+        "max_abs": 0.008531153202056885
+      },
+      "all_state_max_relative_l2": 0.0060529159381985664
+    },
+    {
+      "chunk": 24,
+      "encoder_out": {
+        "relative_l2": 0.005504390224814415,
+        "max_abs": 0.009804271161556244
+      },
+      "all_state_max_relative_l2": 0.006020615343004465
+    },
+    {
+      "chunk": 25,
+      "encoder_out": {
+        "relative_l2": 0.006119701080024242,
+        "max_abs": 0.01609436422586441
+      },
+      "all_state_max_relative_l2": 0.006119701080024242
+    },
+    {
+      "chunk": 26,
+      "encoder_out": {
+        "relative_l2": 0.005215405952185392,
+        "max_abs": 0.013612031936645508
+      },
+      "all_state_max_relative_l2": 0.005575985182076693
+    },
+    {
+      "chunk": 27,
+      "encoder_out": {
+        "relative_l2": 0.004726076032966375,
+        "max_abs": 0.0076999664306640625
+      },
+      "all_state_max_relative_l2": 0.005646033678203821
+    },
+    {
+      "chunk": 28,
+      "encoder_out": {
+        "relative_l2": 0.005094158463180065,
+        "max_abs": 0.01666247844696045
+      },
+      "all_state_max_relative_l2": 0.00563769182190299
+    },
+    {
+      "chunk": 29,
+      "encoder_out": {
+        "relative_l2": 0.009070178493857384,
+        "max_abs": 0.03169751167297363
+      },
+      "all_state_max_relative_l2": 0.009070178493857384
+    },
+    {
+      "chunk": 30,
+      "encoder_out": {
+        "relative_l2": 0.010455556213855743,
+        "max_abs": 0.055835843086242676
+      },
+      "all_state_max_relative_l2": 0.010455556213855743
+    },
+    {
+      "chunk": 31,
+      "encoder_out": {
+        "relative_l2": 0.004714988172054291,
+        "max_abs": 0.008678913116455078
+      },
+      "all_state_max_relative_l2": 0.006477320566773415
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "backend": "mnn",
+  "index": 0,
+  "smoke": true,
+  "exit_code": 0,
+  "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=/data/local/tmp/zipformer-mnn.luWiUMc3/lib taskset 80 /data/local/tmp/zipformer-mnn.luWiUMc3/recognize /data/local/tmp/zipformer-mnn.luWiUMc3/model smoke.list 1 1 0",
+  "battery_before_c": 28.0,
+  "battery_after_c": 28.0
+}

@@ -1,0 +1,16 @@
+{
+  "backend": "mnn-w8-encoder",
+  "staging_dir": "/data/local/tmp/zipformer-mnn-w8-encoder.N21TxcEB",
+  "free_before_bytes": 168398848,
+  "package_total_bytes": 65102121,
+  "files": {
+    "lib/libc++_shared.so": 1794776,
+    "lib/libMNN.so": 2497216,
+    "lib/libMNN_Express.so": 751896,
+    "model/decoder.mnn": 13921784,
+    "model/encoder.mnn": 33117664,
+    "model/joiner.mnn": 12835868,
+    "model/tokens.txt": 56317,
+    "recognize": 126600
+  }
+}

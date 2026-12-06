@@ -1,0 +1,8 @@
+{
+  "case": "mnn-encoder-fp16",
+  "block": 1,
+  "cmd": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=/data/local/tmp/zipformer-mnn-encoder-fp16.BlnGqPqk/lib taskset 80 /data/local/tmp/zipformer-mnn-encoder-fp16.BlnGqPqk/recognize /data/local/tmp/zipformer-mnn-encoder-fp16.BlnGqPqk/model mixed-precision/trial.list 1 1 2",
+  "battery_before_c": 29.0,
+  "battery_after_c": 30.0,
+  "exit_code": 0
+}

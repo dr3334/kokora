@@ -1,0 +1,1 @@
+encoder_memory=normal precision=high; decoder/joiner memory=normal precision=high

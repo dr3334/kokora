@@ -1,0 +1,14 @@
+OP[692]: MUL
+ ├ MDLA: Dimensions of input1 and input2 are not compatible
+ ├ EDPA: unsupported operation
+OP[1011]: MUL
+ ├ MDLA: Dimensions of input1 and input2 are not compatible
+ ├ EDPA: unsupported operation
+OP[1330]: MUL
+ ├ MDLA: Dimensions of input1 and input2 are not compatible
+ ├ EDPA: unsupported operation
+OP[1652]: MUL
+ ├ MDLA: Dimensions of input1 and input2 are not compatible
+ ├ EDPA: unsupported operation
+ERROR: Cannot find an execution plan because of unsupported operations
+ERROR: Fail to compile /mnt/d/kokora/experiments/zipformer-titan1-npu/conversion/float-core/float-core.tflite

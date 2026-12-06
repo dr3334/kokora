@@ -1,0 +1,9 @@
+{
+  "backend": "ncnn",
+  "index": 2,
+  "smoke": false,
+  "exit_code": 0,
+  "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=/data/local/tmp/zipformer-ncnn.t8lnbB8x/lib taskset 80 /data/local/tmp/zipformer-ncnn.t8lnbB8x/recognize /data/local/tmp/zipformer-ncnn.t8lnbB8x/model fast.list 1 2 2",
+  "battery_before_c": 28.0,
+  "battery_after_c": 28.0
+}

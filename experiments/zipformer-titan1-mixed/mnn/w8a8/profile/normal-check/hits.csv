@@ -1,0 +1,1 @@
+profile,event,pid,tid,thread,cpu,time_ns,period,dso,ip,map_start,map_end,map_pgoff,file_offset,vaddr,report_vaddr,instruction_word,mnemonic,operands

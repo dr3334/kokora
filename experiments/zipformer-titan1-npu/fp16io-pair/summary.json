@@ -1,0 +1,419 @@
+{
+  "unique_wavs": 36,
+  "audio_seconds": 248.8163125,
+  "npu_raw_transcripts_differ_vs_fp32": 0,
+  "results": {
+    "npu": {
+      "wav_ms": {
+        "n": 144,
+        "mean": 444.6753792777778,
+        "p50": 340.9826155,
+        "p95": 1003.6324654499997
+      },
+      "load_ms_mean": 106.33753899999999,
+      "peak_rss_kib": 156892,
+      "end_pss_kib": [
+        87466,
+        87643
+      ],
+      "phases_per_chunk_ms_incl_warmup": {
+        "encoder": 10.153428967752035,
+        "decoder": 0.3386399558547276,
+        "joiner": 8.233543355040702
+      },
+      "calls_per_chunk_incl_warmup": {
+        "encoder": 1.0,
+        "decoder": 1.6061365059486536,
+        "joiner": 8.0
+      },
+      "npu_calls_per_chunk_incl_warmup": 1.0,
+      "npu_run_ms_per_chunk_incl_warmup": 9.024017215716968,
+      "npu_bytes_in_per_chunk": 552204.0,
+      "npu_bytes_out_per_chunk": 553984.0,
+      "rtf": 0.06433787838568662,
+      "quality": {
+        "aishell1-test": {
+          "errors": 6,
+          "reference_units": 168,
+          "pct": 3.5714285714285716
+        },
+        "librispeech-test-clean": {
+          "errors": 30,
+          "reference_units": 208,
+          "pct": 14.423076923076923
+        },
+        "librispeech-test-other": {
+          "errors": 78,
+          "reference_units": 309,
+          "pct": 25.24271844660194
+        }
+      }
+    },
+    "fp32": {
+      "wav_ms": {
+        "n": 144,
+        "mean": 481.43463674305553,
+        "p50": 368.1,
+        "p95": 1166.2813578999992
+      },
+      "load_ms_mean": 1121.2137309999998,
+      "peak_rss_kib": 235904,
+      "end_pss_kib": [
+        185077,
+        185072
+      ],
+      "phases_per_chunk_ms_incl_warmup": {
+        "encoder": 16.56355597683156,
+        "decoder": 0.19734953412648715,
+        "joiner": 4.276790053224796
+      },
+      "calls_per_chunk_incl_warmup": {
+        "encoder": 1.0,
+        "decoder": 1.6061365059486536,
+        "joiner": 8.0
+      },
+      "npu_calls_per_chunk_incl_warmup": 0.0,
+      "npu_run_ms_per_chunk_incl_warmup": 0.0,
+      "npu_bytes_in_per_chunk": 0.0,
+      "npu_bytes_out_per_chunk": 0.0,
+      "rtf": 0.06965639329917325,
+      "quality": {
+        "aishell1-test": {
+          "errors": 6,
+          "reference_units": 168,
+          "pct": 3.5714285714285716
+        },
+        "librispeech-test-clean": {
+          "errors": 30,
+          "reference_units": 208,
+          "pct": 14.423076923076923
+        },
+        "librispeech-test-other": {
+          "errors": 78,
+          "reference_units": 309,
+          "pct": 25.24271844660194
+        }
+      }
+    },
+    "int8": {
+      "wav_ms": {
+        "n": 144,
+        "mean": 289.06462771527777,
+        "p50": 219.134038,
+        "p95": 699.0673728499995
+      },
+      "load_ms_mean": 1182.1990385,
+      "peak_rss_kib": 182788,
+      "end_pss_kib": [
+        134533,
+        134786
+      ],
+      "phases_per_chunk_ms_incl_warmup": {
+        "encoder": 11.120782103944897,
+        "decoder": 0.16488500688791483,
+        "joiner": 1.021036565122104
+      },
+      "calls_per_chunk_incl_warmup": {
+        "encoder": 1.0,
+        "decoder": 1.5892298058860364,
+        "joiner": 8.0
+      },
+      "npu_calls_per_chunk_incl_warmup": 0.0,
+      "npu_run_ms_per_chunk_incl_warmup": 0.0,
+      "npu_bytes_in_per_chunk": 0.0,
+      "npu_bytes_out_per_chunk": 0.0,
+      "rtf": 0.04182332939987606,
+      "quality": {
+        "aishell1-test": {
+          "errors": 8,
+          "reference_units": 168,
+          "pct": 4.761904761904762
+        },
+        "librispeech-test-clean": {
+          "errors": 32,
+          "reference_units": 208,
+          "pct": 15.384615384615385
+        },
+        "librispeech-test-other": {
+          "errors": 87,
+          "reference_units": 309,
+          "pct": 28.155339805825243
+        }
+      }
+    }
+  },
+  "blocks": [
+    {
+      "path": "fp16io-pair\\candidate-01-npu.jsonl",
+      "candidate": "float-core-fp16io",
+      "backend": "npu",
+      "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=./lib LD_PRELOAD=./npu/lib/libzipneuron.so ZIP_ORT_ENCODER=npu/float-core-fp16io/encoder-neuron.onnx ZIP_DLA_DIR=npu/float-core-fp16io taskset 80 ./zipformer_bench npu/float-core-fp16io/encoder-neuron.onnx model/decoder-epoch-99-avg-1.onnx model/joiner-epoch-99-avg-1.onnx model/tokens.txt 1 fast.list 2 2 fast",
+      "exit": 0,
+      "joiner": "fp32",
+      "battery_before_c": 28.0,
+      "battery_after_c": 28.0,
+      "load": {
+        "kind": "load",
+        "ms": 105.021231,
+        "threads": 1,
+        "provider": "cpu",
+        "mode": "fast",
+        "version": "2.0.3"
+      },
+      "memory": {
+        "kind": "memory",
+        "peak_rss_kib": 156336,
+        "end_pss_kib": 87466
+      },
+      "whole_block_rtf": 0.06438362730538418,
+      "stage": {
+        "encoder": {
+          "stage": "encoder",
+          "calls": 1597,
+          "ms": 16199.186063
+        },
+        "decoder": {
+          "stage": "decoder",
+          "calls": 2565,
+          "ms": 548.619331
+        },
+        "joiner": {
+          "stage": "joiner",
+          "calls": 12776,
+          "ms": 13196.011908
+        }
+      },
+      "archives": {
+        "float-core-fp16io.dla": {
+          "archive": "float-core-fp16io.dla",
+          "calls": 1597,
+          "bytes_in": 881869788,
+          "bytes_out": 884712448,
+          "dla_load_ms": 55.654846,
+          "ms": 14389.764609
+        }
+      },
+      "encoder_chunks_including_warmup": 1597
+    },
+    {
+      "path": "fp16io-pair\\candidate-02-npu.jsonl",
+      "candidate": "float-core-fp16io",
+      "backend": "npu",
+      "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=./lib LD_PRELOAD=./npu/lib/libzipneuron.so ZIP_ORT_ENCODER=npu/float-core-fp16io/encoder-neuron.onnx ZIP_DLA_DIR=npu/float-core-fp16io taskset 80 ./zipformer_bench npu/float-core-fp16io/encoder-neuron.onnx model/decoder-epoch-99-avg-1.onnx model/joiner-epoch-99-avg-1.onnx model/tokens.txt 1 fast.list 2 2 fast",
+      "exit": 0,
+      "joiner": "fp32",
+      "battery_before_c": 28.0,
+      "battery_after_c": 28.0,
+      "load": {
+        "kind": "load",
+        "ms": 107.653847,
+        "threads": 1,
+        "provider": "cpu",
+        "mode": "fast",
+        "version": "2.0.3"
+      },
+      "memory": {
+        "kind": "memory",
+        "peak_rss_kib": 156892,
+        "end_pss_kib": 87643
+      },
+      "whole_block_rtf": 0.0642921294659891,
+      "stage": {
+        "encoder": {
+          "stage": "encoder",
+          "calls": 1597,
+          "ms": 16230.86606
+        },
+        "decoder": {
+          "stage": "decoder",
+          "calls": 2565,
+          "ms": 532.996688
+        },
+        "joiner": {
+          "stage": "joiner",
+          "calls": 12776,
+          "ms": 13101.925568
+        }
+      },
+      "archives": {
+        "float-core-fp16io.dla": {
+          "archive": "float-core-fp16io.dla",
+          "calls": 1597,
+          "bytes_in": 881869788,
+          "bytes_out": 884712448,
+          "dla_load_ms": 56.228384,
+          "ms": 14432.946378
+        }
+      },
+      "encoder_chunks_including_warmup": 1597
+    },
+    {
+      "path": "float-core-matrix\\matrix-01-fp32.jsonl",
+      "candidate": "float-core",
+      "backend": "fp32",
+      "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=./lib LD_PRELOAD=./npu/lib/libzipneuron.so ZIP_ORT_ENCODER=model/encoder-epoch-99-avg-1.onnx taskset 80 ./zipformer_bench model/encoder-epoch-99-avg-1.onnx model/decoder-epoch-99-avg-1.onnx model/joiner-epoch-99-avg-1.onnx model/tokens.txt 1 fast.list 2 2 fast",
+      "exit": 0,
+      "battery_before_c": 27.0,
+      "battery_after_c": 28.0,
+      "load": {
+        "kind": "load",
+        "ms": 1102.279769,
+        "threads": 1,
+        "provider": "cpu",
+        "mode": "fast",
+        "version": "2.0.3"
+      },
+      "memory": {
+        "kind": "memory",
+        "peak_rss_kib": 235904,
+        "end_pss_kib": 185077
+      },
+      "whole_block_rtf": 0.06904785030724223,
+      "stage": {
+        "encoder": {
+          "stage": "encoder",
+          "calls": 1597,
+          "ms": 26132.781574
+        },
+        "decoder": {
+          "stage": "decoder",
+          "calls": 2565,
+          "ms": 309.122682
+        },
+        "joiner": {
+          "stage": "joiner",
+          "calls": 12776,
+          "ms": 6865.017212
+        }
+      },
+      "archives": {},
+      "encoder_chunks_including_warmup": 1597
+    },
+    {
+      "path": "float-core-matrix\\matrix-02-int8.jsonl",
+      "candidate": "float-core",
+      "backend": "int8",
+      "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=./lib LD_PRELOAD=./npu/lib/libzipneuron.so ZIP_ORT_ENCODER=model/encoder-epoch-99-avg-1.int8.onnx taskset 80 ./zipformer_bench model/encoder-epoch-99-avg-1.int8.onnx model/decoder-epoch-99-avg-1.onnx model/joiner-epoch-99-avg-1.int8.onnx model/tokens.txt 1 fast.list 2 2 fast",
+      "exit": 0,
+      "battery_before_c": 28.0,
+      "battery_after_c": 28.0,
+      "load": {
+        "kind": "load",
+        "ms": 1221.276539,
+        "threads": 1,
+        "provider": "cpu",
+        "mode": "fast",
+        "version": "2.0.3"
+      },
+      "memory": {
+        "kind": "memory",
+        "peak_rss_kib": 182616,
+        "end_pss_kib": 134533
+      },
+      "whole_block_rtf": 0.042514598935308956,
+      "stage": {
+        "encoder": {
+          "stage": "encoder",
+          "calls": 1597,
+          "ms": 18083.179981
+        },
+        "decoder": {
+          "stage": "decoder",
+          "calls": 2538,
+          "ms": 266.239225
+        },
+        "joiner": {
+          "stage": "joiner",
+          "calls": 12776,
+          "ms": 1639.983274
+        }
+      },
+      "archives": {},
+      "encoder_chunks_including_warmup": 1597
+    },
+    {
+      "path": "float-core-matrix\\matrix-05-int8.jsonl",
+      "candidate": "float-core",
+      "backend": "int8",
+      "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=./lib LD_PRELOAD=./npu/lib/libzipneuron.so ZIP_ORT_ENCODER=model/encoder-epoch-99-avg-1.int8.onnx taskset 80 ./zipformer_bench model/encoder-epoch-99-avg-1.int8.onnx model/decoder-epoch-99-avg-1.onnx model/joiner-epoch-99-avg-1.int8.onnx model/tokens.txt 1 fast.list 2 2 fast",
+      "exit": 0,
+      "battery_before_c": 28.0,
+      "battery_after_c": 28.0,
+      "load": {
+        "kind": "load",
+        "ms": 1143.121538,
+        "threads": 1,
+        "provider": "cpu",
+        "mode": "fast",
+        "version": "2.0.3"
+      },
+      "memory": {
+        "kind": "memory",
+        "peak_rss_kib": 182788,
+        "end_pss_kib": 134786
+      },
+      "whole_block_rtf": 0.041132059864443175,
+      "stage": {
+        "encoder": {
+          "stage": "encoder",
+          "calls": 1597,
+          "ms": 17436.598059
+        },
+        "decoder": {
+          "stage": "decoder",
+          "calls": 2538,
+          "ms": 260.403487
+        },
+        "joiner": {
+          "stage": "joiner",
+          "calls": 12776,
+          "ms": 1621.207515
+        }
+      },
+      "archives": {},
+      "encoder_chunks_including_warmup": 1597
+    },
+    {
+      "path": "float-core-matrix\\matrix-06-fp32.jsonl",
+      "candidate": "float-core",
+      "backend": "fp32",
+      "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=./lib LD_PRELOAD=./npu/lib/libzipneuron.so ZIP_ORT_ENCODER=model/encoder-epoch-99-avg-1.onnx taskset 80 ./zipformer_bench model/encoder-epoch-99-avg-1.onnx model/decoder-epoch-99-avg-1.onnx model/joiner-epoch-99-avg-1.onnx model/tokens.txt 1 fast.list 2 2 fast",
+      "exit": 0,
+      "battery_before_c": 28.0,
+      "battery_after_c": 28.0,
+      "load": {
+        "kind": "load",
+        "ms": 1140.147693,
+        "threads": 1,
+        "provider": "cpu",
+        "mode": "fast",
+        "version": "2.0.3"
+      },
+      "memory": {
+        "kind": "memory",
+        "peak_rss_kib": 235872,
+        "end_pss_kib": 185072
+      },
+      "whole_block_rtf": 0.07026493629110431,
+      "stage": {
+        "encoder": {
+          "stage": "encoder",
+          "calls": 1597,
+          "ms": 26771.216216
+        },
+        "decoder": {
+          "stage": "decoder",
+          "calls": 2565,
+          "ms": 321.21173
+        },
+        "joiner": {
+          "stage": "joiner",
+          "calls": 12776,
+          "ms": 6795.050218
+        }
+      },
+      "archives": {},
+      "encoder_chunks_including_warmup": 1597
+    }
+  ]
+}

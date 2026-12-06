@@ -1,0 +1,3528 @@
+{
+  "version": "3.6.2",
+  "algo": [
+    {
+      "type": "QUANTIZE",
+      "quantParams": {
+        "layer": [
+          {
+            "weight": [
+              {
+                "name": "/encoder_embed/conv/conv.0/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/encoder_embed/conv/conv.0/Conv_output_0",
+            "conv": {
+              "inputChannel": 1,
+              "outputChannel": 8,
+              "kernelSize": [
+                3,
+                3
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/encoder_embed/conv/conv.3/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/encoder_embed/conv/conv.3/Conv_output_0",
+            "conv": {
+              "inputChannel": 8,
+              "outputChannel": 32,
+              "kernelSize": [
+                3,
+                3
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/encoder_embed/conv/conv.6/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/encoder_embed/conv/conv.6/Conv_output_0",
+            "conv": {
+              "inputChannel": 32,
+              "outputChannel": 128,
+              "kernelSize": [
+                3,
+                3
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/encoder_embed/out/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/encoder_embed/out/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 2432,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward1/in_proj/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward1/in_proj/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward1/out_proj/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward1/out_proj/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/proj/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/proj/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/in_proj/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/in_proj/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 496,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/linear_pos/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/linear_pos/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 16,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/Add_9_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/Add_9_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 96,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv1/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv1/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 512,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/depthwise_conv/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/depthwise_conv/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                31
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv2/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv2/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward2/in_proj/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward2/in_proj/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward2/out_proj/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward2/out_proj/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/in_proj2/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/in_proj2/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 96,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/out_proj2/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/out_proj2/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 96,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv1_1/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv1_1/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 512,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/depthwise_conv_1/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/depthwise_conv_1/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                31
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv2_1/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv2_1/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward3/in_proj/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward3/in_proj/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward3/out_proj/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward3/out_proj/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward1/in_proj_1/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward1/in_proj_1/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward1/out_proj_1/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward1/out_proj_1/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/proj_1/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/proj_1/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/in_proj_1/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/in_proj_1/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 496,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/linear_pos_1/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/linear_pos_1/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 16,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/Add_27_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/Add_27_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 96,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv1_2/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv1_2/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 512,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/depthwise_conv_2/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/depthwise_conv_2/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                31
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv2_2/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv2_2/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward2/in_proj_1/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward2/in_proj_1/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward2/out_proj_1/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward2/out_proj_1/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/in_proj2_1/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/in_proj2_1/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 96,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/out_proj2_1/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/out_proj2_1/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 96,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv1_3/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv1_3/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 512,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/depthwise_conv_3/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/depthwise_conv_3/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                31
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv2_3/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv2_3/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward3/in_proj_1/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward3/in_proj_1/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward3/out_proj_1/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward3/out_proj_1/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward1/in_proj_2/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward1/in_proj_2/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward1/out_proj_2/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward1/out_proj_2/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/proj_2/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/proj_2/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/in_proj_2/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/in_proj_2/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 496,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/linear_pos_2/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/linear_pos_2/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 16,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/Add_45_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/Add_45_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 96,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv1_4/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv1_4/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 512,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/depthwise_conv_4/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/depthwise_conv_4/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                31
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv2_4/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv2_4/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward2/in_proj_2/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward2/in_proj_2/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward2/out_proj_2/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward2/out_proj_2/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/in_proj2_2/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/in_proj2_2/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 96,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/out_proj2_2/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/out_proj2_2/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 96,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv1_5/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv1_5/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 512,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/depthwise_conv_5/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/depthwise_conv_5/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                31
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv2_5/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv2_5/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward3/in_proj_2/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward3/in_proj_2/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward3/out_proj_2/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward3/out_proj_2/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward1/in_proj_3/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward1/in_proj_3/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward1/out_proj_3/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward1/out_proj_3/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/proj_3/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/proj_3/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/in_proj_3/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/in_proj_3/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 496,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/linear_pos_3/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/linear_pos_3/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 16,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/Add_63_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/Add_63_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 96,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv1_6/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv1_6/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 512,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/depthwise_conv_6/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/depthwise_conv_6/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                31
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv2_6/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv2_6/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward2/in_proj_3/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward2/in_proj_3/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward2/out_proj_3/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward2/out_proj_3/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/in_proj2_3/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/in_proj2_3/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 96,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/out_proj2_3/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/out_proj2_3/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 96,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv1_7/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv1_7/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 512,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/depthwise_conv_7/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/depthwise_conv_7/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                31
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv2_7/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv2_7/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward3/in_proj_3/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward3/in_proj_3/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward3/out_proj_3/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward3/out_proj_3/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward1/in_proj_4/Add_output_0__matmul_converted",
+                "bits": 8,
+                "asymmetric": true,
+                "blockSize": 64
+              }
+            ],
+            "opName": "/feed_forward1/in_proj_4/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward1/out_proj_4/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward1/out_proj_4/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/proj_4/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/proj_4/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/in_proj_4/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/in_proj_4/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 496,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/linear_pos_4/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/linear_pos_4/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 16,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/Add_81_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/Add_81_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 96,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv1_8/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv1_8/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 512,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/depthwise_conv_8/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/depthwise_conv_8/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                31
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv2_8/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv2_8/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward2/in_proj_4/Add_output_0__matmul_converted",
+                "bits": 8,
+                "asymmetric": true,
+                "blockSize": 64
+              }
+            ],
+            "opName": "/feed_forward2/in_proj_4/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward2/out_proj_4/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward2/out_proj_4/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/in_proj2_4/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/in_proj2_4/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 96,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/out_proj2_4/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/out_proj2_4/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 96,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv1_9/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv1_9/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 512,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/depthwise_conv_9/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/depthwise_conv_9/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                31
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv2_9/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv2_9/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward3/in_proj_4/Add_output_0__matmul_converted",
+                "bits": 8,
+                "asymmetric": true,
+                "blockSize": 64
+              }
+            ],
+            "opName": "/feed_forward3/in_proj_4/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward3/out_proj_4/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward3/out_proj_4/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward1/in_proj_5/Add_output_0__matmul_converted",
+                "bits": 8,
+                "asymmetric": true,
+                "blockSize": 64
+              }
+            ],
+            "opName": "/feed_forward1/in_proj_5/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward1/out_proj_5/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward1/out_proj_5/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/proj_5/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/proj_5/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/in_proj_5/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/in_proj_5/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 496,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/linear_pos_5/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/linear_pos_5/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 16,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/Add_99_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/Add_99_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 96,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv1_10/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv1_10/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 512,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/depthwise_conv_10/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/depthwise_conv_10/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                31
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv2_10/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv2_10/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward2/in_proj_5/Add_output_0__matmul_converted",
+                "bits": 8,
+                "asymmetric": true,
+                "blockSize": 64
+              }
+            ],
+            "opName": "/feed_forward2/in_proj_5/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward2/out_proj_5/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward2/out_proj_5/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/in_proj2_5/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/in_proj2_5/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 96,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/out_proj2_5/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/out_proj2_5/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 96,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv1_11/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv1_11/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 512,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/depthwise_conv_11/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/depthwise_conv_11/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                31
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv2_11/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv2_11/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward3/in_proj_5/Add_output_0__matmul_converted",
+                "bits": 8,
+                "asymmetric": true,
+                "blockSize": 64
+              }
+            ],
+            "opName": "/feed_forward3/in_proj_5/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward3/out_proj_5/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward3/out_proj_5/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward1/in_proj_6/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward1/in_proj_6/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward1/out_proj_6/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward1/out_proj_6/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/proj_6/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/proj_6/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/in_proj_6/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/in_proj_6/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 496,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/linear_pos_6/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/linear_pos_6/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 16,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/Add_117_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/Add_117_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 96,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv1_12/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv1_12/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 512,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/depthwise_conv_12/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/depthwise_conv_12/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                31
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv2_12/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv2_12/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward2/in_proj_6/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward2/in_proj_6/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward2/out_proj_6/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward2/out_proj_6/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/in_proj2_6/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/in_proj2_6/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 96,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/out_proj2_6/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/out_proj2_6/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 96,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv1_13/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv1_13/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 512,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/depthwise_conv_13/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/depthwise_conv_13/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                31
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv2_13/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv2_13/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward3/in_proj_6/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward3/in_proj_6/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward3/out_proj_6/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward3/out_proj_6/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward1/in_proj_7/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward1/in_proj_7/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward1/out_proj_7/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward1/out_proj_7/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/proj_7/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/proj_7/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/in_proj_7/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/in_proj_7/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 496,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/linear_pos_7/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/linear_pos_7/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 16,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/Add_135_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/Add_135_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 96,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv1_14/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv1_14/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 512,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/depthwise_conv_14/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/depthwise_conv_14/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                31
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv2_14/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv2_14/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward2/in_proj_7/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward2/in_proj_7/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward2/out_proj_7/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward2/out_proj_7/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/in_proj2_7/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/in_proj2_7/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 96,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/out_proj2_7/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/out_proj2_7/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 96,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv1_15/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv1_15/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 512,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/depthwise_conv_15/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/depthwise_conv_15/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                31
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv2_15/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv2_15/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward3/in_proj_7/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward3/in_proj_7/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward3/out_proj_7/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward3/out_proj_7/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward1/in_proj_8/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward1/in_proj_8/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward1/out_proj_8/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward1/out_proj_8/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/proj_8/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/proj_8/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/in_proj_8/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/in_proj_8/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 496,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/linear_pos_8/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/linear_pos_8/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 16,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/Add_153_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/Add_153_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 96,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv1_16/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv1_16/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 512,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/depthwise_conv_16/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/depthwise_conv_16/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                31
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv2_16/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv2_16/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward2/in_proj_8/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward2/in_proj_8/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward2/out_proj_8/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward2/out_proj_8/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/in_proj2_8/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/in_proj2_8/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 96,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/out_proj2_8/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/out_proj2_8/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 96,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv1_17/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv1_17/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 512,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/depthwise_conv_17/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/depthwise_conv_17/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                31
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv2_17/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv2_17/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward3/in_proj_8/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward3/in_proj_8/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward3/out_proj_8/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward3/out_proj_8/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward1/in_proj_9/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward1/in_proj_9/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward1/out_proj_9/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward1/out_proj_9/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/proj_9/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/proj_9/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/in_proj_9/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/in_proj_9/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 496,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/linear_pos_9/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/linear_pos_9/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 16,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/Add_171_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/Add_171_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 96,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv1_18/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv1_18/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 512,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/depthwise_conv_18/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/depthwise_conv_18/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                31
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv2_18/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv2_18/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward2/in_proj_9/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward2/in_proj_9/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward2/out_proj_9/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward2/out_proj_9/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/in_proj2_9/MatMul_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/in_proj2_9/MatMul_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 96,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/out_proj2_9/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/out_proj2_9/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 96,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv1_19/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv1_19/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 512,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/depthwise_conv_19/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/depthwise_conv_19/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                31
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/pointwise_conv2_19/Conv_output_0",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/pointwise_conv2_19/Conv_output_0",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward3/in_proj_9/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward3/in_proj_9/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 768,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "/feed_forward3/out_proj_9/Add_output_0__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "/feed_forward3/out_proj_9/Add_output_0__matmul_converted",
+            "conv": {
+              "inputChannel": 768,
+              "outputChannel": 256,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          },
+          {
+            "weight": [
+              {
+                "name": "encoder_out__matmul_converted",
+                "bits": 0,
+                "asymmetric": true,
+                "blockSize": -1
+              }
+            ],
+            "opName": "encoder_out__matmul_converted",
+            "conv": {
+              "inputChannel": 256,
+              "outputChannel": 512,
+              "kernelSize": [
+                1,
+                1
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "forGuide": false
+}

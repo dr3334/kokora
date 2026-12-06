@@ -1,0 +1,54 @@
+wsl: 检测到 localhost 代理配置，但未镜像到 WSL。NAT 模式下的 WSL 不支持 localhost 代理。
+The device supports: i8sdot:0, fp16:0, i8mm: 0, sve2: 0, sme2: 0, perfCores: 0
+The device supports: i8sdot:0, fp16:0, i8mm: 0, sve2: 0, sme2: 0, perfCores: 0
+Start to Convert Other Model Format To MNN Model..., target version: 3.6
+[08:52:33] :60: ONNX Model ir version: 7
+[08:52:33] :61: ONNX Model opset version: 13
+Set x batch = 1
+Start to Optimize the MNN Net...
+weightQuantBlock=64, inputChannel=1: don't use block-quant for the layer: /encoder_embed/conv/conv.0/Conv_output_0.
+weightQuantBlock=64, inputChannel=8: don't use block-quant for the layer: /encoder_embed/conv/conv.3/Conv_output_0.
+weightQuantBlock=64, inputChannel=32: don't use block-quant for the layer: /encoder_embed/conv/conv.6/Conv_output_0.
+weightQuantBlock=64, inputChannel=96: don't use block-quant for the layer: /Add_9_output_0__matmul_converted.
+weightQuantBlock=64, inputChannel=1: don't use block-quant for the layer: /depthwise_conv/Conv_output_0.
+weightQuantBlock=64, inputChannel=96: don't use block-quant for the layer: /out_proj2/Add_output_0__matmul_converted.
+weightQuantBlock=64, inputChannel=1: don't use block-quant for the layer: /depthwise_conv_1/Conv_output_0.
+weightQuantBlock=64, inputChannel=96: don't use block-quant for the layer: /Add_27_output_0__matmul_converted.
+weightQuantBlock=64, inputChannel=1: don't use block-quant for the layer: /depthwise_conv_2/Conv_output_0.
+weightQuantBlock=64, inputChannel=96: don't use block-quant for the layer: /out_proj2_1/Add_output_0__matmul_converted.
+weightQuantBlock=64, inputChannel=1: don't use block-quant for the layer: /depthwise_conv_3/Conv_output_0.
+weightQuantBlock=64, inputChannel=96: don't use block-quant for the layer: /Add_45_output_0__matmul_converted.
+weightQuantBlock=64, inputChannel=1: don't use block-quant for the layer: /depthwise_conv_4/Conv_output_0.
+weightQuantBlock=64, inputChannel=96: don't use block-quant for the layer: /out_proj2_2/Add_output_0__matmul_converted.
+weightQuantBlock=64, inputChannel=1: don't use block-quant for the layer: /depthwise_conv_5/Conv_output_0.
+weightQuantBlock=64, inputChannel=96: don't use block-quant for the layer: /Add_63_output_0__matmul_converted.
+weightQuantBlock=64, inputChannel=1: don't use block-quant for the layer: /depthwise_conv_6/Conv_output_0.
+weightQuantBlock=64, inputChannel=96: don't use block-quant for the layer: /out_proj2_3/Add_output_0__matmul_converted.
+weightQuantBlock=64, inputChannel=1: don't use block-quant for the layer: /depthwise_conv_7/Conv_output_0.
+weightQuantBlock=64, inputChannel=96: don't use block-quant for the layer: /Add_81_output_0__matmul_converted.
+weightQuantBlock=64, inputChannel=1: don't use block-quant for the layer: /depthwise_conv_8/Conv_output_0.
+weightQuantBlock=64, inputChannel=96: don't use block-quant for the layer: /out_proj2_4/Add_output_0__matmul_converted.
+weightQuantBlock=64, inputChannel=1: don't use block-quant for the layer: /depthwise_conv_9/Conv_output_0.
+weightQuantBlock=64, inputChannel=96: don't use block-quant for the layer: /Add_99_output_0__matmul_converted.
+weightQuantBlock=64, inputChannel=1: don't use block-quant for the layer: /depthwise_conv_10/Conv_output_0.
+weightQuantBlock=64, inputChannel=96: don't use block-quant for the layer: /out_proj2_5/Add_output_0__matmul_converted.
+weightQuantBlock=64, inputChannel=1: don't use block-quant for the layer: /depthwise_conv_11/Conv_output_0.
+weightQuantBlock=64, inputChannel=96: don't use block-quant for the layer: /Add_117_output_0__matmul_converted.
+weightQuantBlock=64, inputChannel=1: don't use block-quant for the layer: /depthwise_conv_12/Conv_output_0.
+weightQuantBlock=64, inputChannel=96: don't use block-quant for the layer: /out_proj2_6/Add_output_0__matmul_converted.
+weightQuantBlock=64, inputChannel=1: don't use block-quant for the layer: /depthwise_conv_13/Conv_output_0.
+weightQuantBlock=64, inputChannel=96: don't use block-quant for the layer: /Add_135_output_0__matmul_converted.
+weightQuantBlock=64, inputChannel=1: don't use block-quant for the layer: /depthwise_conv_14/Conv_output_0.
+weightQuantBlock=64, inputChannel=96: don't use block-quant for the layer: /out_proj2_7/Add_output_0__matmul_converted.
+weightQuantBlock=64, inputChannel=1: don't use block-quant for the layer: /depthwise_conv_15/Conv_output_0.
+weightQuantBlock=64, inputChannel=96: don't use block-quant for the layer: /Add_153_output_0__matmul_converted.
+weightQuantBlock=64, inputChannel=1: don't use block-quant for the layer: /depthwise_conv_16/Conv_output_0.
+weightQuantBlock=64, inputChannel=96: don't use block-quant for the layer: /out_proj2_8/Add_output_0__matmul_converted.
+weightQuantBlock=64, inputChannel=1: don't use block-quant for the layer: /depthwise_conv_17/Conv_output_0.
+weightQuantBlock=64, inputChannel=96: don't use block-quant for the layer: /Add_171_output_0__matmul_converted.
+weightQuantBlock=64, inputChannel=1: don't use block-quant for the layer: /depthwise_conv_18/Conv_output_0.
+weightQuantBlock=64, inputChannel=96: don't use block-quant for the layer: /out_proj2_9/Add_output_0__matmul_converted.
+weightQuantBlock=64, inputChannel=1: don't use block-quant for the layer: /depthwise_conv_19/Conv_output_0.
+inputTensors : [ x, cached_len_0, cached_len_1, cached_len_2, cached_len_3, cached_len_4, cached_avg_0, cached_avg_1, cached_avg_2, cached_avg_3, cached_avg_4, cached_key_0, cached_key_1, cached_key_2, cached_key_3, cached_key_4, cached_val_0, cached_val_1, cached_val_2, cached_val_3, cached_val_4, cached_val2_0, cached_val2_1, cached_val2_2, cached_val2_3, cached_val2_4, cached_conv1_0, cached_conv1_1, cached_conv1_2, cached_conv1_3, cached_conv1_4, cached_conv2_0, cached_conv2_1, cached_conv2_2, cached_conv2_3, cached_conv2_4, ]
+outputTensors: [ encoder_out, new_cached_len_0, new_cached_len_1, new_cached_len_2, new_cached_len_3, new_cached_len_4, new_cached_avg_0, new_cached_avg_1, new_cached_avg_2, new_cached_avg_3, new_cached_avg_4, new_cached_key_0, new_cached_key_1, new_cached_key_2, new_cached_key_3, new_cached_key_4, new_cached_val_0, new_cached_val_1, new_cached_val_2, new_cached_val_3, new_cached_val_4, new_cached_val2_0, new_cached_val2_1, new_cached_val2_2, new_cached_val2_3, new_cached_val2_4, new_cached_conv1_0, new_cached_conv1_1, new_cached_conv1_2, new_cached_conv1_3, new_cached_conv1_4, new_cached_conv2_0, new_cached_conv2_1, new_cached_conv2_2, new_cached_conv2_3, new_cached_conv2_4, ]
+Converted Success!

@@ -1,0 +1,1 @@
+cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=/data/local/tmp/zipformer-mnn-w8-low.x7sQiwUe/lib KOKORA_ENCODER_MEMORY=low simpleperf record -e task-clock -f 2000 -o /data/local/tmp/zipformer-mnn-w8-low.x7sQiwUe/profile.data -- taskset 80 /data/local/tmp/zipformer-mnn-w8-low.x7sQiwUe/recognize /data/local/tmp/zipformer-mnn-w8-low.x7sQiwUe/model fast.list 1 1 0

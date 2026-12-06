@@ -1,0 +1,8 @@
+{
+  "case": "mnn-six-w8-normal",
+  "block": 1,
+  "cmd": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=/data/local/tmp/zipformer-mnn-six-w8-normal.vruo1Ifi/lib KOKORA_ENCODER_MEMORY=normal taskset 80 /data/local/tmp/zipformer-mnn-six-w8-normal.vruo1Ifi/recognize /data/local/tmp/zipformer-mnn-six-w8-normal.vruo1Ifi/model mixed-precision/trial.list 1 1 2",
+  "battery_before_c": 28.0,
+  "battery_after_c": 28.0,
+  "exit_code": 0
+}

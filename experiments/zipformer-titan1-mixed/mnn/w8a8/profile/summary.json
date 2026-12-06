@@ -1,0 +1,501 @@
+{
+  "elf": "..\\package\\lib\\libMNN.so",
+  "elf_build_id": "6e61d72ea07469ac0c50ec9ddb4e705974f06315",
+  "profiles": [
+    {
+      "profile": "mnn-w8-normal.perf.data",
+      "record_cmd": "/system/bin/simpleperf record -e task-clock -f 2000 -o /data/local/tmp/zipformer-mnn-w8-normal.5CyMzLWR/profile.data -- taskset 80 /data/local/tmp/zipformer-mnn-w8-normal.5CyMzLWR/recognize /data/local/tmp/zipformer-mnn-w8-normal.5CyMzLWR/model fast.list 1 1 0",
+      "arch": "aarch64",
+      "events": {
+        "task-clock": 29045
+      },
+      "all_samples": 29045,
+      "user_event_samples": 28344,
+      "kernel_samples": 701,
+      "other_event_user_samples": 0,
+      "library_samples": 26284,
+      "build_ids_from_profile": {
+        "/data/local/tmp/zipformer-mnn-w8-normal.5CyMzLWR/lib/libMNN.so": "6e61d72ea07469ac0c50ec9ddb4e705974f06315"
+      },
+      "build_id_rejected_samples": 0,
+      "mmap_elf_rejected_samples": 0,
+      "no_decoded_instruction_samples": 0,
+      "library_decoded_samples": 26284,
+      "int8_samples": 0,
+      "int8_by_mnemonic": {},
+      "unique_int8_vaddrs": 0,
+      "int8_by_vaddr": [],
+      "top_sampled_dsos": {
+        "/data/local/tmp/zipformer-mnn-w8-normal.5CyMzLWR/lib/libMNN.so": 26284,
+        "/apex/com.android.runtime/lib64/bionic/libc.so": 967,
+        "/data/local/tmp/zipformer-mnn-w8-normal.5CyMzLWR/recognize": 511,
+        "/apex/com.android.runtime/lib64/bionic/libm.so": 308,
+        "/data/local/tmp/zipformer-mnn-w8-normal.5CyMzLWR/lib/libMNN_Express.so": 203,
+        "/apex/com.android.runtime/bin/linker64": 59,
+        "/data/local/tmp/zipformer-mnn-w8-normal.5CyMzLWR/lib/libc++_shared.so": 4,
+        "[vdso]": 2,
+        "/system/lib64/liblzma.so": 2,
+        "/system/lib64/libcrypto.so": 1,
+        "/system_ext/lib64/libgpud_sys.so": 1,
+        "/system/lib64/libmediadrm.so": 1
+      }
+    },
+    {
+      "profile": "mnn-w8-low.perf.data",
+      "record_cmd": "/system/bin/simpleperf record -e task-clock -f 2000 -o /data/local/tmp/zipformer-mnn-w8-low.x7sQiwUe/profile.data -- taskset 80 /data/local/tmp/zipformer-mnn-w8-low.x7sQiwUe/recognize /data/local/tmp/zipformer-mnn-w8-low.x7sQiwUe/model fast.list 1 1 0",
+      "arch": "aarch64",
+      "events": {
+        "task-clock": 19266
+      },
+      "all_samples": 19266,
+      "user_event_samples": 18650,
+      "kernel_samples": 616,
+      "other_event_user_samples": 0,
+      "library_samples": 16420,
+      "build_ids_from_profile": {
+        "/data/local/tmp/zipformer-mnn-w8-low.x7sQiwUe/lib/libMNN.so": "6e61d72ea07469ac0c50ec9ddb4e705974f06315"
+      },
+      "build_id_rejected_samples": 0,
+      "mmap_elf_rejected_samples": 0,
+      "no_decoded_instruction_samples": 0,
+      "library_decoded_samples": 16420,
+      "int8_samples": 1101,
+      "int8_by_mnemonic": {
+        "smmla": 1101
+      },
+      "unique_int8_vaddrs": 52,
+      "int8_by_vaddr": [
+        {
+          "vaddr": "0x20e528",
+          "samples": 117,
+          "ip_example": "0x735f63e528",
+          "word": "4e88a4b4",
+          "mnemonic": "smmla",
+          "operands": "v20.4s, v5.16b, v8.16b"
+        },
+        {
+          "vaddr": "0x20e534",
+          "samples": 71,
+          "ip_example": "0x735f63e534",
+          "word": "4e8ba4b7",
+          "mnemonic": "smmla",
+          "operands": "v23.4s, v5.16b, v11.16b"
+        },
+        {
+          "vaddr": "0x20db80",
+          "samples": 60,
+          "ip_example": "0x735f63db80",
+          "word": "4e8aa4b6",
+          "mnemonic": "smmla",
+          "operands": "v22.4s, v5.16b, v10.16b"
+        },
+        {
+          "vaddr": "0x20db88",
+          "samples": 58,
+          "ip_example": "0x735f63db88",
+          "word": "4e88a4d8",
+          "mnemonic": "smmla",
+          "operands": "v24.4s, v6.16b, v8.16b"
+        },
+        {
+          "vaddr": "0x20dba0",
+          "samples": 54,
+          "ip_example": "0x735f63dba0",
+          "word": "4e8aa4fe",
+          "mnemonic": "smmla",
+          "operands": "v30.4s, v7.16b, v10.16b"
+        },
+        {
+          "vaddr": "0x20db98",
+          "samples": 47,
+          "ip_example": "0x735f63db98",
+          "word": "4e88a4fc",
+          "mnemonic": "smmla",
+          "operands": "v28.4s, v7.16b, v8.16b"
+        },
+        {
+          "vaddr": "0x20ed00",
+          "samples": 40,
+          "ip_example": "0x735f63ed00",
+          "word": "4e8ba4b3",
+          "mnemonic": "smmla",
+          "operands": "v19.4s, v5.16b, v11.16b"
+        },
+        {
+          "vaddr": "0x20db78",
+          "samples": 39,
+          "ip_example": "0x735f63db78",
+          "word": "4e88a4b4",
+          "mnemonic": "smmla",
+          "operands": "v20.4s, v5.16b, v8.16b"
+        },
+        {
+          "vaddr": "0x20ecfc",
+          "samples": 38,
+          "ip_example": "0x735f63ecfc",
+          "word": "4e8aa4b2",
+          "mnemonic": "smmla",
+          "operands": "v18.4s, v5.16b, v10.16b"
+        },
+        {
+          "vaddr": "0x20db90",
+          "samples": 37,
+          "ip_example": "0x735f63db90",
+          "word": "4e8aa4da",
+          "mnemonic": "smmla",
+          "operands": "v26.4s, v6.16b, v10.16b"
+        },
+        {
+          "vaddr": "0x20e52c",
+          "samples": 37,
+          "ip_example": "0x735f63e52c",
+          "word": "4e89a4b5",
+          "mnemonic": "smmla",
+          "operands": "v21.4s, v5.16b, v9.16b"
+        },
+        {
+          "vaddr": "0x20db68",
+          "samples": 37,
+          "ip_example": "0x735f63db68",
+          "word": "4e88a490",
+          "mnemonic": "smmla",
+          "operands": "v16.4s, v4.16b, v8.16b"
+        },
+        {
+          "vaddr": "0x20e538",
+          "samples": 36,
+          "ip_example": "0x735f63e538",
+          "word": "4e88a4d8",
+          "mnemonic": "smmla",
+          "operands": "v24.4s, v6.16b, v8.16b"
+        },
+        {
+          "vaddr": "0x20e514",
+          "samples": 33,
+          "ip_example": "0x735f63e514",
+          "word": "4e8ba46f",
+          "mnemonic": "smmla",
+          "operands": "v15.4s, v3.16b, v11.16b"
+        },
+        {
+          "vaddr": "0x20f194",
+          "samples": 31,
+          "ip_example": "0x735f63f194",
+          "word": "4e88a48c",
+          "mnemonic": "smmla",
+          "operands": "v12.4s, v4.16b, v8.16b"
+        },
+        {
+          "vaddr": "0x20f19c",
+          "samples": 28,
+          "ip_example": "0x735f63f19c",
+          "word": "4e8aa48e",
+          "mnemonic": "smmla",
+          "operands": "v14.4s, v4.16b, v10.16b"
+        },
+        {
+          "vaddr": "0x20e51c",
+          "samples": 27,
+          "ip_example": "0x735f63e51c",
+          "word": "4e89a491",
+          "mnemonic": "smmla",
+          "operands": "v17.4s, v4.16b, v9.16b"
+        },
+        {
+          "vaddr": "0x20e53c",
+          "samples": 26,
+          "ip_example": "0x735f63e53c",
+          "word": "4e89a4d9",
+          "mnemonic": "smmla",
+          "operands": "v25.4s, v6.16b, v9.16b"
+        },
+        {
+          "vaddr": "0x20db9c",
+          "samples": 25,
+          "ip_example": "0x735f63db9c",
+          "word": "4e89a4fd",
+          "mnemonic": "smmla",
+          "operands": "v29.4s, v7.16b, v9.16b"
+        },
+        {
+          "vaddr": "0x20ecf4",
+          "samples": 24,
+          "ip_example": "0x735f63ecf4",
+          "word": "4e88a4b0",
+          "mnemonic": "smmla",
+          "operands": "v16.4s, v5.16b, v8.16b"
+        },
+        {
+          "vaddr": "0x20db70",
+          "samples": 23,
+          "ip_example": "0x735f63db70",
+          "word": "4e8aa492",
+          "mnemonic": "smmla",
+          "operands": "v18.4s, v4.16b, v10.16b"
+        },
+        {
+          "vaddr": "0x20ecf8",
+          "samples": 21,
+          "ip_example": "0x735f63ecf8",
+          "word": "4e89a4b1",
+          "mnemonic": "smmla",
+          "operands": "v17.4s, v5.16b, v9.16b"
+        },
+        {
+          "vaddr": "0x20e518",
+          "samples": 19,
+          "ip_example": "0x735f63e518",
+          "word": "4e88a490",
+          "mnemonic": "smmla",
+          "operands": "v16.4s, v4.16b, v8.16b"
+        },
+        {
+          "vaddr": "0x20ecf0",
+          "samples": 17,
+          "ip_example": "0x735f63ecf0",
+          "word": "4e8ba48f",
+          "mnemonic": "smmla",
+          "operands": "v15.4s, v4.16b, v11.16b"
+        },
+        {
+          "vaddr": "0x20db7c",
+          "samples": 15,
+          "ip_example": "0x735f63db7c",
+          "word": "4e89a4b5",
+          "mnemonic": "smmla",
+          "operands": "v21.4s, v5.16b, v9.16b"
+        },
+        {
+          "vaddr": "0x20db60",
+          "samples": 12,
+          "ip_example": "0x735f63db60",
+          "word": "4e8aa46e",
+          "mnemonic": "smmla",
+          "operands": "v14.4s, v3.16b, v10.16b"
+        },
+        {
+          "vaddr": "0x20ece8",
+          "samples": 12,
+          "ip_example": "0x735f63ece8",
+          "word": "4e89a48d",
+          "mnemonic": "smmla",
+          "operands": "v13.4s, v4.16b, v9.16b"
+        },
+        {
+          "vaddr": "0x20e50c",
+          "samples": 12,
+          "ip_example": "0x735f63e50c",
+          "word": "4e89a46d",
+          "mnemonic": "smmla",
+          "operands": "v13.4s, v3.16b, v9.16b"
+        },
+        {
+          "vaddr": "0x20db8c",
+          "samples": 11,
+          "ip_example": "0x735f63db8c",
+          "word": "4e89a4d9",
+          "mnemonic": "smmla",
+          "operands": "v25.4s, v6.16b, v9.16b"
+        },
+        {
+          "vaddr": "0x20ecec",
+          "samples": 10,
+          "ip_example": "0x735f63ecec",
+          "word": "4e8aa48e",
+          "mnemonic": "smmla",
+          "operands": "v14.4s, v4.16b, v10.16b"
+        },
+        {
+          "vaddr": "0x20e520",
+          "samples": 10,
+          "ip_example": "0x735f63e520",
+          "word": "4e8aa492",
+          "mnemonic": "smmla",
+          "operands": "v18.4s, v4.16b, v10.16b"
+        },
+        {
+          "vaddr": "0x20f1a0",
+          "samples": 9,
+          "ip_example": "0x735f63f1a0",
+          "word": "4e8ba48f",
+          "mnemonic": "smmla",
+          "operands": "v15.4s, v4.16b, v11.16b"
+        },
+        {
+          "vaddr": "0x20e540",
+          "samples": 8,
+          "ip_example": "0x735f63e540",
+          "word": "4e8aa4da",
+          "mnemonic": "smmla",
+          "operands": "v26.4s, v6.16b, v10.16b"
+        },
+        {
+          "vaddr": "0x20db74",
+          "samples": 7,
+          "ip_example": "0x735f63db74",
+          "word": "4e8ba493",
+          "mnemonic": "smmla",
+          "operands": "v19.4s, v4.16b, v11.16b"
+        },
+        {
+          "vaddr": "0x20db6c",
+          "samples": 7,
+          "ip_example": "0x735f63db6c",
+          "word": "4e89a491",
+          "mnemonic": "smmla",
+          "operands": "v17.4s, v4.16b, v9.16b"
+        },
+        {
+          "vaddr": "0x20e510",
+          "samples": 5,
+          "ip_example": "0x735f63e510",
+          "word": "4e8aa46e",
+          "mnemonic": "smmla",
+          "operands": "v14.4s, v3.16b, v10.16b"
+        },
+        {
+          "vaddr": "0x20db94",
+          "samples": 5,
+          "ip_example": "0x735f63db94",
+          "word": "4e8ba4db",
+          "mnemonic": "smmla",
+          "operands": "v27.4s, v6.16b, v11.16b"
+        },
+        {
+          "vaddr": "0x20db5c",
+          "samples": 5,
+          "ip_example": "0x735f63db5c",
+          "word": "4e89a46d",
+          "mnemonic": "smmla",
+          "operands": "v13.4s, v3.16b, v9.16b"
+        },
+        {
+          "vaddr": "0x20db58",
+          "samples": 3,
+          "ip_example": "0x735f63db58",
+          "word": "4e88a46c",
+          "mnemonic": "smmla",
+          "operands": "v12.4s, v3.16b, v8.16b"
+        },
+        {
+          "vaddr": "0x20dba4",
+          "samples": 3,
+          "ip_example": "0x735f63dba4",
+          "word": "4e8ba4ff",
+          "mnemonic": "smmla",
+          "operands": "v31.4s, v7.16b, v11.16b"
+        },
+        {
+          "vaddr": "0x20e530",
+          "samples": 3,
+          "ip_example": "0x735f63e530",
+          "word": "4e8aa4b6",
+          "mnemonic": "smmla",
+          "operands": "v22.4s, v5.16b, v10.16b"
+        },
+        {
+          "vaddr": "0x20e544",
+          "samples": 3,
+          "ip_example": "0x735f63e544",
+          "word": "4e8ba4db",
+          "mnemonic": "smmla",
+          "operands": "v27.4s, v6.16b, v11.16b"
+        },
+        {
+          "vaddr": "0x212454",
+          "samples": 2,
+          "ip_example": "0x735f642454",
+          "word": "4e82a7ac",
+          "mnemonic": "smmla",
+          "operands": "v12.4s, v29.16b, v2.16b"
+        },
+        {
+          "vaddr": "0x20db84",
+          "samples": 2,
+          "ip_example": "0x735f63db84",
+          "word": "4e8ba4b7",
+          "mnemonic": "smmla",
+          "operands": "v23.4s, v5.16b, v11.16b"
+        },
+        {
+          "vaddr": "0x20ece4",
+          "samples": 2,
+          "ip_example": "0x735f63ece4",
+          "word": "4e88a48c",
+          "mnemonic": "smmla",
+          "operands": "v12.4s, v4.16b, v8.16b"
+        },
+        {
+          "vaddr": "0x20f198",
+          "samples": 2,
+          "ip_example": "0x735f63f198",
+          "word": "4e89a48d",
+          "mnemonic": "smmla",
+          "operands": "v13.4s, v4.16b, v9.16b"
+        },
+        {
+          "vaddr": "0x21244c",
+          "samples": 2,
+          "ip_example": "0x735f64244c",
+          "word": "4e80a7aa",
+          "mnemonic": "smmla",
+          "operands": "v10.4s, v29.16b, v0.16b"
+        },
+        {
+          "vaddr": "0x21245c",
+          "samples": 2,
+          "ip_example": "0x735f64245c",
+          "word": "4e84a7ae",
+          "mnemonic": "smmla",
+          "operands": "v14.4s, v29.16b, v4.16b"
+        },
+        {
+          "vaddr": "0x20db64",
+          "samples": 1,
+          "ip_example": "0x735f63db64",
+          "word": "4e8ba46f",
+          "mnemonic": "smmla",
+          "operands": "v15.4s, v3.16b, v11.16b"
+        },
+        {
+          "vaddr": "0x212528",
+          "samples": 1,
+          "ip_example": "0x735f642528",
+          "word": "4e83a7ed",
+          "mnemonic": "smmla",
+          "operands": "v13.4s, v31.16b, v3.16b"
+        },
+        {
+          "vaddr": "0x20e524",
+          "samples": 1,
+          "ip_example": "0x735f63e524",
+          "word": "4e8ba493",
+          "mnemonic": "smmla",
+          "operands": "v19.4s, v4.16b, v11.16b"
+        },
+        {
+          "vaddr": "0x21243c",
+          "samples": 1,
+          "ip_example": "0x735f64243c",
+          "word": "4e84a7ee",
+          "mnemonic": "smmla",
+          "operands": "v14.4s, v31.16b, v4.16b"
+        }
+      ],
+      "top_sampled_dsos": {
+        "/data/local/tmp/zipformer-mnn-w8-low.x7sQiwUe/lib/libMNN.so": 16420,
+        "/apex/com.android.runtime/lib64/bionic/libc.so": 1135,
+        "/data/local/tmp/zipformer-mnn-w8-low.x7sQiwUe/recognize": 494,
+        "/apex/com.android.runtime/lib64/bionic/libm.so": 319,
+        "/data/local/tmp/zipformer-mnn-w8-low.x7sQiwUe/lib/libMNN_Express.so": 203,
+        "/apex/com.android.runtime/bin/linker64": 65,
+        "/data/local/tmp/zipformer-mnn-w8-low.x7sQiwUe/lib/libc++_shared.so": 7,
+        "[vdso]": 2,
+        "/system/lib64/libunwindstack.so": 2,
+        "/system/lib64/libcrypto.so": 1,
+        "/system/lib64/libvulkan.so": 1,
+        "/system/lib64/liblzma.so": 1
+      }
+    }
+  ]
+}

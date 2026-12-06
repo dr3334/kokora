@@ -1,0 +1,8 @@
+{
+  "mode": "fast",
+  "block": 1,
+  "precision": "fp32",
+  "temperature_before_c": 28.0,
+  "temperature_after_c": 28.0,
+  "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=./lib taskset 80 ./zipformer_bench model/encoder-epoch-99-avg-1.onnx model/decoder-epoch-99-avg-1.onnx model/joiner-epoch-99-avg-1.onnx model/tokens.txt 1 fast.list 2 2 fast"
+}

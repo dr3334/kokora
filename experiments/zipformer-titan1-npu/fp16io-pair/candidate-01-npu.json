@@ -1,0 +1,9 @@
+{
+  "candidate": "float-core-fp16io",
+  "backend": "npu",
+  "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=./lib LD_PRELOAD=./npu/lib/libzipneuron.so ZIP_ORT_ENCODER=npu/float-core-fp16io/encoder-neuron.onnx ZIP_DLA_DIR=npu/float-core-fp16io taskset 80 ./zipformer_bench npu/float-core-fp16io/encoder-neuron.onnx model/decoder-epoch-99-avg-1.onnx model/joiner-epoch-99-avg-1.onnx model/tokens.txt 1 fast.list 2 2 fast",
+  "exit": 0,
+  "joiner": "fp32",
+  "battery_before_c": 28.0,
+  "battery_after_c": 28.0
+}

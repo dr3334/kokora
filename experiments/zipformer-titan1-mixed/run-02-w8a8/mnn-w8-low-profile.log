@@ -1,0 +1,31 @@
+simpleperf D command.cpp:289] command 'record' starts running
+simpleperf D environment.cpp:859] increased open file limit to 1048576
+simpleperf V event_selection_set.cpp:704] OpenEventFile for perf_event_file(event task-clock, tid 5944, cpu 0)
+simpleperf V event_selection_set.cpp:704] OpenEventFile for perf_event_file(event task-clock, tid 5944, cpu 1)
+simpleperf V event_selection_set.cpp:704] OpenEventFile for perf_event_file(event task-clock, tid 5944, cpu 2)
+simpleperf V event_selection_set.cpp:704] OpenEventFile for perf_event_file(event task-clock, tid 5944, cpu 3)
+simpleperf V event_selection_set.cpp:704] OpenEventFile for perf_event_file(event task-clock, tid 5944, cpu 4)
+simpleperf V event_selection_set.cpp:704] OpenEventFile for perf_event_file(event task-clock, tid 5944, cpu 5)
+simpleperf V event_selection_set.cpp:704] OpenEventFile for perf_event_file(event task-clock, tid 5944, cpu 6)
+simpleperf V event_selection_set.cpp:704] OpenEventFile for perf_event_file(event task-clock, tid 5944, cpu 7)
+simpleperf V RecordReadThread.cpp:239] user buffer size = 268435456, low_level size = 10485760, critical_level size = 5242880
+simpleperf V RecordReadThread.cpp:353] Priority of record read thread is increased
+simpleperf V RecordReadThread.cpp:422] Each kernel buffer is 1024 pages.
+simpleperf D JITDebugReader.cpp:226] Start monitoring process 5944
+encoder_memory=low precision=high; decoder/joiner memory=normal precision=high
+simpleperf I cmd_record.cpp:840] Recorded for 9.69383 seconds. Start post processing.
+simpleperf V dso.cpp:521] Read symbols from /apex/com.android.runtime/bin/linker64 successfully
+simpleperf V dso.cpp:521] Read symbols from /apex/com.android.runtime/lib64/bionic/libc.so successfully
+simpleperf V dso.cpp:521] Read symbols from /system/lib64/libcrypto.so successfully
+simpleperf V dso.cpp:521] Read symbols from /data/local/tmp/zipformer-mnn-w8-low.x7sQiwUe/lib/libc++_shared.so successfully
+simpleperf V dso.cpp:521] Read symbols from /system/lib64/libvulkan.so successfully
+simpleperf D dso.cpp:528] /data/local/tmp/zipformer-mnn-w8-low.x7sQiwUe/recognize doesn't contain symbol table
+simpleperf D dso.cpp:528] /data/local/tmp/zipformer-mnn-w8-low.x7sQiwUe/lib/libMNN.so doesn't contain symbol table
+simpleperf D dso.cpp:528] /data/local/tmp/zipformer-mnn-w8-low.x7sQiwUe/lib/libMNN_Express.so doesn't contain symbol table
+simpleperf V dso.cpp:521] Read symbols from /apex/com.android.runtime/lib64/bionic/libm.so successfully
+simpleperf V dso.cpp:521] Read symbols from /system/lib64/libunwindstack.so successfully
+simpleperf V dso.cpp:521] Read symbols from /system/lib64/liblzma.so successfully
+simpleperf I cmd_record.cpp:941] Samples recorded: 19,266. Samples lost: 0.
+simpleperf D cmd_record.cpp:944] Record stat: kernelspace_lost_records=0, userspace_lost_samples=0, userspace_lost_non_samples=0, userspace_truncated_stack_samples=0
+simpleperf D cmd_record.cpp:986] Prepare recording time 0.0459278 s, recording time 9.69299 s, stop recording time 0.000845846 s, post process time 0.923214 s.
+simpleperf D command.cpp:292] command 'record' finished successfully

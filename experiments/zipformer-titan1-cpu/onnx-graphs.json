@@ -1,0 +1,1680 @@
+{
+  "onnx_version": "1.20.1",
+  "shape_capture_ort_version": "1.24.3",
+  "scope": "Host shapes only; Conv/MatMul/MatMulInteger batch=1; 100 Hz frames, 32 frame step, 94 nominal steps/30 s. Excludes other ops, decoder/joiner and runtime fusions. Initializers are not trainable-parameter counts.",
+  "graphs": {
+    "decoder-epoch-99-avg-1.onnx": {
+      "file_bytes": 13877276,
+      "opset": {
+        "onnx": 13
+      },
+      "metadata": {
+        "context_size": "2",
+        "vocab_size": "6254"
+      },
+      "nodes_by_operator": {
+        "Cast": 2,
+        "Constant": 4,
+        "Clip": 1,
+        "Gather": 1,
+        "GreaterOrEqual": 1,
+        "Unsqueeze": 1,
+        "Mul": 1,
+        "Transpose": 2,
+        "Conv": 1,
+        "Relu": 1,
+        "Squeeze": 1,
+        "Gemm": 1
+      },
+      "initializer_elements_by_dtype": {
+        "FLOAT": 3468800
+      },
+      "inputs": [
+        {
+          "name": "y",
+          "dtype": "INT64",
+          "shape": [
+            "N",
+            2
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "name": "decoder_out",
+          "dtype": "FLOAT",
+          "shape": [
+            "N",
+            512
+          ]
+        }
+      ]
+    },
+    "encoder-epoch-99-avg-1.int8.onnx": {
+      "file_bytes": 42980793,
+      "opset": {
+        "onnx": 13
+      },
+      "metadata": {
+        "onnx.infer": "onnxruntime.quant",
+        "model_type": "zipformer",
+        "version": "1",
+        "model_author": "k2-fsa",
+        "decode_chunk_len": "32",
+        "T": "39",
+        "num_encoder_layers": "2,2,2,2,2",
+        "encoder_dims": "256,256,256,256,256",
+        "attention_dims": "192,192,192,192,192",
+        "cnn_module_kernels": "31,31,31,31,31",
+        "left_context_len": "64,32,16,8,32"
+      },
+      "nodes_by_operator": {
+        "Constant": 1404,
+        "Shape": 185,
+        "Gather": 251,
+        "Unsqueeze": 471,
+        "Conv": 63,
+        "Cast": 182,
+        "Sub": 93,
+        "Mul": 456,
+        "Neg": 20,
+        "Sigmoid": 73,
+        "Transpose": 123,
+        "Concat": 229,
+        "Reshape": 124,
+        "DynamicQuantizeLinear": 117,
+        "MatMulInteger": 122,
+        "Add": 301,
+        "Slice": 99,
+        "CumSum": 10,
+        "Range": 30,
+        "Reciprocal": 10,
+        "MatMul": 40,
+        "ConstantOfShape": 14,
+        "Expand": 14,
+        "Tile": 10,
+        "GatherElements": 10,
+        "Softmax": 15,
+        "Split": 20,
+        "ReduceMean": 10,
+        "Pow": 10,
+        "Div": 5,
+        "ReduceSum": 10,
+        "Equal": 4,
+        "Where": 4
+      },
+      "initializer_elements_by_dtype": {
+        "FLOAT": 4197854,
+        "INT8": 15253626
+      },
+      "inputs": [
+        {
+          "name": "x",
+          "dtype": "FLOAT",
+          "shape": [
+            "N",
+            39,
+            80
+          ]
+        },
+        {
+          "name": "cached_len_0",
+          "dtype": "INT64",
+          "shape": [
+            2,
+            "N"
+          ]
+        },
+        {
+          "name": "cached_len_1",
+          "dtype": "INT64",
+          "shape": [
+            2,
+            "N"
+          ]
+        },
+        {
+          "name": "cached_len_2",
+          "dtype": "INT64",
+          "shape": [
+            2,
+            "N"
+          ]
+        },
+        {
+          "name": "cached_len_3",
+          "dtype": "INT64",
+          "shape": [
+            2,
+            "N"
+          ]
+        },
+        {
+          "name": "cached_len_4",
+          "dtype": "INT64",
+          "shape": [
+            2,
+            "N"
+          ]
+        },
+        {
+          "name": "cached_avg_0",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256
+          ]
+        },
+        {
+          "name": "cached_avg_1",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256
+          ]
+        },
+        {
+          "name": "cached_avg_2",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256
+          ]
+        },
+        {
+          "name": "cached_avg_3",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256
+          ]
+        },
+        {
+          "name": "cached_avg_4",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256
+          ]
+        },
+        {
+          "name": "cached_key_0",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            64,
+            "N",
+            192
+          ]
+        },
+        {
+          "name": "cached_key_1",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            32,
+            "N",
+            192
+          ]
+        },
+        {
+          "name": "cached_key_2",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            16,
+            "N",
+            192
+          ]
+        },
+        {
+          "name": "cached_key_3",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            8,
+            "N",
+            192
+          ]
+        },
+        {
+          "name": "cached_key_4",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            32,
+            "N",
+            192
+          ]
+        },
+        {
+          "name": "cached_val_0",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            64,
+            "N",
+            96
+          ]
+        },
+        {
+          "name": "cached_val_1",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            32,
+            "N",
+            96
+          ]
+        },
+        {
+          "name": "cached_val_2",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            16,
+            "N",
+            96
+          ]
+        },
+        {
+          "name": "cached_val_3",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            8,
+            "N",
+            96
+          ]
+        },
+        {
+          "name": "cached_val_4",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            32,
+            "N",
+            96
+          ]
+        },
+        {
+          "name": "cached_val2_0",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            64,
+            "N",
+            96
+          ]
+        },
+        {
+          "name": "cached_val2_1",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            32,
+            "N",
+            96
+          ]
+        },
+        {
+          "name": "cached_val2_2",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            16,
+            "N",
+            96
+          ]
+        },
+        {
+          "name": "cached_val2_3",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            8,
+            "N",
+            96
+          ]
+        },
+        {
+          "name": "cached_val2_4",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            32,
+            "N",
+            96
+          ]
+        },
+        {
+          "name": "cached_conv1_0",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            30
+          ]
+        },
+        {
+          "name": "cached_conv1_1",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            30
+          ]
+        },
+        {
+          "name": "cached_conv1_2",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            30
+          ]
+        },
+        {
+          "name": "cached_conv1_3",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            30
+          ]
+        },
+        {
+          "name": "cached_conv1_4",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            30
+          ]
+        },
+        {
+          "name": "cached_conv2_0",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            30
+          ]
+        },
+        {
+          "name": "cached_conv2_1",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            30
+          ]
+        },
+        {
+          "name": "cached_conv2_2",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            30
+          ]
+        },
+        {
+          "name": "cached_conv2_3",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            30
+          ]
+        },
+        {
+          "name": "cached_conv2_4",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            30
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "name": "encoder_out",
+          "dtype": "FLOAT",
+          "shape": [
+            "N",
+            "Addencoder_out_dim_1",
+            512
+          ]
+        },
+        {
+          "name": "new_cached_len_0",
+          "dtype": "INT64",
+          "shape": [
+            2,
+            "N"
+          ]
+        },
+        {
+          "name": "new_cached_len_1",
+          "dtype": "INT64",
+          "shape": [
+            2,
+            "N"
+          ]
+        },
+        {
+          "name": "new_cached_len_2",
+          "dtype": "INT64",
+          "shape": [
+            2,
+            "N"
+          ]
+        },
+        {
+          "name": "new_cached_len_3",
+          "dtype": "INT64",
+          "shape": [
+            2,
+            "N"
+          ]
+        },
+        {
+          "name": "new_cached_len_4",
+          "dtype": "INT64",
+          "shape": [
+            2,
+            "N"
+          ]
+        },
+        {
+          "name": "new_cached_avg_0",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256
+          ]
+        },
+        {
+          "name": "new_cached_avg_1",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            "Concatnew_cached_avg_1_dim_2"
+          ]
+        },
+        {
+          "name": "new_cached_avg_2",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            "Concatnew_cached_avg_2_dim_2"
+          ]
+        },
+        {
+          "name": "new_cached_avg_3",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            "Concatnew_cached_avg_3_dim_2"
+          ]
+        },
+        {
+          "name": "new_cached_avg_4",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            "Concatnew_cached_avg_4_dim_2"
+          ]
+        },
+        {
+          "name": "new_cached_key_0",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_key_0_dim_1",
+            "N",
+            "Concatnew_cached_key_0_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_key_1",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_key_1_dim_1",
+            "N",
+            "Concatnew_cached_key_1_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_key_2",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_key_2_dim_1",
+            "N",
+            "Concatnew_cached_key_2_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_key_3",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_key_3_dim_1",
+            "N",
+            "Concatnew_cached_key_3_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_key_4",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_key_4_dim_1",
+            "N",
+            "Concatnew_cached_key_4_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_val_0",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_val_0_dim_1",
+            "N",
+            "Concatnew_cached_val_0_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_val_1",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_val_1_dim_1",
+            "N",
+            "Concatnew_cached_val_1_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_val_2",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_val_2_dim_1",
+            "N",
+            "Concatnew_cached_val_2_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_val_3",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_val_3_dim_1",
+            "N",
+            "Concatnew_cached_val_3_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_val_4",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_val_4_dim_1",
+            "N",
+            "Concatnew_cached_val_4_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_val2_0",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_val2_0_dim_1",
+            "N",
+            "Concatnew_cached_val2_0_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_val2_1",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_val2_1_dim_1",
+            "N",
+            "Concatnew_cached_val2_1_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_val2_2",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_val2_2_dim_1",
+            "N",
+            "Concatnew_cached_val2_2_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_val2_3",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_val2_3_dim_1",
+            "N",
+            "Concatnew_cached_val2_3_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_val2_4",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_val2_4_dim_1",
+            "N",
+            "Concatnew_cached_val2_4_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_conv1_0",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            "Concatnew_cached_conv1_0_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_conv1_1",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            "Concatnew_cached_conv1_1_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_conv1_2",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            "Concatnew_cached_conv1_2_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_conv1_3",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            "Concatnew_cached_conv1_3_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_conv1_4",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            "Concatnew_cached_conv1_4_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_conv2_0",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            "Concatnew_cached_conv2_0_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_conv2_1",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            "Concatnew_cached_conv2_1_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_conv2_2",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            "Concatnew_cached_conv2_2_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_conv2_3",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            "Concatnew_cached_conv2_3_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_conv2_4",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            "Concatnew_cached_conv2_4_dim_3"
+          ]
+        }
+      ],
+      "logical_core_compute": {
+        "core_nodes_captured": {
+          "Conv": 63,
+          "MatMulInteger": 122,
+          "MatMul": 40
+        },
+        "MACs_per_chunk_by_op": {
+          "Conv": 44127872,
+          "MatMulInteger": 122724352,
+          "MatMul": 1627712
+        },
+        "chunk_steps_per_30s_nominal": 94,
+        "MACs_per_30s_by_op": {
+          "Conv": 4148019968,
+          "MatMulInteger": 11536089088,
+          "MatMul": 153004928
+        },
+        "GMACs_per_30s_nominal": 15.837113984
+      }
+    },
+    "encoder-epoch-99-avg-1.onnx": {
+      "file_bytes": 88476270,
+      "opset": {
+        "onnx": 13
+      },
+      "metadata": {
+        "model_type": "zipformer",
+        "version": "1",
+        "model_author": "k2-fsa",
+        "decode_chunk_len": "32",
+        "T": "39",
+        "num_encoder_layers": "2,2,2,2,2",
+        "encoder_dims": "256,256,256,256,256",
+        "attention_dims": "192,192,192,192,192",
+        "cnn_module_kernels": "31,31,31,31,31",
+        "left_context_len": "64,32,16,8,32"
+      },
+      "nodes_by_operator": {
+        "Constant": 1404,
+        "Unsqueeze": 471,
+        "Conv": 63,
+        "Sub": 93,
+        "Sigmoid": 73,
+        "Mul": 212,
+        "Shape": 185,
+        "Gather": 251,
+        "Transpose": 123,
+        "Concat": 229,
+        "Reshape": 124,
+        "MatMul": 162,
+        "Add": 301,
+        "Slice": 99,
+        "CumSum": 10,
+        "Cast": 60,
+        "Range": 30,
+        "Reciprocal": 10,
+        "Neg": 20,
+        "ConstantOfShape": 14,
+        "Expand": 14,
+        "Tile": 10,
+        "GatherElements": 10,
+        "Softmax": 15,
+        "Split": 20,
+        "ReduceMean": 10,
+        "Pow": 10,
+        "Div": 5,
+        "ReduceSum": 10,
+        "Equal": 4,
+        "Where": 4
+      },
+      "initializer_elements_by_dtype": {
+        "FLOAT": 19451236
+      },
+      "inputs": [
+        {
+          "name": "x",
+          "dtype": "FLOAT",
+          "shape": [
+            "N",
+            39,
+            80
+          ]
+        },
+        {
+          "name": "cached_len_0",
+          "dtype": "INT64",
+          "shape": [
+            2,
+            "N"
+          ]
+        },
+        {
+          "name": "cached_len_1",
+          "dtype": "INT64",
+          "shape": [
+            2,
+            "N"
+          ]
+        },
+        {
+          "name": "cached_len_2",
+          "dtype": "INT64",
+          "shape": [
+            2,
+            "N"
+          ]
+        },
+        {
+          "name": "cached_len_3",
+          "dtype": "INT64",
+          "shape": [
+            2,
+            "N"
+          ]
+        },
+        {
+          "name": "cached_len_4",
+          "dtype": "INT64",
+          "shape": [
+            2,
+            "N"
+          ]
+        },
+        {
+          "name": "cached_avg_0",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256
+          ]
+        },
+        {
+          "name": "cached_avg_1",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256
+          ]
+        },
+        {
+          "name": "cached_avg_2",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256
+          ]
+        },
+        {
+          "name": "cached_avg_3",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256
+          ]
+        },
+        {
+          "name": "cached_avg_4",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256
+          ]
+        },
+        {
+          "name": "cached_key_0",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            64,
+            "N",
+            192
+          ]
+        },
+        {
+          "name": "cached_key_1",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            32,
+            "N",
+            192
+          ]
+        },
+        {
+          "name": "cached_key_2",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            16,
+            "N",
+            192
+          ]
+        },
+        {
+          "name": "cached_key_3",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            8,
+            "N",
+            192
+          ]
+        },
+        {
+          "name": "cached_key_4",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            32,
+            "N",
+            192
+          ]
+        },
+        {
+          "name": "cached_val_0",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            64,
+            "N",
+            96
+          ]
+        },
+        {
+          "name": "cached_val_1",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            32,
+            "N",
+            96
+          ]
+        },
+        {
+          "name": "cached_val_2",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            16,
+            "N",
+            96
+          ]
+        },
+        {
+          "name": "cached_val_3",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            8,
+            "N",
+            96
+          ]
+        },
+        {
+          "name": "cached_val_4",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            32,
+            "N",
+            96
+          ]
+        },
+        {
+          "name": "cached_val2_0",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            64,
+            "N",
+            96
+          ]
+        },
+        {
+          "name": "cached_val2_1",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            32,
+            "N",
+            96
+          ]
+        },
+        {
+          "name": "cached_val2_2",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            16,
+            "N",
+            96
+          ]
+        },
+        {
+          "name": "cached_val2_3",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            8,
+            "N",
+            96
+          ]
+        },
+        {
+          "name": "cached_val2_4",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            32,
+            "N",
+            96
+          ]
+        },
+        {
+          "name": "cached_conv1_0",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            30
+          ]
+        },
+        {
+          "name": "cached_conv1_1",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            30
+          ]
+        },
+        {
+          "name": "cached_conv1_2",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            30
+          ]
+        },
+        {
+          "name": "cached_conv1_3",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            30
+          ]
+        },
+        {
+          "name": "cached_conv1_4",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            30
+          ]
+        },
+        {
+          "name": "cached_conv2_0",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            30
+          ]
+        },
+        {
+          "name": "cached_conv2_1",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            30
+          ]
+        },
+        {
+          "name": "cached_conv2_2",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            30
+          ]
+        },
+        {
+          "name": "cached_conv2_3",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            30
+          ]
+        },
+        {
+          "name": "cached_conv2_4",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            30
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "name": "encoder_out",
+          "dtype": "FLOAT",
+          "shape": [
+            "N",
+            "Addencoder_out_dim_1",
+            512
+          ]
+        },
+        {
+          "name": "new_cached_len_0",
+          "dtype": "INT64",
+          "shape": [
+            2,
+            "N"
+          ]
+        },
+        {
+          "name": "new_cached_len_1",
+          "dtype": "INT64",
+          "shape": [
+            2,
+            "N"
+          ]
+        },
+        {
+          "name": "new_cached_len_2",
+          "dtype": "INT64",
+          "shape": [
+            2,
+            "N"
+          ]
+        },
+        {
+          "name": "new_cached_len_3",
+          "dtype": "INT64",
+          "shape": [
+            2,
+            "N"
+          ]
+        },
+        {
+          "name": "new_cached_len_4",
+          "dtype": "INT64",
+          "shape": [
+            2,
+            "N"
+          ]
+        },
+        {
+          "name": "new_cached_avg_0",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256
+          ]
+        },
+        {
+          "name": "new_cached_avg_1",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            "Concatnew_cached_avg_1_dim_2"
+          ]
+        },
+        {
+          "name": "new_cached_avg_2",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            "Concatnew_cached_avg_2_dim_2"
+          ]
+        },
+        {
+          "name": "new_cached_avg_3",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            "Concatnew_cached_avg_3_dim_2"
+          ]
+        },
+        {
+          "name": "new_cached_avg_4",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            "Concatnew_cached_avg_4_dim_2"
+          ]
+        },
+        {
+          "name": "new_cached_key_0",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_key_0_dim_1",
+            "N",
+            "Concatnew_cached_key_0_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_key_1",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_key_1_dim_1",
+            "N",
+            "Concatnew_cached_key_1_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_key_2",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_key_2_dim_1",
+            "N",
+            "Concatnew_cached_key_2_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_key_3",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_key_3_dim_1",
+            "N",
+            "Concatnew_cached_key_3_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_key_4",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_key_4_dim_1",
+            "N",
+            "Concatnew_cached_key_4_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_val_0",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_val_0_dim_1",
+            "N",
+            "Concatnew_cached_val_0_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_val_1",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_val_1_dim_1",
+            "N",
+            "Concatnew_cached_val_1_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_val_2",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_val_2_dim_1",
+            "N",
+            "Concatnew_cached_val_2_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_val_3",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_val_3_dim_1",
+            "N",
+            "Concatnew_cached_val_3_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_val_4",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_val_4_dim_1",
+            "N",
+            "Concatnew_cached_val_4_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_val2_0",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_val2_0_dim_1",
+            "N",
+            "Concatnew_cached_val2_0_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_val2_1",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_val2_1_dim_1",
+            "N",
+            "Concatnew_cached_val2_1_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_val2_2",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_val2_2_dim_1",
+            "N",
+            "Concatnew_cached_val2_2_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_val2_3",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_val2_3_dim_1",
+            "N",
+            "Concatnew_cached_val2_3_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_val2_4",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "Concatnew_cached_val2_4_dim_1",
+            "N",
+            "Concatnew_cached_val2_4_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_conv1_0",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            "Concatnew_cached_conv1_0_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_conv1_1",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            "Concatnew_cached_conv1_1_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_conv1_2",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            "Concatnew_cached_conv1_2_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_conv1_3",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            "Concatnew_cached_conv1_3_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_conv1_4",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            "Concatnew_cached_conv1_4_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_conv2_0",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            "Concatnew_cached_conv2_0_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_conv2_1",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            "Concatnew_cached_conv2_1_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_conv2_2",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            "Concatnew_cached_conv2_2_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_conv2_3",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            "Concatnew_cached_conv2_3_dim_3"
+          ]
+        },
+        {
+          "name": "new_cached_conv2_4",
+          "dtype": "FLOAT",
+          "shape": [
+            2,
+            "N",
+            256,
+            "Concatnew_cached_conv2_4_dim_3"
+          ]
+        }
+      ],
+      "logical_core_compute": {
+        "core_nodes_captured": {
+          "Conv": 63,
+          "MatMul": 162
+        },
+        "MACs_per_chunk_by_op": {
+          "Conv": 44127872,
+          "MatMul": 124352064
+        },
+        "chunk_steps_per_30s_nominal": 94,
+        "MACs_per_30s_by_op": {
+          "Conv": 4148019968,
+          "MatMul": 11689094016
+        },
+        "GMACs_per_30s_nominal": 15.837113984
+      }
+    },
+    "joiner-epoch-99-avg-1.int8.onnx": {
+      "file_bytes": 3228485,
+      "opset": {
+        "onnx": 13
+      },
+      "metadata": {
+        "onnx.infer": "onnxruntime.quant",
+        "joiner_dim": "512"
+      },
+      "nodes_by_operator": {
+        "Add": 2,
+        "Tanh": 1,
+        "DynamicQuantizeLinear": 1,
+        "Mul": 2,
+        "MatMulInteger": 1,
+        "Cast": 1
+      },
+      "initializer_elements_by_dtype": {
+        "FLOAT": 6255,
+        "INT8": 3202049
+      },
+      "inputs": [
+        {
+          "name": "encoder_out",
+          "dtype": "FLOAT",
+          "shape": [
+            "N",
+            512
+          ]
+        },
+        {
+          "name": "decoder_out",
+          "dtype": "FLOAT",
+          "shape": [
+            "N",
+            512
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "name": "logit",
+          "dtype": "FLOAT",
+          "shape": [
+            "N",
+            6254
+          ]
+        }
+      ]
+    },
+    "joiner-epoch-99-avg-1.onnx": {
+      "file_bytes": 12833675,
+      "opset": {
+        "onnx": 13
+      },
+      "metadata": {
+        "joiner_dim": "512"
+      },
+      "nodes_by_operator": {
+        "Add": 1,
+        "Tanh": 1,
+        "Gemm": 1
+      },
+      "initializer_elements_by_dtype": {
+        "FLOAT": 3208302
+      },
+      "inputs": [
+        {
+          "name": "encoder_out",
+          "dtype": "FLOAT",
+          "shape": [
+            "N",
+            512
+          ]
+        },
+        {
+          "name": "decoder_out",
+          "dtype": "FLOAT",
+          "shape": [
+            "N",
+            512
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "name": "logit",
+          "dtype": "FLOAT",
+          "shape": [
+            "N",
+            6254
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,3 @@
+precision mix_half_conv_128=16-bit -> 127=32-bit (finite, ASIMDHP)
+precision mix_half_conv_129=16-bit -> 133=32-bit (finite, ASIMDHP)
+precision mix_half_conv_130=16-bit -> 139=32-bit (finite, ASIMDHP)

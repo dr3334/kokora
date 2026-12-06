@@ -1,0 +1,7 @@
+{"kind":"load","ms":1164.052847,"threads":1,"provider":"cpu","mode":"paced","version":"2.0.3"}
+{"kind":"warmup","round":0,"wav":"wav/librispeech-test-clean-1320-122617-0031.wav","samples":100560,"ms":428.029462,"decode_ms":420.905618,"steps":20,"text":"BRAVELY AND GENEROUSLY AS HE BATTLED IN MY BEHALF AND THIS AND MORE WILLI DARE IN HIS SERVICE"}
+{"kind":"warmup","round":1,"wav":"wav/librispeech-test-other-7902-96595-0013.wav","samples":67440,"ms":281.829231,"decode_ms":277.099003,"steps":13,"text":"THE MAN SHOOK HIS HEAD AND STARED AS IF HE DIDNT HAVE UNDERSTAND THE DRIFT OF WHAT SAID"}
+{"kind":"wav","round":0,"wav":"wav/librispeech-test-clean-1320-122617-0031.wav","samples":100560,"ms":6308.020846,"decode_ms":668.667155,"steps":20,"text":"BRAVELY AND GENEROUSLY AS HE BATTLED IN MY BEHALF AND THIS AND MORE WILLI DARE IN HIS SERVICE","eof_to_final_ms":21.118769,"first_partial_ms":834.721538}
+{"kind":"wav","round":0,"wav":"wav/librispeech-test-other-7902-96595-0013.wav","samples":67440,"ms":4250.310077,"decode_ms":445.193847,"steps":13,"text":"THE MAN SHOOK HIS HEAD AND STARED AS IF HE DIDNT HAVE UNDERSTAND THE DRIFT OF WHAT SAID","eof_to_final_ms":33.234077,"first_partial_ms":1135.092308}
+{"kind":"wav","round":0,"wav":"wav/aishell1-test-BAC009S0770W0483.wav","samples":65457,"ms":4112.590154,"decode_ms":430.250925,"steps":13,"text":"他的一举感动了四里八乡","eof_to_final_ms":20.911462,"first_partial_ms":1133.724000}
+{"kind":"memory","peak_rss_kib":220840,"end_pss_kib":170046}

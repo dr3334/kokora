@@ -1,0 +1,103 @@
+{
+  "elf": "experiments\\zipformer-titan1-mixed\\mnn\\w8a8\\profile\\..\\package\\lib\\libMNN.so",
+  "elf_build_id": "6e61d72ea07469ac0c50ec9ddb4e705974f06315",
+  "profiles": [
+    {
+      "profile": "mnn-six-w8-low.perf.data",
+      "record_cmd": "/system/bin/simpleperf record -e task-clock -f 2000 -o /data/local/tmp/zipformer-mnn-six-w8-low.hwEP1xNW/profile.data -- taskset 80 /data/local/tmp/zipformer-mnn-six-w8-low.hwEP1xNW/recognize /data/local/tmp/zipformer-mnn-six-w8-low.hwEP1xNW/model fast.list 1 1 0",
+      "arch": "aarch64",
+      "events": {
+        "task-clock": 30035
+      },
+      "all_samples": 30035,
+      "user_event_samples": 29199,
+      "kernel_samples": 836,
+      "other_event_user_samples": 0,
+      "library_samples": 27009,
+      "build_ids_from_profile": {
+        "/data/local/tmp/zipformer-mnn-six-w8-low.hwEP1xNW/lib/libMNN.so": "6e61d72ea07469ac0c50ec9ddb4e705974f06315"
+      },
+      "build_id_rejected_samples": 0,
+      "mmap_elf_rejected_samples": 0,
+      "no_decoded_instruction_samples": 0,
+      "library_decoded_samples": 27009,
+      "int8_samples": 23,
+      "int8_by_mnemonic": {
+        "smmla": 23
+      },
+      "unique_int8_vaddrs": 7,
+      "int8_by_vaddr": [
+        {
+          "vaddr": "0x20ecf0",
+          "samples": 6,
+          "ip_example": "0x7594b5ecf0",
+          "word": "4e8ba48f",
+          "mnemonic": "smmla",
+          "operands": "v15.4s, v4.16b, v11.16b"
+        },
+        {
+          "vaddr": "0x20ed00",
+          "samples": 4,
+          "ip_example": "0x7594b5ed00",
+          "word": "4e8ba4b3",
+          "mnemonic": "smmla",
+          "operands": "v19.4s, v5.16b, v11.16b"
+        },
+        {
+          "vaddr": "0x20ecfc",
+          "samples": 4,
+          "ip_example": "0x7594b5ecfc",
+          "word": "4e8aa4b2",
+          "mnemonic": "smmla",
+          "operands": "v18.4s, v5.16b, v10.16b"
+        },
+        {
+          "vaddr": "0x20ecf4",
+          "samples": 3,
+          "ip_example": "0x7594b5ecf4",
+          "word": "4e88a4b0",
+          "mnemonic": "smmla",
+          "operands": "v16.4s, v5.16b, v8.16b"
+        },
+        {
+          "vaddr": "0x20ecec",
+          "samples": 3,
+          "ip_example": "0x7594b5ecec",
+          "word": "4e8aa48e",
+          "mnemonic": "smmla",
+          "operands": "v14.4s, v4.16b, v10.16b"
+        },
+        {
+          "vaddr": "0x20ecf8",
+          "samples": 2,
+          "ip_example": "0x7594b5ecf8",
+          "word": "4e89a4b1",
+          "mnemonic": "smmla",
+          "operands": "v17.4s, v5.16b, v9.16b"
+        },
+        {
+          "vaddr": "0x20ece8",
+          "samples": 1,
+          "ip_example": "0x7594b5ece8",
+          "word": "4e89a48d",
+          "mnemonic": "smmla",
+          "operands": "v13.4s, v4.16b, v9.16b"
+        }
+      ],
+      "top_sampled_dsos": {
+        "/data/local/tmp/zipformer-mnn-six-w8-low.hwEP1xNW/lib/libMNN.so": 27009,
+        "/apex/com.android.runtime/lib64/bionic/libc.so": 1082,
+        "/data/local/tmp/zipformer-mnn-six-w8-low.hwEP1xNW/recognize": 482,
+        "/apex/com.android.runtime/lib64/bionic/libm.so": 335,
+        "/data/local/tmp/zipformer-mnn-six-w8-low.hwEP1xNW/lib/libMNN_Express.so": 214,
+        "/apex/com.android.runtime/bin/linker64": 62,
+        "/data/local/tmp/zipformer-mnn-six-w8-low.hwEP1xNW/lib/libc++_shared.so": 9,
+        "/system/lib64/libcrypto.so": 2,
+        "/system/lib64/android.hardware.graphics.bufferqueue@1.0.so": 1,
+        "[vdso]": 1,
+        "/system/lib64/liblzma.so": 1,
+        "/system/lib64/libunwindstack.so": 1
+      }
+    }
+  ]
+}

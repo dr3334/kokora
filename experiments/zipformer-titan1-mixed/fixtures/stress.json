@@ -1,0 +1,196 @@
+{
+  "mixed-precision/stress-1.wav": {
+    "samples": 1484710,
+    "seconds": 92.794375,
+    "ref": "他  的  义举  感动  了  四  里  八  乡 BRAVELY AND GENEROUSLY HAS HE BATTLED IN MY BEHALF AND THIS AND MORE WILL I DARE IN HIS SERVICE THE MAN SHOOK HIS HEAD AND STARED AS IF HE DIDN'T HALF UNDERSTAND THE DRIFT OF WHAT WAS SAID 加强  公共  交通  用地  综合  开开  发 COMB THE WOOL FOR THE WHITTAWS INDEED NO DOUBT NO DOUBT RETURNED MISTER LILBURN BUT IF THY RIGHT EYE OFFEND THEE PLUCK IT OUT AND CAST IT FROM THEE FOR IT IS PROFITABLE FOR THEE THAT ONE OF THY MEMBERS SHOULD PERISH AND NOT THAT THY WHOLE BODY SHOULD BE CAST INTO HELL 拥有  高山  滑雪  要求  的  八百  米  落差 FROM THE MANNER IN WHICH HE EXPRESSED HIMSELF WITH REGARD TO ROBERT HOLLAN NO MAN IN THE WHOLE RANGE OF HIS RECOLLECTIONS WILL BE LONGER REMEMBERED THAN HE HIS ENTHRALMENT WHILE UNDER HOLLAN WILL HARDLY EVER BE FORGOTTEN IF HE HAD PASSED INTO ANNIHILATION HE HERMON WISHED TO FOLLOW HIM THITHER AND ANNIHILATION CERTAINLY MEANT REDEMPTION FROM PAIN AND MISERY 因为  卷入  兴奋剂  丑闻 COTTON SHE PAUSED AND AS FOR THE HOUSEHOLD MATTERS MISSUS GREAVES MUST BE VERY PARTICULAR IN KEEPING HER ACCOUNTS WE MUST GO UPON AN ENTIRELY NEW PLAN 掌  趣  科技  三零零  三一五  一  度  超过  二百  倍 THEIR MASTERS SAID MISSUS NEVERBEND CHANGING HIS PISTOL TO HIS LEFT HAND BOB RAN OUT AND MOUNTED MILLER'S MARE",
+    "segments": [
+      {
+        "wav": "aishell1-test-BAC009S0770W0483.wav",
+        "text": "他  的  义举  感动  了  四  里  八  乡",
+        "start_sample": 0,
+        "pcm_samples": 65457
+      },
+      {
+        "wav": "librispeech-test-clean-1320-122617-0031.wav",
+        "text": "BRAVELY AND GENEROUSLY HAS HE BATTLED IN MY BEHALF AND THIS AND MORE WILL I DARE IN HIS SERVICE",
+        "start_sample": 68657,
+        "pcm_samples": 100560
+      },
+      {
+        "wav": "librispeech-test-other-7902-96595-0013.wav",
+        "text": "THE MAN SHOOK HIS HEAD AND STARED AS IF HE DIDN'T HALF UNDERSTAND THE DRIFT OF WHAT WAS SAID",
+        "start_sample": 172417,
+        "pcm_samples": 67440
+      },
+      {
+        "wav": "aishell1-test-BAC009S0914W0224.wav",
+        "text": "加强  公共  交通  用地  综合  开开  发",
+        "start_sample": 243057,
+        "pcm_samples": 87632
+      },
+      {
+        "wav": "librispeech-test-clean-2094-142345-0019.wav",
+        "text": "COMB THE WOOL FOR THE WHITTAWS INDEED",
+        "start_sample": 333889,
+        "pcm_samples": 42560
+      },
+      {
+        "wav": "librispeech-test-other-8280-266249-0028.wav",
+        "text": "NO DOUBT NO DOUBT RETURNED MISTER LILBURN BUT IF THY RIGHT EYE OFFEND THEE PLUCK IT OUT AND CAST IT FROM THEE FOR IT IS PROFITABLE FOR THEE THAT ONE OF THY MEMBERS SHOULD PERISH AND NOT THAT THY WHOLE BODY SHOULD BE CAST INTO HELL",
+        "start_sample": 379649,
+        "pcm_samples": 217760
+      },
+      {
+        "wav": "aishell1-test-BAC009S0912W0373.wav",
+        "text": "拥有  高山  滑雪  要求  的  八百  米  落差",
+        "start_sample": 600609,
+        "pcm_samples": 78609
+      },
+      {
+        "wav": "librispeech-test-clean-8463-287645-0002.wav",
+        "text": "FROM THE MANNER IN WHICH HE EXPRESSED HIMSELF WITH REGARD TO ROBERT HOLLAN NO MAN IN THE WHOLE RANGE OF HIS RECOLLECTIONS WILL BE LONGER REMEMBERED THAN HE HIS ENTHRALMENT WHILE UNDER HOLLAN WILL HARDLY EVER BE FORGOTTEN",
+        "start_sample": 682418,
+        "pcm_samples": 206720
+      },
+      {
+        "wav": "librispeech-test-other-5484-24318-0007.wav",
+        "text": "IF HE HAD PASSED INTO ANNIHILATION HE HERMON WISHED TO FOLLOW HIM THITHER AND ANNIHILATION CERTAINLY MEANT REDEMPTION FROM PAIN AND MISERY",
+        "start_sample": 892338,
+        "pcm_samples": 134320
+      },
+      {
+        "wav": "aishell1-test-BAC009S0901W0367.wav",
+        "text": "因为  卷入  兴奋剂  丑闻",
+        "start_sample": 1029858,
+        "pcm_samples": 43508
+      },
+      {
+        "wav": "librispeech-test-clean-1995-1826-0014.wav",
+        "text": "COTTON SHE PAUSED",
+        "start_sample": 1076566,
+        "pcm_samples": 40000
+      },
+      {
+        "wav": "librispeech-test-other-533-131562-0010.wav",
+        "text": "AND AS FOR THE HOUSEHOLD MATTERS MISSUS GREAVES MUST BE VERY PARTICULAR IN KEEPING HER ACCOUNTS WE MUST GO UPON AN ENTIRELY NEW PLAN",
+        "start_sample": 1119766,
+        "pcm_samples": 146880
+      },
+      {
+        "wav": "aishell1-test-BAC009S0765W0256.wav",
+        "text": "掌  趣  科技  三零零  三一五  一  度  超过  二百  倍",
+        "start_sample": 1269846,
+        "pcm_samples": 83984
+      },
+      {
+        "wav": "librispeech-test-clean-8455-210777-0010.wav",
+        "text": "THEIR MASTERS SAID MISSUS NEVERBEND",
+        "start_sample": 1357030,
+        "pcm_samples": 49600
+      },
+      {
+        "wav": "librispeech-test-other-7975-280084-0012.wav",
+        "text": "CHANGING HIS PISTOL TO HIS LEFT HAND BOB RAN OUT AND MOUNTED MILLER'S MARE",
+        "start_sample": 1409830,
+        "pcm_samples": 74880
+      }
+    ]
+  },
+  "mixed-precision/stress-2.wav": {
+    "samples": 1627872,
+    "seconds": 101.742,
+    "ref": "美国  东卡  罗莱纳  大学  和维  克森  林大  学  的  研究  者  认为 I FELT IT IN MY BONES WHEN I WOKE THIS MORNING THAT SOMETHING SPLENDID WAS GOING TO TURN UP BUT THE STONEWALL GANG IS BACKING WAYNE 以  住房  公积金  制度  为基  础 ON HUGE SILVER PLATTERS WERE PYRAMIDS OF TARTS AND CAKES AND RED WINE SPARKLED IN GLITTERING DECANTERS AT DESSERTS OR AT SOME EVENING PARTIES ICES ARE SCARCELY TO BE DISPENSED WITH 不  得  接入  公用  电信  网  使用  和  在国  内销  售 NOTHING MORE THAN YOU KNOW YOURSELF WELL YOU MIGHT HAVE HAD A WOMAN HERE SAID PRUDENCE AND IT WOULD HARDLY HAVE BEEN AMUSING FOR HER TO SEE TWO MORE ARRIVE 农业  产业  体系  更  趋  完善 THE PROBLEM WAS SOLVED HE THOUGHT NOT WITHOUT A FEELING OF PRIDE AND COMMENCED EXPERIMENTING WITH HIS TAIL AND FINS WITH SUCH ENTHUSIASM AND DELIGHT THAT SOME LITTLE TIME ELAPSED BEFORE MISTER WICKER'S VOICE BOOMED CLOSE BY 同比  增长  四  点  百分  之  三十五 THERE CERTAINLY WAS NO END TO IT AND EVEN RUTH WAS PHILADELPHIAN ENOUGH TO BELIEVE THAT A STREET OUGHT NOT TO HAVE ANY END OR ARCHITECTURAL POINT UPON WHICH THE WEARY EYE COULD REST DESPITE THE EARLINESS OF THE HOUR A SMALL CROWD HAD GATHERED IN THE STREET OUTSIDE AND THE HORRIBLE MENACING TRELAWNEY REFRAIN OF THE FIFTEEN HUNDRED VOTING MEN CAME IN A STEADY MONOTONOUS CHANT",
+    "segments": [
+      {
+        "wav": "aishell1-test-BAC009S0764W0343.wav",
+        "text": "美国  东卡  罗莱纳  大学  和维  克森  林大  学  的  研究  者  认为",
+        "start_sample": 0,
+        "pcm_samples": 108336
+      },
+      {
+        "wav": "librispeech-test-clean-4446-2275-0005.wav",
+        "text": "I FELT IT IN MY BONES WHEN I WOKE THIS MORNING THAT SOMETHING SPLENDID WAS GOING TO TURN UP",
+        "start_sample": 111536,
+        "pcm_samples": 71120
+      },
+      {
+        "wav": "librispeech-test-other-8131-117016-0044.wav",
+        "text": "BUT THE STONEWALL GANG IS BACKING WAYNE",
+        "start_sample": 185856,
+        "pcm_samples": 45600
+      },
+      {
+        "wav": "aishell1-test-BAC009S0907W0129.wav",
+        "text": "以  住房  公积金  制度  为基  础",
+        "start_sample": 234656,
+        "pcm_samples": 58160
+      },
+      {
+        "wav": "librispeech-test-clean-7021-85628-0010.wav",
+        "text": "ON HUGE SILVER PLATTERS WERE PYRAMIDS OF TARTS AND CAKES AND RED WINE SPARKLED IN GLITTERING DECANTERS",
+        "start_sample": 296016,
+        "pcm_samples": 128240
+      },
+      {
+        "wav": "librispeech-test-other-3538-142836-0024.wav",
+        "text": "AT DESSERTS OR AT SOME EVENING PARTIES ICES ARE SCARCELY TO BE DISPENSED WITH",
+        "start_sample": 427456,
+        "pcm_samples": 81360
+      },
+      {
+        "wav": "aishell1-test-BAC009S0905W0332.wav",
+        "text": "不  得  接入  公用  电信  网  使用  和  在国  内销  售",
+        "start_sample": 512016,
+        "pcm_samples": 101824
+      },
+      {
+        "wav": "librispeech-test-clean-5105-28240-0013.wav",
+        "text": "NOTHING MORE THAN YOU KNOW YOURSELF",
+        "start_sample": 617040,
+        "pcm_samples": 47360
+      },
+      {
+        "wav": "librispeech-test-other-3997-180297-0002.wav",
+        "text": "WELL YOU MIGHT HAVE HAD A WOMAN HERE SAID PRUDENCE AND IT WOULD HARDLY HAVE BEEN AMUSING FOR HER TO SEE TWO MORE ARRIVE",
+        "start_sample": 667600,
+        "pcm_samples": 144240
+      },
+      {
+        "wav": "aishell1-test-BAC009S0902W0189.wav",
+        "text": "农业  产业  体系  更  趋  完善",
+        "start_sample": 815040,
+        "pcm_samples": 77504
+      },
+      {
+        "wav": "librispeech-test-clean-2300-131720-0039.wav",
+        "text": "THE PROBLEM WAS SOLVED",
+        "start_sample": 895744,
+        "pcm_samples": 38160
+      },
+      {
+        "wav": "librispeech-test-other-4852-28319-0011.wav",
+        "text": "HE THOUGHT NOT WITHOUT A FEELING OF PRIDE AND COMMENCED EXPERIMENTING WITH HIS TAIL AND FINS WITH SUCH ENTHUSIASM AND DELIGHT THAT SOME LITTLE TIME ELAPSED BEFORE MISTER WICKER'S VOICE BOOMED CLOSE BY",
+        "start_sample": 937104,
+        "pcm_samples": 187120
+      },
+      {
+        "wav": "aishell1-test-BAC009S0766W0330.wav",
+        "text": "同比  增长  四  点  百分  之  三十五",
+        "start_sample": 1127424,
+        "pcm_samples": 59488
+      },
+      {
+        "wav": "librispeech-test-clean-4970-29095-0020.wav",
+        "text": "THERE CERTAINLY WAS NO END TO IT AND EVEN RUTH WAS PHILADELPHIAN ENOUGH TO BELIEVE THAT A STREET OUGHT NOT TO HAVE ANY END OR ARCHITECTURAL POINT UPON WHICH THE WEARY EYE COULD REST",
+        "start_sample": 1190112,
+        "pcm_samples": 197840
+      },
+      {
+        "wav": "librispeech-test-other-7105-2330-0016.wav",
+        "text": "DESPITE THE EARLINESS OF THE HOUR A SMALL CROWD HAD GATHERED IN THE STREET OUTSIDE AND THE HORRIBLE MENACING TRELAWNEY REFRAIN OF THE FIFTEEN HUNDRED VOTING MEN CAME IN A STEADY MONOTONOUS CHANT",
+        "start_sample": 1391152,
+        "pcm_samples": 236720
+      }
+    ]
+  }
+}

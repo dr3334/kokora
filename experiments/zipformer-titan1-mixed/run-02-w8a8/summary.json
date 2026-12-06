@@ -1,0 +1,386 @@
+{
+  "mnn-encoder-fp16": {
+    "gate_passed": false,
+    "is_reference": false,
+    "aligned_wavs_vs_ort_fp32": 36,
+    "quality": {
+      "librispeech-test-clean": {
+        "edits": 30,
+        "units": 208,
+        "rate_pct": 14.423076923076923
+      },
+      "librispeech-test-other": {
+        "edits": 78,
+        "units": 309,
+        "rate_pct": 25.24271844660194
+      },
+      "aishell1-test": {
+        "edits": 6,
+        "units": 168,
+        "rate_pct": 3.5714285714285716
+      }
+    },
+    "stress": {
+      "mixed-precision/stress-1.wav": {
+        "seconds": 92.794375,
+        "steps": 290,
+        "edits_vs_human": 66,
+        "units_in_human": 261,
+        "comparison_to_backend_reference": {
+          "same": false,
+          "distance": 4,
+          "reference_units": 245
+        },
+        "same_step_count": true
+      },
+      "mixed-precision/stress-2.wav": {
+        "seconds": 101.742,
+        "steps": 318,
+        "edits_vs_human": 53,
+        "units_in_human": 263,
+        "comparison_to_backend_reference": {
+          "same": false,
+          "distance": 11,
+          "reference_units": 241
+        },
+        "same_step_count": true
+      }
+    },
+    "iso_wav_ms": {
+      "n": 36,
+      "mean": 288.1831325555556,
+      "p50": 221.9115775,
+      "p95": 634.674231
+    },
+    "iso_wav_rtf": 0.041695790230795254,
+    "peak_rss_kib_including_stress": 285308,
+    "end_pss_kib_including_stress": [
+      253347
+    ],
+    "load_ms_including_same_preloaded_wavs": [
+      151.78277
+    ],
+    "model_bytes_including_vocab": 71714649,
+    "deployed_package_bytes": 76891489
+  },
+  "mnn-reference": {
+    "gate_passed": true,
+    "is_reference": true,
+    "aligned_wavs_vs_ort_fp32": 36,
+    "quality": {
+      "librispeech-test-clean": {
+        "edits": 30,
+        "units": 208,
+        "rate_pct": 14.423076923076923
+      },
+      "librispeech-test-other": {
+        "edits": 78,
+        "units": 309,
+        "rate_pct": 25.24271844660194
+      },
+      "aishell1-test": {
+        "edits": 6,
+        "units": 168,
+        "rate_pct": 3.5714285714285716
+      }
+    },
+    "stress": {
+      "mixed-precision/stress-1.wav": {
+        "seconds": 92.794375,
+        "steps": 290,
+        "edits_vs_human": 70,
+        "units_in_human": 261,
+        "comparison_to_backend_reference": {
+          "same": true,
+          "distance": 0,
+          "reference_units": 245
+        },
+        "same_step_count": true
+      },
+      "mixed-precision/stress-2.wav": {
+        "seconds": 101.742,
+        "steps": 318,
+        "edits_vs_human": 61,
+        "units_in_human": 263,
+        "comparison_to_backend_reference": {
+          "same": true,
+          "distance": 0,
+          "reference_units": 241
+        },
+        "same_step_count": true
+      }
+    },
+    "iso_wav_ms": {
+      "n": 36,
+      "mean": 386.93255344444447,
+      "p50": 299.64430749999997,
+      "p95": 872.3600575
+    },
+    "iso_wav_rtf": 0.05598335488554433,
+    "peak_rss_kib_including_stress": 414200,
+    "end_pss_kib_including_stress": [
+      382252
+    ],
+    "load_ms_including_same_preloaded_wavs": [
+      209.071077
+    ],
+    "model_bytes_including_vocab": 115603965,
+    "deployed_package_bytes": 120774453
+  },
+  "mnn-six-w8-low": {
+    "gate_passed": false,
+    "is_reference": false,
+    "aligned_wavs_vs_ort_fp32": 35,
+    "quality": {
+      "librispeech-test-clean": {
+        "edits": 31,
+        "units": 208,
+        "rate_pct": 14.903846153846153
+      },
+      "librispeech-test-other": {
+        "edits": 78,
+        "units": 309,
+        "rate_pct": 25.24271844660194
+      },
+      "aishell1-test": {
+        "edits": 6,
+        "units": 168,
+        "rate_pct": 3.5714285714285716
+      }
+    },
+    "stress": {
+      "mixed-precision/stress-1.wav": {
+        "seconds": 92.794375,
+        "steps": 290,
+        "edits_vs_human": 70,
+        "units_in_human": 261,
+        "comparison_to_backend_reference": {
+          "same": true,
+          "distance": 0,
+          "reference_units": 245
+        },
+        "same_step_count": true
+      },
+      "mixed-precision/stress-2.wav": {
+        "seconds": 101.742,
+        "steps": 318,
+        "edits_vs_human": 61,
+        "units_in_human": 263,
+        "comparison_to_backend_reference": {
+          "same": true,
+          "distance": 0,
+          "reference_units": 241
+        },
+        "same_step_count": true
+      }
+    },
+    "iso_wav_ms": {
+      "n": 36,
+      "mean": 372.3691475277778,
+      "p50": 285.9921155,
+      "p95": 841.29817325
+    },
+    "iso_wav_rtf": 0.0538762478083104,
+    "peak_rss_kib_including_stress": 403972,
+    "end_pss_kib_including_stress": [
+      371996
+    ],
+    "load_ms_including_same_preloaded_wavs": [
+      192.342692
+    ],
+    "model_bytes_including_vocab": 112214421,
+    "deployed_package_bytes": 117385749
+  },
+  "mnn-six-w8-normal": {
+    "gate_passed": false,
+    "is_reference": false,
+    "aligned_wavs_vs_ort_fp32": 35,
+    "quality": {
+      "librispeech-test-clean": {
+        "edits": 30,
+        "units": 208,
+        "rate_pct": 14.423076923076923
+      },
+      "librispeech-test-other": {
+        "edits": 78,
+        "units": 309,
+        "rate_pct": 25.24271844660194
+      },
+      "aishell1-test": {
+        "edits": 6,
+        "units": 168,
+        "rate_pct": 3.5714285714285716
+      }
+    },
+    "stress": {
+      "mixed-precision/stress-1.wav": {
+        "seconds": 92.794375,
+        "steps": 290,
+        "edits_vs_human": 70,
+        "units_in_human": 261,
+        "comparison_to_backend_reference": {
+          "same": true,
+          "distance": 0,
+          "reference_units": 245
+        },
+        "same_step_count": true
+      },
+      "mixed-precision/stress-2.wav": {
+        "seconds": 101.742,
+        "steps": 318,
+        "edits_vs_human": 61,
+        "units_in_human": 263,
+        "comparison_to_backend_reference": {
+          "same": true,
+          "distance": 0,
+          "reference_units": 241
+        },
+        "same_step_count": true
+      }
+    },
+    "iso_wav_ms": {
+      "n": 36,
+      "mean": 377.15586966666666,
+      "p50": 289.6735,
+      "p95": 861.38355775
+    },
+    "iso_wav_rtf": 0.05456881492848263,
+    "peak_rss_kib_including_stress": 406984,
+    "end_pss_kib_including_stress": [
+      375126
+    ],
+    "load_ms_including_same_preloaded_wavs": [
+      193.133231
+    ],
+    "model_bytes_including_vocab": 112214421,
+    "deployed_package_bytes": 117385749
+  },
+  "mnn-w8-low": {
+    "gate_passed": false,
+    "is_reference": false,
+    "aligned_wavs_vs_ort_fp32": 27,
+    "quality": {
+      "librispeech-test-clean": {
+        "edits": 29,
+        "units": 208,
+        "rate_pct": 13.942307692307692
+      },
+      "librispeech-test-other": {
+        "edits": 83,
+        "units": 309,
+        "rate_pct": 26.86084142394822
+      },
+      "aishell1-test": {
+        "edits": 6,
+        "units": 168,
+        "rate_pct": 3.5714285714285716
+      }
+    },
+    "stress": {
+      "mixed-precision/stress-1.wav": {
+        "seconds": 92.794375,
+        "steps": 290,
+        "edits_vs_human": 72,
+        "units_in_human": 261,
+        "comparison_to_backend_reference": {
+          "same": false,
+          "distance": 5,
+          "reference_units": 245
+        },
+        "same_step_count": true
+      },
+      "mixed-precision/stress-2.wav": {
+        "seconds": 101.742,
+        "steps": 318,
+        "edits_vs_human": 65,
+        "units_in_human": 263,
+        "comparison_to_backend_reference": {
+          "same": false,
+          "distance": 18,
+          "reference_units": 241
+        },
+        "same_step_count": true
+      }
+    },
+    "iso_wav_ms": {
+      "n": 36,
+      "mean": 241.85242519444444,
+      "p50": 183.68192299999998,
+      "p95": 539.6197500000001
+    },
+    "iso_wav_rtf": 0.03499242963421058,
+    "peak_rss_kib_including_stress": 245436,
+    "end_pss_kib_including_stress": [
+      213451
+    ],
+    "load_ms_including_same_preloaded_wavs": [
+      119.311693
+    ],
+    "model_bytes_including_vocab": 59931633,
+    "deployed_package_bytes": 65102961
+  },
+  "mnn-w8-normal": {
+    "gate_passed": false,
+    "is_reference": false,
+    "aligned_wavs_vs_ort_fp32": 31,
+    "quality": {
+      "librispeech-test-clean": {
+        "edits": 30,
+        "units": 208,
+        "rate_pct": 14.423076923076923
+      },
+      "librispeech-test-other": {
+        "edits": 81,
+        "units": 309,
+        "rate_pct": 26.21359223300971
+      },
+      "aishell1-test": {
+        "edits": 6,
+        "units": 168,
+        "rate_pct": 3.5714285714285716
+      }
+    },
+    "stress": {
+      "mixed-precision/stress-1.wav": {
+        "seconds": 92.794375,
+        "steps": 290,
+        "edits_vs_human": 69,
+        "units_in_human": 261,
+        "comparison_to_backend_reference": {
+          "same": false,
+          "distance": 4,
+          "reference_units": 245
+        },
+        "same_step_count": true
+      },
+      "mixed-precision/stress-2.wav": {
+        "seconds": 101.742,
+        "steps": 318,
+        "edits_vs_human": 57,
+        "units_in_human": 263,
+        "comparison_to_backend_reference": {
+          "same": false,
+          "distance": 6,
+          "reference_units": 241
+        },
+        "same_step_count": true
+      }
+    },
+    "iso_wav_ms": {
+      "n": 36,
+      "mean": 356.7550748611111,
+      "p50": 275.960269,
+      "p95": 797.10290425
+    },
+    "iso_wav_rtf": 0.05161712496241579,
+    "peak_rss_kib_including_stress": 298348,
+    "end_pss_kib_including_stress": [
+      266424
+    ],
+    "load_ms_including_same_preloaded_wavs": [
+      118.225847
+    ],
+    "model_bytes_including_vocab": 59931633,
+    "deployed_package_bytes": 65102961
+  }
+}

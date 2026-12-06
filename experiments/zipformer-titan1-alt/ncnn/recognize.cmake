@@ -1,0 +1,11 @@
+# Load via CMAKE_PROJECT_sherpa-ncnn_INCLUDE; link the official static core.
+function(add_zipformer_recognize)
+  add_executable(recognize "${NCNN_BENCH_SOURCE}")
+  target_compile_features(recognize PRIVATE cxx_std_17)
+  target_include_directories(recognize PRIVATE "${CMAKE_SOURCE_DIR}")
+  target_link_libraries(recognize PRIVATE sherpa-ncnn-core)
+  if(ANDROID)
+    target_link_libraries(recognize PRIVATE android log)
+  endif()
+endfunction()
+cmake_language(DEFER CALL add_zipformer_recognize)

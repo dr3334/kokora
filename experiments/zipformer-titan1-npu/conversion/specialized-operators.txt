@@ -1,0 +1,93 @@
+Add 149 [((('float', 'float'), ('float',)), 129), ((('int64', 'int64'), ('int64',)), 20)]
+  /Add_165  [('/Unsqueeze_367_output_0', ('int64', [8, 1]), None), ('/Unsqueeze_368_output_0', ('int64', [1, 1]), None)] [('/Add_165_output_0', ('int64', [8, 1]))] {}
+  /Add_147  [('/Unsqueeze_333_output_0', ('int64', [8, 1]), None), ('/Unsqueeze_334_output_0', ('int64', [1, 1]), None)] [('/Add_147_output_0', ('int64', [8, 1]))] {}
+  /Add_129  [('/Unsqueeze_284_output_0', ('int64', [2, 1]), [[1], [2]]), ('/Unsqueeze_285_output_0', ('int64', [1, 1]), None)] [('/Add_129_output_0', ('int64', [2, 1]))] {}
+Cast 20 [((('int64',), ('float',)), 20)]
+  /Cast_47  [('/Add_165_output_0', ('int64', [8, 1]), None)] [('/Cast_47_output_0', ('float', [8, 1]))] {'to': 1}
+  /Cast_45  [('/Unsqueeze_365_output_0', ('int64', [1, 1]), None)] [('/Cast_45_output_0', ('float', [1, 1]))] {'to': 1}
+  /Cast_42  [('/Add_147_output_0', ('int64', [8, 1]), None)] [('/Cast_42_output_0', ('float', [8, 1]))] {'to': 1}
+Concat 85 [((('float', 'float'), ('float',)), 80), ((('int64', 'int64'), ('int64',)), 5)]
+  /Concat  [('/Gather_3_output_0', ('float', [64, 1, 192]), None), ('/Slice_1_output_0', ('float', [16, 1, 192]), None)] [('/Concat_output_0', ('float', [80, 1, 192]))] {'axis': 0}
+  /Concat_1  [('/Gather_4_output_0', ('float', [64, 1, 96]), None), ('/Slice_2_output_0', ('float', [16, 1, 96]), None)] [('/Concat_1_output_0', ('float', [80, 1, 96]))] {'axis': 0}
+  /Concat_13  [('/Gather_6_output_0', ('float', [1, 256, 30]), None), ('/Mul_7_output_0', ('float', [1, 256, 16]), None)] [('/Concat_13_output_0', ('float', [1, 256, 46]))] {'axis': 2}
+Conv 63 [((('float', 'float', 'float'), ('float',)), 63)]
+  /encoder_embed/conv/conv.0/Conv  [('/encoder_embed/Unsqueeze_output_0', ('float', [1, 1, 39, 80]), None), ('encoder.encoder_embed.conv.0.weight', ('float', [8, 1, 3, 3]), None), ('encoder.encoder_embed.conv.0.bias', ('float', [8]), None)] [('/encoder_embed/conv/conv.0/Conv_output_0', ('float', [1, 8, 37, 80]))] {'auto_pad': b'NOTSET', 'dilations': [1, 1], 'group': 1, 'kernel_shape': [3, 3], 'pads': [0, 1, 0, 1], 'strides': [1, 1]}
+  /encoder_embed/conv/conv.3/Conv  [('/encoder_embed/conv/conv.2/Mul_output_0', ('float', [1, 8, 37, 80]), None), ('encoder.encoder_embed.conv.3.weight', ('float', [32, 8, 3, 3]), None), ('encoder.encoder_embed.conv.3.bias', ('float', [32]), None)] [('/encoder_embed/conv/conv.3/Conv_output_0', ('float', [1, 32, 18, 39]))] {'auto_pad': b'NOTSET', 'dilations': [1, 1], 'group': 1, 'kernel_shape': [3, 3], 'pads': [0, 0, 0, 0], 'strides': [2, 2]}
+  /encoder_embed/conv/conv.6/Conv  [('/encoder_embed/conv/conv.5/Mul_output_0', ('float', [1, 32, 18, 39]), None), ('encoder.encoder_embed.conv.6.weight', ('float', [128, 32, 3, 3]), None), ('encoder.encoder_embed.conv.6.bias', ('float', [128]), None)] [('/encoder_embed/conv/conv.6/Conv_output_0', ('float', [1, 128, 16, 19]))] {'auto_pad': b'NOTSET', 'dilations': [1, 1], 'group': 1, 'kernel_shape': [3, 3], 'pads': [0, 0, 0, 0], 'strides': [1, 2]}
+CumSum 10 [((('float', 'int32'), ('float',)), 10)]
+  /CumSum  [('/Add_output_0', ('float', [16, 1, 256]), None), ('/Constant_636_output_0', ('int32', []), 0)] [('/CumSum_output_0', ('float', [16, 1, 256]))] {'exclusive': 0, 'reverse': 0}
+  /CumSum_1  [('/Add_18_output_0', ('float', [16, 1, 256]), None), ('/Constant_636_output_0', ('int32', []), 0)] [('/CumSum_1_output_0', ('float', [16, 1, 256]))] {'exclusive': 0, 'reverse': 0}
+  /CumSum_2  [('/Add_36_output_0', ('float', [8, 1, 256]), None), ('/Constant_636_output_0', ('int32', []), 0)] [('/CumSum_2_output_0', ('float', [8, 1, 256]))] {'exclusive': 0, 'reverse': 0}
+Expand 4 [((('float', 'int64'), ('float',)), 4)]
+  /upsample/Expand  [('/upsample/Unsqueeze_output_0', ('float', [8, 1, 1, 256]), None), ('/upsample/Where_output_0', ('int64', [4]), [8, 2, 1, 256])] [('/upsample/Expand_output_0', ('float', [8, 2, 1, 256]))] {}
+  /upsample_1/Expand  [('/upsample_1/Unsqueeze_output_0', ('float', [4, 1, 1, 256]), None), ('/upsample_1/Where_output_0', ('int64', [4]), [4, 4, 1, 256])] [('/upsample_1/Expand_output_0', ('float', [4, 4, 1, 256]))] {}
+  /upsample_2/Expand  [('/upsample_2/Unsqueeze_output_0', ('float', [2, 1, 1, 256]), None), ('/upsample_2/Where_output_0', ('int64', [4]), [2, 8, 1, 256])] [('/upsample_2/Expand_output_0', ('float', [2, 8, 1, 256]))] {}
+Gather 80 [((('float', 'int64'), ('float',)), 70), ((('int64', 'int64'), ('int64',)), 10)]
+  /Gather_194  [('cached_len_4', ('int64', [2, 1]), None), ('/encoder_embed/Constant_output_0', ('int64', []), 1)] [('/Gather_194_output_0', ('int64', [1]))] {'axis': 0}
+  /Gather_195  [('cached_avg_4', ('float', [2, 1, 256]), None), ('/encoder_embed/Constant_output_0', ('int64', []), 1)] [('/Gather_195_output_0', ('float', [1, 256]))] {'axis': 0}
+  /Gather_173  [('cached_len_4', ('int64', [2, 1]), None), ('/upsample_3/Constant_output_0', ('int64', []), 0)] [('/Gather_173_output_0', ('int64', [1]))] {'axis': 0}
+GatherElements 10 [((('float', 'int64'), ('float',)), 10)]
+  /GatherElements  [('/Reshape_5_output_0', ('float', [64, 95]), None), ('/Add_7_output_0', ('int64', [64, 80]), None)] [('/GatherElements_output_0', ('float', [64, 80]))] {'axis': 1}
+  /GatherElements_1  [('/Reshape_16_output_0', ('float', [64, 95]), None), ('/Add_25_output_0', ('int64', [64, 80]), None)] [('/GatherElements_1_output_0', ('float', [64, 80]))] {'axis': 1}
+  /GatherElements_2  [('/Reshape_27_output_0', ('float', [32, 47]), None), ('/Add_43_output_0', ('int64', [32, 40]), None)] [('/GatherElements_2_output_0', ('float', [32, 40]))] {'axis': 1}
+Gemm 92 [((('float', 'float', 'float'), ('float',)), 92)]
+  /encoder_embed/out/MatMul/MatMulAddFusion  [('gemm_input_reshape_arg', ('float', [16, 2432]), None), ('onnx::MatMul_4839', ('float', [2432, 256]), None), ('encoder.encoder_embed.out.bias', ('float', [256]), None)] [('gemm_output_reshape_arg', ('float', [16, 256]))] {'transA': 0, 'transB': 0, 'alpha': 1.0, 'beta': 1.0}
+  /feed_forward1/in_proj/MatMul/MatMulAddFusion  [('gemm_input_reshape_arg_token_1', ('float', [16, 256]), None), ('onnx::MatMul_4841', ('float', [256, 768]), None), ('encoder.encoders.0.layers.0.feed_forward1.in_proj.bias', ('float', [768]), None)] [('gemm_output_reshape_arg_token_4', ('float', [16, 768]))] {'transA': 0, 'transB': 0, 'alpha': 1.0, 'beta': 1.0}
+  /feed_forward1/out_proj/MatMul/MatMulAddFusion  [('gemm_input_reshape_arg_token_7', ('float', [16, 768]), None), ('onnx::MatMul_4842', ('float', [768, 256]), None), ('encoder.encoders.0.layers.0.feed_forward1.out_proj.bias', ('float', [256]), None)] [('gemm_output_reshape_arg_token_10', ('float', [16, 256]))] {'transA': 0, 'transB': 0, 'alpha': 1.0, 'beta': 1.0}
+MatMul 60 [((('float', 'float'), ('float',)), 60)]
+  /proj/MatMul  [('/Mul_2_output_0', ('float', [16, 1, 256]), None), ('onnx::MatMul_4844', ('float', [256, 256]), None)] [('/proj/MatMul_output_0', ('float', [16, 1, 256]))] {}
+  /MatMul_1  [('/Transpose_2_output_0', ('float', [1, 4, 16, 48]), None), ('/Transpose_4_output_0', ('float', [1, 4, 48, 80]), None)] [('/MatMul_1_output_0', ('float', [1, 4, 16, 80]))] {}
+  /MatMul  [('/Transpose_3_output_0', ('float', [1, 4, 16, 4]), None), ('/Transpose_5_output_0', ('float', [1, 4, 4, 95]), None)] [('/MatMul_output_0', ('float', [1, 4, 16, 95]))] {}
+Mul 143 [((('float', 'float'), ('float',)), 143)]
+  /Mul_99  [('/Gather_195_output_0', ('float', [1, 256]), None), ('/Cast_45_output_0', ('float', [1, 1]), None)] [('/Mul_99_output_0', ('float', [1, 256]))] {}
+  /Mul_88  [('/Gather_174_output_0', ('float', [1, 256]), None), ('/Cast_40_output_0', ('float', [1, 1]), None)] [('/Mul_88_output_0', ('float', [1, 256]))] {}
+  /Mul_77  [('/Gather_152_output_0', ('float', [1, 256]), None), ('/Cast_35_output_0', ('float', [1, 1]), None)] [('/Mul_77_output_0', ('float', [1, 256]))] {}
+Pow 10 [((('float', 'float'), ('float',)), 10)]
+  /norm_final/Pow  [('/norm_final/Add_output_0', ('float', [16, 1, 1]), None), ('/norm_final_1/Constant_1_output_0', ('float', []), -0.5)] [('/norm_final/Pow_output_0', ('float', [16, 1, 1]))] {}
+  /norm_final_1/Pow  [('/norm_final_1/Add_output_0', ('float', [16, 1, 1]), None), ('/norm_final_1/Constant_1_output_0', ('float', []), -0.5)] [('/norm_final_1/Pow_output_0', ('float', [16, 1, 1]))] {}
+  /norm_final_2/Pow  [('/norm_final_2/Add_output_0', ('float', [8, 1, 1]), None), ('/norm_final_1/Constant_1_output_0', ('float', []), -0.5)] [('/norm_final_2/Pow_output_0', ('float', [8, 1, 1]))] {}
+Reciprocal 10 [((('float',), ('float',)), 10)]
+  /Reciprocal_9  [('/Cast_47_output_0', ('float', [8, 1]), None)] [('/Reciprocal_9_output_0', ('float', [8, 1]))] {}
+  /Reciprocal_8  [('/Cast_42_output_0', ('float', [8, 1]), None)] [('/Reciprocal_8_output_0', ('float', [8, 1]))] {}
+  /Reciprocal_7  [('/Cast_37_output_0', ('float', [2, 1]), None)] [('/Reciprocal_7_output_0', ('float', [2, 1]))] {}
+ReduceMean 10 [((('float',), ('float',)), 10)]
+  /norm_final/ReduceMean  [('/norm_final/Mul_output_0', ('float', [16, 1, 256]), None)] [('/norm_final/ReduceMean_output_0', ('float', [16, 1, 1]))] {'axes': [-1], 'keepdims': 1}
+  /norm_final_1/ReduceMean  [('/norm_final_1/Mul_output_0', ('float', [16, 1, 256]), None)] [('/norm_final_1/ReduceMean_output_0', ('float', [16, 1, 1]))] {'axes': [-1], 'keepdims': 1}
+  /norm_final_2/ReduceMean  [('/norm_final_2/Mul_output_0', ('float', [8, 1, 256]), None)] [('/norm_final_2/ReduceMean_output_0', ('float', [8, 1, 1]))] {'axes': [-1], 'keepdims': 1}
+ReduceSum 10 [((('float', 'int64'), ('float',)), 10)]
+  /downsample/ReduceSum  [('/downsample/Mul_output_0', ('float', [8, 2, 1, 256]), None), ('/Constant_246_output_0', ('int64', [1]), [-1])] [('/downsample/ReduceSum_output_0', ('float', [8, 2, 1, 1]))] {'keepdims': 1, 'noop_with_empty_axes': 0}
+  /downsample/ReduceSum_1  [('/downsample/Mul_1_output_0', ('float', [8, 2, 1, 256]), None), ('/Constant_489_output_0', ('int64', [1]), [1])] [('/downsample/ReduceSum_1_output_0', ('float', [8, 1, 256]))] {'keepdims': 0, 'noop_with_empty_axes': 0}
+  /downsample_1/ReduceSum  [('/downsample_1/Mul_output_0', ('float', [4, 4, 1, 256]), None), ('/Constant_246_output_0', ('int64', [1]), [-1])] [('/downsample_1/ReduceSum_output_0', ('float', [4, 4, 1, 1]))] {'keepdims': 1, 'noop_with_empty_axes': 0}
+Reshape 273 [((('float', 'int64'), ('float',)), 273)]
+  /encoder_embed/Reshape_new_reshape  [('/encoder_embed/Transpose_output_0', ('float', [1, 16, 128, 19]), None), ('/encoder_embed/Reshape_new_shape', ('int64', [2]), [16, 2432])] [('gemm_input_reshape_arg', ('float', [16, 2432]))] {}
+  gemm_output_reshape  [('gemm_output_reshape_arg', ('float', [16, 256]), None), ('gemm_output_shape', ('int64', [3]), [1, 16, 256])] [('/encoder_embed/out/Add_output_0', ('float', [1, 16, 256]))] {}
+  gemm_input_reshape_token_2  [('/Transpose_output_0', ('float', [16, 1, 256]), None), ('gemm_input_shape_token_0', ('int64', [2]), [16, 256])] [('gemm_input_reshape_arg_token_1', ('float', [16, 256]))] {}
+Sigmoid 73 [((('float',), ('float',)), 73)]
+  /encoder_embed/conv/conv.2/Sigmoid  [('/encoder_embed/conv/conv.2/Sub_output_0', ('float', [1, 8, 37, 80]), None)] [('/encoder_embed/conv/conv.2/Sigmoid_output_0', ('float', [1, 8, 37, 80]))] {}
+  /encoder_embed/conv/conv.5/Sigmoid  [('/encoder_embed/conv/conv.5/Sub_output_0', ('float', [1, 32, 18, 39]), None)] [('/encoder_embed/conv/conv.5/Sigmoid_output_0', ('float', [1, 32, 18, 39]))] {}
+  /encoder_embed/conv/conv.8/Sigmoid  [('/encoder_embed/conv/conv.8/Sub_output_0', ('float', [1, 128, 16, 19]), None)] [('/encoder_embed/conv/conv.8/Sigmoid_output_0', ('float', [1, 128, 16, 19]))] {}
+Slice 94 [((('float', 'int64', 'int64', 'int64', 'int64'), ('float',)), 94)]
+  /Slice_1  [('/in_proj/Add_output_0', ('float', [16, 1, 496]), None), ('/Constant_387_output_0', ('int64', [1]), [192]), ('/Constant_761_output_0', ('int64', [1]), [384]), ('/Constant_632_output_0', ('int64', [1]), [2]), ('/Constant_489_output_0', ('int64', [1]), [1])] [('/Slice_1_output_0', ('float', [16, 1, 192]))] {}
+  /Slice  [('/in_proj/Add_output_0', ('float', [16, 1, 496]), None), ('onnx::Unsqueeze_2697', ('int64', [1]), [0]), ('/Constant_387_output_0', ('int64', [1]), [192]), ('/Constant_632_output_0', ('int64', [1]), [2]), ('/Constant_489_output_0', ('int64', [1]), [1])] [('/Slice_output_0', ('float', [16, 1, 192]))] {}
+  /Slice_3  [('/in_proj/Add_output_0', ('float', [16, 1, 496]), None), ('/Constant_580_output_0', ('int64', [1]), [480]), ('/Constant_435_output_0', ('int64', [1]), [9223372036854775807]), ('/Constant_632_output_0', ('int64', [1]), [2]), ('/Constant_489_output_0', ('int64', [1]), [1])] [('/Slice_3_output_0', ('float', [16, 1, 16]))] {}
+Softmax 15 [((('float',), ('float',)), 15)]
+  /Softmax  [('/Reshape_7_output_0', ('float', [4, 16, 80]), None)] [('/Softmax_output_0', ('float', [4, 16, 80]))] {'axis': -1}
+  /Softmax_1  [('/Reshape_18_output_0', ('float', [4, 16, 80]), None)] [('/Softmax_1_output_0', ('float', [4, 16, 80]))] {'axis': -1}
+  /downsample/Softmax  [('/downsample/ReduceSum_output_0', ('float', [8, 2, 1, 1]), None)] [('/downsample/Softmax_output_0', ('float', [8, 2, 1, 1]))] {'axis': 1}
+Split 20 [((('float',), ('float', 'float')), 20)]
+  /Split  [('/pointwise_conv1/Conv_output_0', ('float', [1, 512, 16]), None)] [('/Split_output_0', ('float', [1, 256, 16])), ('/Split_output_1', ('float', [1, 256, 16]))] {'axis': 1}
+  /Split_1  [('/pointwise_conv1_1/Conv_output_0', ('float', [1, 512, 16]), None)] [('/Split_1_output_0', ('float', [1, 256, 16])), ('/Split_1_output_1', ('float', [1, 256, 16]))] {'axis': 1}
+  /Split_2  [('/pointwise_conv1_2/Conv_output_0', ('float', [1, 512, 16]), None)] [('/Split_2_output_0', ('float', [1, 256, 16])), ('/Split_2_output_1', ('float', [1, 256, 16]))] {'axis': 1}
+Sub 63 [((('float', 'float'), ('float',)), 63)]
+  /encoder_embed/conv/conv.2/Sub  [('/encoder_embed/conv/conv.0/Conv_output_0', ('float', [1, 8, 37, 80]), None), ('/feed_forward1/activation_2/Constant_output_0', ('float', []), 1.0)] [('/encoder_embed/conv/conv.2/Sub_output_0', ('float', [1, 8, 37, 80]))] {}
+  /encoder_embed/conv/conv.5/Sub  [('/encoder_embed/conv/conv.3/Conv_output_0', ('float', [1, 32, 18, 39]), None), ('/feed_forward1/activation_2/Constant_output_0', ('float', []), 1.0)] [('/encoder_embed/conv/conv.5/Sub_output_0', ('float', [1, 32, 18, 39]))] {}
+  /encoder_embed/conv/conv.8/Sub  [('/encoder_embed/conv/conv.6/Conv_output_0', ('float', [1, 128, 16, 19]), None), ('/feed_forward1/activation_2/Constant_output_0', ('float', []), 1.0)] [('/encoder_embed/conv/conv.8/Sub_output_0', ('float', [1, 128, 16, 19]))] {}
+Transpose 113 [((('float',), ('float',)), 113)]
+  /encoder_embed/Transpose  [('/encoder_embed/conv/conv.8/Mul_output_0', ('float', [1, 128, 16, 19]), None)] [('/encoder_embed/Transpose_output_0', ('float', [1, 16, 128, 19]))] {'perm': [0, 2, 1, 3]}
+  /Transpose  [('/encoder_embed/out/Add_output_0', ('float', [1, 16, 256]), None)] [('/Transpose_output_0', ('float', [16, 1, 256]))] {'perm': [1, 0, 2]}
+  /Transpose_4  [('/Reshape_2_output_0', ('float', [80, 1, 4, 48]), None)] [('/Transpose_4_output_0', ('float', [1, 4, 48, 80]))] {'perm': [1, 2, 3, 0]}
+Unsqueeze 115 [((('float', 'int64'), ('float',)), 85), ((('int64', 'int64'), ('int64',)), 30)]
+  /Unsqueeze_368  [('/Gather_194_output_0', ('int64', [1]), None), ('onnx::Unsqueeze_2697', ('int64', [1]), [0])] [('/Unsqueeze_368_output_0', ('int64', [1, 1]))] {}
+  /Unsqueeze_369  [('/Reciprocal_9_output_0', ('float', [8, 1]), None), ('/Constant_632_output_0', ('int64', [1]), [2])] [('/Unsqueeze_369_output_0', ('float', [8, 1, 1]))] {}
+  /Unsqueeze_365  [('/Gather_194_output_0', ('int64', [1]), None), ('/Constant_489_output_0', ('int64', [1]), [1])] [('/Unsqueeze_365_output_0', ('int64', [1, 1]))] {}
+Total missing: 0

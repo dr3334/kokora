@@ -1,0 +1,161 @@
+-- CMAKE_EXPORT_COMPILE_COMMANDS: ON
+-- BUILD_SHARED_LIBS OFF
+-- SHERPA_NCNN_ENABLE_PYTHON OFF
+-- SHERPA_NCNN_ENABLE_PORTAUDIO OFF
+-- SHERPA_NCNN_ENABLE_JNI OFF
+-- SHERPA_NCNN_ENABLE_BINARY OFF
+-- SHERPA_NCNN_ENABLE_TEST OFF
+-- SHERPA_NCNN_ENABLE_C_API ON
+-- SHERPA_NCNN_ENABLE_GENERATE_INT8_SCALE_TABLE OFF
+-- SHERPA_NCNN_ENABLE_FFMPEG_EXAMPLES OFF
+-- SHERPA_NCNN_ENABLE_WASM OFF
+-- SHERPA_NCNN_ENABLE_WASM_FOR_NODEJS OFF
+-- CMAKE_BUILD_TYPE: Release
+-- Downloading kaldi-native-fbank from https://github.com/csukuangfj/kaldi-native-fbank/archive/refs/tags/v1.21.5.tar.gz
+CMake Warning (dev) at C:/Users/local/AppData/Local/Android/Sdk/cmake/3.31.6/share/cmake-3.31/Modules/FetchContent.cmake:1953 (message):
+  Calling FetchContent_Populate(kaldi_native_fbank) is deprecated, call
+  FetchContent_MakeAvailable(kaldi_native_fbank) instead.  Policy CMP0169 can
+  be set to OLD to allow FetchContent_Populate(kaldi_native_fbank) to be
+  called directly for now, but the ability to call it with declared details
+  will be removed completely in a future version.
+Call Stack (most recent call first):
+  cmake/kaldi-native-fbank.cmake:42 (FetchContent_Populate)
+  cmake/kaldi-native-fbank.cmake:74 (download_kaldi_native_fbank)
+  CMakeLists.txt:185 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- kaldi-native-fbank is downloaded to D:/kokora/experiments/zipformer-titan1-alt/ncnn/runtime/build-android/_deps/kaldi_native_fbank-src
+-- kaldi-native-fbank's binary dir is D:/kokora/experiments/zipformer-titan1-alt/ncnn/runtime/build-android/_deps/kaldi_native_fbank-build
+CMake Deprecation Warning at D:/kokora/experiments/zipformer-titan1-alt/ncnn/runtime/build-android/_deps/kaldi_native_fbank-src/CMakeLists.txt:28 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+-- CMAKE_BUILD_TYPE: Release
+-- CMAKE_EXPORT_COMPILE_COMMANDS: ON
+-- BUILD_SHARED_LIBS: OFF
+-- KALDI_NATIVE_FBANK_BUILD_TESTS: OFF
+-- KALDI_NATIVE_FBANK_BUILD_PYTHON: OFF
+-- KALDI_NATIVE_FBANK_ENABLE_CHECK: OFF
+-- KALDI_NATIVE_FBANK_ENABLE_CHECK: OFF
+-- CMAKE_CXX_FLAGS: -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  
+-- CMAKE_INSTALL_PREFIX: C:/Program Files (x86)/sherpa-ncnn
+-- Downloading kissfft from https://github.com/mborgerding/kissfft/archive/febd4caeed32e33ad8b2e0bb5ea77542c40f18ec.zip
+-- kissfft is downloaded to D:/kokora/experiments/zipformer-titan1-alt/ncnn/runtime/build-android/_deps/kissfft-src
+-- kissfft's binary dir is D:/kokora/experiments/zipformer-titan1-alt/ncnn/runtime/build-android/_deps/kissfft-build
+CMake Deprecation Warning at D:/kokora/experiments/zipformer-titan1-alt/ncnn/runtime/build-android/_deps/kissfft-src/CMakeLists.txt:35 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+-- Building KissFFT with datatype: float
+-- Building static library
+-- PKGINCLUDEDIR is /kissfft
+-- Disable building Python
+CMake Warning (dev) at C:/Users/local/AppData/Local/Android/Sdk/cmake/3.31.6/share/cmake-3.31/Modules/FetchContent.cmake:1953 (message):
+-- Downloading kaldifst from https://github.com/k2-fsa/kaldifst/archive/refs/tags/v1.7.17.tar.gz
+  Calling FetchContent_Populate(kaldifst) is deprecated, call
+  FetchContent_MakeAvailable(kaldifst) instead.  Policy CMP0169 can be set to
+  OLD to allow FetchContent_Populate(kaldifst) to be called directly for now,
+  but the ability to call it with declared details will be removed completely
+  in a future version.
+Call Stack (most recent call first):
+  cmake/kaldifst.cmake:39 (FetchContent_Populate)
+  cmake/kaldifst.cmake:75 (download_kaldifst)
+  CMakeLists.txt:186 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- kaldifst is downloaded to D:/kokora/experiments/zipformer-titan1-alt/ncnn/runtime/build-android/_deps/kaldifst-src
+-- kaldifst's binary dir is D:/kokora/experiments/zipformer-titan1-alt/ncnn/runtime/build-android/_deps/kaldifst-build
+-- CMAKE_BUILD_TYPE: Release
+-- CMAKE_BUILD_TYPE: Release
+-- CMAKE_INSTALL_PREFIX: C:/Program Files (x86)/sherpa-ncnn
+-- BUILD_SHARED_LIBS OFF
+-- C++ Standard version: 17
+-- CMAKE_CXX_FLAGS: -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  
+-- Downloading openfst from https://github.com/csukuangfj/openfst/archive/refs/tags/sherpa-onnx-2024-06-19.tar.gz
+CMake Warning (dev) at C:/Users/local/AppData/Local/Android/Sdk/cmake/3.31.6/share/cmake-3.31/Modules/FetchContent.cmake:1953 (message):
+  Calling FetchContent_Populate(openfst) is deprecated, call
+  FetchContent_MakeAvailable(openfst) instead.  Policy CMP0169 can be set to
+  OLD to allow FetchContent_Populate(openfst) to be called directly for now,
+  but the ability to call it with declared details will be removed completely
+  in a future version.
+Call Stack (most recent call first):
+  cmake/openfst.cmake:67 (FetchContent_Populate)
+  cmake/openfst.cmake:111 (download_openfst)
+  D:/kokora/experiments/zipformer-titan1-alt/ncnn/runtime/build-android/_deps/kaldifst-src/CMakeLists.txt:98 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- openfst is downloaded to D:/kokora/experiments/zipformer-titan1-alt/ncnn/runtime/build-android/_deps/openfst-src
+-- Failed to find all ICU components (missing: ICU_LIBRARY data i18n io test tu uc) (found version "76.1")
+CMake Deprecation Warning at D:/kokora/experiments/zipformer-titan1-alt/ncnn/runtime/build-android/_deps/openfst-src/CMakeLists.txt:15 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+-- Downloading ncnn from https://github.com/Tencent/ncnn/archive/c4193aadbbb56582aa87b1850dd3d98fb8fd936d.zip
+CMake Warning (dev) at C:/Users/local/AppData/Local/Android/Sdk/cmake/3.31.6/share/cmake-3.31/Modules/FetchContent.cmake:1953 (message):
+  Calling FetchContent_Populate(ncnn) is deprecated, call
+  FetchContent_MakeAvailable(ncnn) instead.  Policy CMP0169 can be set to OLD
+  to allow FetchContent_Populate(ncnn) to be called directly for now, but the
+  ability to call it with declared details will be removed completely in a
+  future version.
+Call Stack (most recent call first):
+  cmake/ncnn.cmake:196 (FetchContent_Populate)
+  cmake/ncnn.cmake:205 (download_ncnn)
+  CMakeLists.txt:187 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- ncnn is downloaded to D:/kokora/experiments/zipformer-titan1-alt/ncnn/runtime/build-android/_deps/ncnn-src
+-- ncnn's binary dir is D:/kokora/experiments/zipformer-titan1-alt/ncnn/runtime/build-android/_deps/ncnn-build
+-- CMAKE_TOOLCHAIN_FILE = C:/Users/local/AppData/Local/Android/Sdk/ndk/28.1.13356709/build/cmake/android.toolchain.cmake
+-- CMAKE_INSTALL_PREFIX = C:/Program Files (x86)/sherpa-ncnn
+-- NCNN_VERSION_STRING = 1.0.20261204
+-- Target arch: arm 64bit
+-- Downloading json from https://github.com/nlohmann/json/archive/refs/tags/v3.12.0.tar.gz
+CMake Warning (dev) at C:/Users/local/AppData/Local/Android/Sdk/cmake/3.31.6/share/cmake-3.31/Modules/FetchContent.cmake:1953 (message):
+  Calling FetchContent_Populate(json) is deprecated, call
+  FetchContent_MakeAvailable(json) instead.  Policy CMP0169 can be set to OLD
+  to allow FetchContent_Populate(json) to be called directly for now, but the
+  ability to call it with declared details will be removed completely in a
+  future version.
+Call Stack (most recent call first):
+  cmake/json.cmake:37 (FetchContent_Populate)
+  cmake/json.cmake:44 (download_json)
+  CMakeLists.txt:188 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- json is downloaded to D:/kokora/experiments/zipformer-titan1-alt/ncnn/runtime/build-android/_deps/json-src
+-- CMAKE_SOURCE_DIR: D:/kokora/experiments/zipformer-titan1-alt/ncnn/runtime/sherpa-ncnn-2.1.15
+-- CMAKE_BINARY_DIR: D:/kokora/experiments/zipformer-titan1-alt/ncnn/runtime/build-android
+-- PROJECT_SOURCE_DIR: D:/kokora/experiments/zipformer-titan1-alt/ncnn/runtime/sherpa-ncnn-2.1.15
+-- PROJECT_BINARY_DIR: D:/kokora/experiments/zipformer-titan1-alt/ncnn/runtime/build-android
+-- CMake version: 3.31.6
+-- CMAKE_SYSTEM: Android-1
+-- CMAKE_SYSTEM_NAME: Android
+-- CMAKE_SYSTEM_VERSION: 1
+-- CMAKE_SYSTEM_PROCESSOR: aarch64
+-- sherpa-ncnn git sha1: 
+-- sherpa-ncnn git date: 
+-- OS used to build sherpa-ncnn: 
+-- C++ compiler: C:/Users/local/AppData/Local/Android/Sdk/ndk/28.1.13356709/toolchains/llvm/prebuilt/windows-x86_64/bin/clang++.exe
+-- C++ compiler ID: Clang
+-- C++ compiler version: 19.0.0
+-- C compiler: C:/Users/local/AppData/Local/Android/Sdk/ndk/28.1.13356709/toolchains/llvm/prebuilt/windows-x86_64/bin/clang.exe
+-- C compiler ID: Clang
+-- C compiler version: 19.0.0
+-- Configuring done (1.7s)
+-- Generating done (0.3s)
+-- Build files have been written to: D:/kokora/experiments/zipformer-titan1-alt/ncnn/runtime/build-android

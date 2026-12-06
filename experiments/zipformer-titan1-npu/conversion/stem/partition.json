@@ -1,0 +1,128 @@
+{
+  "archive": "zipformer-stem.dla",
+  "onnx_inputs": {
+    "x": [
+      1,
+      39,
+      80
+    ]
+  },
+  "onnx_outputs": {
+    "/encoder_embed/out/Add_output_0": [
+      1,
+      16,
+      256
+    ]
+  },
+  "boundary_bytes_float32": 28864,
+  "npu_original_nodes": [
+    "/encoder_embed/Constant_1",
+    "/encoder_embed/Unsqueeze",
+    "/encoder_embed/conv/conv.0/Conv",
+    "/encoder_embed/conv/conv.2/Constant",
+    "/encoder_embed/conv/conv.2/Sub",
+    "/encoder_embed/conv/conv.2/Sigmoid",
+    "/encoder_embed/conv/conv.2/Mul",
+    "/encoder_embed/conv/conv.3/Conv",
+    "/encoder_embed/conv/conv.5/Constant",
+    "/encoder_embed/conv/conv.5/Sub",
+    "/encoder_embed/conv/conv.5/Sigmoid",
+    "/encoder_embed/conv/conv.5/Mul",
+    "/encoder_embed/conv/conv.6/Conv",
+    "/encoder_embed/conv/conv.8/Constant",
+    "/encoder_embed/conv/conv.8/Sub",
+    "/encoder_embed/conv/conv.8/Sigmoid",
+    "/encoder_embed/conv/conv.8/Mul",
+    "/encoder_embed/Shape",
+    "/encoder_embed/Constant_3",
+    "/encoder_embed/Gather",
+    "/encoder_embed/Shape_1",
+    "/encoder_embed/Constant_4",
+    "/encoder_embed/Gather_1",
+    "/encoder_embed/Shape_2",
+    "/encoder_embed/Constant_5",
+    "/encoder_embed/Gather_2",
+    "/encoder_embed/Shape_3",
+    "/encoder_embed/Constant_6",
+    "/encoder_embed/Gather_3",
+    "/encoder_embed/Transpose",
+    "/encoder_embed/Mul",
+    "Constant_33",
+    "/encoder_embed/Unsqueeze_1",
+    "Constant_35",
+    "/encoder_embed/Unsqueeze_2",
+    "Constant_37",
+    "/encoder_embed/Unsqueeze_3",
+    "/encoder_embed/Concat",
+    "/encoder_embed/Reshape",
+    "/encoder_embed/out/MatMul",
+    "/encoder_embed/out/Add"
+  ],
+  "npu_original_op_counts": {
+    "Constant": 11,
+    "Unsqueeze": 4,
+    "Conv": 3,
+    "Sub": 3,
+    "Sigmoid": 3,
+    "Mul": 4,
+    "Shape": 4,
+    "Gather": 4,
+    "Transpose": 1,
+    "Concat": 1,
+    "Reshape": 1,
+    "MatMul": 1,
+    "Add": 1
+  },
+  "cpu_original_op_counts": {
+    "Constant": 1393,
+    "Transpose": 122,
+    "Shape": 181,
+    "Gather": 247,
+    "Add": 300,
+    "Sub": 90,
+    "Unsqueeze": 467,
+    "Slice": 99,
+    "MatMul": 161,
+    "Sigmoid": 70,
+    "Mul": 208,
+    "CumSum": 10,
+    "Cast": 60,
+    "Range": 30,
+    "Reciprocal": 10,
+    "Concat": 228,
+    "Neg": 20,
+    "Reshape": 123,
+    "ConstantOfShape": 14,
+    "Expand": 14,
+    "Tile": 10,
+    "GatherElements": 10,
+    "Softmax": 15,
+    "Conv": 60,
+    "Split": 20,
+    "ReduceMean": 10,
+    "Pow": 10,
+    "Div": 5,
+    "ReduceSum": 10,
+    "Equal": 4,
+    "Where": 4
+  },
+  "macs_per_chunk": 22998656,
+  "mac_share_parent_encoder": 0.13650679449450884,
+  "host_litert_vs_fp32_onnx": [
+    {
+      "case": "zeros",
+      "peak_abs_error": 5.62518835067749e-07,
+      "rel_l2": 2.608533350212383e-06
+    },
+    {
+      "case": "random",
+      "peak_abs_error": 3.6954879760742188e-06,
+      "rel_l2": 9.832303931034403e-07
+    },
+    {
+      "case": "log_fbank_like",
+      "peak_abs_error": 4.0531158447265625e-06,
+      "rel_l2": 9.328999794888659e-07
+    }
+  ]
+}

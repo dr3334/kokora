@@ -1,0 +1,16 @@
+{
+  "backend": "mnn-six-w8-normal",
+  "staging_dir": "/data/local/tmp/zipformer-mnn-six-w8-normal.vruo1Ifi",
+  "free_before_bytes": 168394752,
+  "package_total_bytes": 117385749,
+  "files": {
+    "lib/libc++_shared.so": 1794776,
+    "lib/libMNN.so": 2497216,
+    "lib/libMNN_Express.so": 751896,
+    "model/decoder.mnn": 13921784,
+    "model/encoder.mnn": 85400452,
+    "model/joiner.mnn": 12835868,
+    "model/tokens.txt": 56317,
+    "recognize": 127440
+  }
+}

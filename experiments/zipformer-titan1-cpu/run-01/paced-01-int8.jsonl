@@ -1,0 +1,7 @@
+{"kind":"load","ms":1240.863077,"threads":1,"provider":"cpu","mode":"paced","version":"2.0.3"}
+{"kind":"warmup","round":0,"wav":"wav/librispeech-test-clean-1320-122617-0031.wav","samples":100560,"ms":284.494538,"decode_ms":276.736540,"steps":20,"text":"BRAVELY IN GENEROUSLY HAS HE BATTLED IN MY BEHALF AND THIS AND MORE WILL ID ARE IN HIS SERVICE"}
+{"kind":"warmup","round":1,"wav":"wav/librispeech-test-other-7902-96595-0013.wav","samples":67440,"ms":182.380615,"decode_ms":177.024615,"steps":13,"text":"THE MAN SHOULDERED AS IF HE DIDNT HAVE UNDERSTAND THE DRIFT OF WHAT SAID"}
+{"kind":"wav","round":0,"wav":"wav/librispeech-test-clean-1320-122617-0031.wav","samples":100560,"ms":6300.986770,"decode_ms":544.101541,"steps":20,"text":"BRAVELY IN GENEROUSLY HAS HE BATTLED IN MY BEHALF AND THIS AND MORE WILL ID ARE IN HIS SERVICE","eof_to_final_ms":15.135692,"first_partial_ms":828.979385}
+{"kind":"wav","round":0,"wav":"wav/librispeech-test-other-7902-96595-0013.wav","samples":67440,"ms":4241.889539,"decode_ms":358.046157,"steps":13,"text":"THE MAN SHOULDERED AS IF HE DIDNT HAVE UNDERSTAND THE DRIFT OF WHAT SAID","eof_to_final_ms":26.131308,"first_partial_ms":1129.734154}
+{"kind":"wav","round":0,"wav":"wav/aishell1-test-BAC009S0770W0483.wav","samples":65457,"ms":4108.278385,"decode_ms":353.921003,"steps":13,"text":"他的一举感动了四里八乡","eof_to_final_ms":14.774154,"first_partial_ms":1128.617538}
+{"kind":"memory","peak_rss_kib":168184,"end_pss_kib":119952}

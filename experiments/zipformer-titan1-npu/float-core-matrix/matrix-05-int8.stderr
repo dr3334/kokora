@@ -1,0 +1,3 @@
+ZIP_TRACE {"stage":"encoder","calls":1597,"ms":17436.598059}
+ZIP_TRACE {"stage":"decoder","calls":2538,"ms":260.403487}
+ZIP_TRACE {"stage":"joiner","calls":12776,"ms":1621.207515}

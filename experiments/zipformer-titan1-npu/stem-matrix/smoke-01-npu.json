@@ -1,0 +1,8 @@
+{
+  "candidate": "stem",
+  "backend": "npu",
+  "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=./lib LD_PRELOAD=./npu/lib/libzipneuron.so ZIP_ORT_ENCODER=npu/stem/encoder-neuron.onnx ZIP_DLA_DIR=npu/stem taskset 80 ./zipformer_bench npu/stem/encoder-neuron.onnx model/decoder-epoch-99-avg-1.onnx model/joiner-epoch-99-avg-1.onnx model/tokens.txt 1 smoke.list 1 0 fast",
+  "exit": 0,
+  "battery_before_c": 25.0,
+  "battery_after_c": 25.0
+}

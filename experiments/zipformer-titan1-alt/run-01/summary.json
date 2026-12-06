@@ -1,0 +1,422 @@
+{
+  "unique_wavs": 36,
+  "audio_s": 248.8163125,
+  "backends": {
+    "fp32": {
+      "wav_ms": {
+        "n": 144,
+        "mean": 481.92145088194445,
+        "p50": 366.275346,
+        "p95": 1126.1744042499995
+      },
+      "rtf": 0.06972682802599608,
+      "decode_step_count": 3136,
+      "decode_ms_per_step": 21.761072013392855,
+      "peak_rss_kib": 236032,
+      "end_pss_kib": [
+        184915,
+        184977
+      ],
+      "load_ms": [
+        1111.144385,
+        1184.384539
+      ],
+      "quality": {
+        "aishell1-test": {
+          "errors": 6,
+          "units": 168,
+          "rate_pct": 3.5714285714285716
+        },
+        "librispeech-test-clean": {
+          "errors": 30,
+          "units": 208,
+          "rate_pct": 14.423076923076923
+        },
+        "librispeech-test-other": {
+          "errors": 78,
+          "units": 309,
+          "rate_pct": 25.24271844660194
+        }
+      },
+      "transcripts_text_diff_vs_fp32": 0,
+      "transcripts_normalized_diff_vs_fp32": 0,
+      "device_processes": [
+        {
+          "backend": "fp32",
+          "index": 1,
+          "smoke": false,
+          "exit_code": 0,
+          "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=./lib taskset 80 ./zipformer_bench model/encoder-epoch-99-avg-1.onnx model/decoder-epoch-99-avg-1.onnx model/joiner-epoch-99-avg-1.onnx model/tokens.txt 1 fast.list 2 2 fast",
+          "battery_before_c": 27.0,
+          "battery_after_c": 27.0,
+          "load": {
+            "kind": "load",
+            "ms": 1111.144385,
+            "threads": 1,
+            "provider": "cpu",
+            "mode": "fast",
+            "version": "2.0.3"
+          },
+          "memory": {
+            "kind": "memory",
+            "peak_rss_kib": 236032,
+            "end_pss_kib": 184915
+          },
+          "raw": "fp32-01.jsonl",
+          "weighted_rtf": 0.06704975259007587
+        },
+        {
+          "backend": "fp32",
+          "index": 2,
+          "smoke": false,
+          "exit_code": 0,
+          "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=./lib taskset 80 ./zipformer_bench model/encoder-epoch-99-avg-1.onnx model/decoder-epoch-99-avg-1.onnx model/joiner-epoch-99-avg-1.onnx model/tokens.txt 1 fast.list 2 2 fast",
+          "battery_before_c": 29.0,
+          "battery_after_c": 29.0,
+          "load": {
+            "kind": "load",
+            "ms": 1184.384539,
+            "threads": 1,
+            "provider": "cpu",
+            "mode": "fast",
+            "version": "2.0.3"
+          },
+          "memory": {
+            "kind": "memory",
+            "peak_rss_kib": 236028,
+            "end_pss_kib": 184977
+          },
+          "raw": "fp32-02.jsonl",
+          "weighted_rtf": 0.07240390346191632
+        }
+      ]
+    },
+    "ort-int8": {
+      "wav_ms": {
+        "n": 144,
+        "mean": 292.307314125,
+        "p50": 220.27157699999998,
+        "p95": 702.0666730499996
+      },
+      "rtf": 0.042292497637187676,
+      "decode_step_count": 3136,
+      "decode_ms_per_step": 13.053820351721939,
+      "peak_rss_kib": 182728,
+      "end_pss_kib": [
+        134646,
+        134644
+      ],
+      "load_ms": [
+        1165.867,
+        1219.577308
+      ],
+      "quality": {
+        "aishell1-test": {
+          "errors": 8,
+          "units": 168,
+          "rate_pct": 4.761904761904762
+        },
+        "librispeech-test-clean": {
+          "errors": 32,
+          "units": 208,
+          "rate_pct": 15.384615384615385
+        },
+        "librispeech-test-other": {
+          "errors": 87,
+          "units": 309,
+          "rate_pct": 28.155339805825243
+        }
+      },
+      "transcripts_text_diff_vs_fp32": 17,
+      "transcripts_normalized_diff_vs_fp32": 17,
+      "device_processes": [
+        {
+          "backend": "ort-int8",
+          "index": 1,
+          "smoke": false,
+          "exit_code": 0,
+          "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=./lib taskset 80 ./zipformer_bench model/encoder-epoch-99-avg-1.int8.onnx model/decoder-epoch-99-avg-1.onnx model/joiner-epoch-99-avg-1.int8.onnx model/tokens.txt 1 fast.list 2 2 fast",
+          "battery_before_c": 27.0,
+          "battery_after_c": 27.0,
+          "load": {
+            "kind": "load",
+            "ms": 1165.867,
+            "threads": 1,
+            "provider": "cpu",
+            "mode": "fast",
+            "version": "2.0.3"
+          },
+          "memory": {
+            "kind": "memory",
+            "peak_rss_kib": 182676,
+            "end_pss_kib": 134646
+          },
+          "raw": "ort-int8-01.jsonl",
+          "weighted_rtf": 0.04139875429389301
+        },
+        {
+          "backend": "ort-int8",
+          "index": 2,
+          "smoke": false,
+          "exit_code": 0,
+          "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=./lib taskset 80 ./zipformer_bench model/encoder-epoch-99-avg-1.int8.onnx model/decoder-epoch-99-avg-1.onnx model/joiner-epoch-99-avg-1.int8.onnx model/tokens.txt 1 fast.list 2 2 fast",
+          "battery_before_c": 28.0,
+          "battery_after_c": 29.0,
+          "load": {
+            "kind": "load",
+            "ms": 1219.577308,
+            "threads": 1,
+            "provider": "cpu",
+            "mode": "fast",
+            "version": "2.0.3"
+          },
+          "memory": {
+            "kind": "memory",
+            "peak_rss_kib": 182728,
+            "end_pss_kib": 134644
+          },
+          "raw": "ort-int8-02.jsonl",
+          "weighted_rtf": 0.04318624098048234
+        }
+      ]
+    },
+    "ncnn": {
+      "wav_ms": {
+        "n": 144,
+        "mean": 503.8011394652778,
+        "p50": 381.649577,
+        "p95": 1189.6265995499994
+      },
+      "rtf": 0.07289249180859071,
+      "decode_step_count": 3136,
+      "decode_ms_per_step": 22.75894117346939,
+      "peak_rss_kib": 176752,
+      "end_pss_kib": [
+        142704,
+        142874
+      ],
+      "load_ms": [
+        131.392846,
+        147.989615
+      ],
+      "quality": {
+        "aishell1-test": {
+          "errors": 6,
+          "units": 168,
+          "rate_pct": 3.5714285714285716
+        },
+        "librispeech-test-clean": {
+          "errors": 30,
+          "units": 208,
+          "rate_pct": 14.423076923076923
+        },
+        "librispeech-test-other": {
+          "errors": 78,
+          "units": 309,
+          "rate_pct": 25.24271844660194
+        }
+      },
+      "transcripts_text_diff_vs_fp32": 24,
+      "transcripts_normalized_diff_vs_fp32": 0,
+      "device_processes": [
+        {
+          "backend": "ncnn",
+          "index": 1,
+          "smoke": false,
+          "exit_code": 0,
+          "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=/data/local/tmp/zipformer-ncnn.t8lnbB8x/lib taskset 80 /data/local/tmp/zipformer-ncnn.t8lnbB8x/recognize /data/local/tmp/zipformer-ncnn.t8lnbB8x/model fast.list 1 2 2",
+          "battery_before_c": 27.0,
+          "battery_after_c": 28.0,
+          "load": {
+            "kind": "load",
+            "ms": 131.392846,
+            "threads": 1,
+            "provider": "cpu",
+            "mode": "fast",
+            "version": "2.1.15"
+          },
+          "memory": {
+            "kind": "memory",
+            "peak_rss_kib": 176476,
+            "end_pss_kib": 142704
+          },
+          "raw": "ncnn-01.jsonl",
+          "weighted_rtf": 0.07118959618453473
+        },
+        {
+          "backend": "ncnn",
+          "index": 2,
+          "smoke": false,
+          "exit_code": 0,
+          "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=/data/local/tmp/zipformer-ncnn.t8lnbB8x/lib taskset 80 /data/local/tmp/zipformer-ncnn.t8lnbB8x/recognize /data/local/tmp/zipformer-ncnn.t8lnbB8x/model fast.list 1 2 2",
+          "battery_before_c": 28.0,
+          "battery_after_c": 28.0,
+          "load": {
+            "kind": "load",
+            "ms": 147.989615,
+            "threads": 1,
+            "provider": "cpu",
+            "mode": "fast",
+            "version": "2.1.15"
+          },
+          "memory": {
+            "kind": "memory",
+            "peak_rss_kib": 176752,
+            "end_pss_kib": 142874
+          },
+          "raw": "ncnn-02.jsonl",
+          "weighted_rtf": 0.07459538743264672
+        }
+      ],
+      "deployment": {
+        "backend": "ncnn",
+        "staging_dir": "/data/local/tmp/zipformer-ncnn.t8lnbB8x",
+        "free_before_bytes": 174645248,
+        "package_total_bytes": 57508288,
+        "files": {
+          "model/decoder_jit_trace-pnnx.ncnn.bin": 6412296,
+          "model/decoder_jit_trace-pnnx.ncnn.param": 439,
+          "model/encoder_jit_trace-pnnx.ncnn.bin": 39222748,
+          "model/encoder_jit_trace-pnnx.ncnn.param": 111810,
+          "model/joiner_jit_trace-pnnx.ncnn.bin": 7219652,
+          "model/joiner_jit_trace-pnnx.ncnn.param": 490,
+          "model/tokens.txt": 56317,
+          "recognize": 4484536
+        }
+      },
+      "released": {
+        "staging_dir": "/data/local/tmp/zipformer-ncnn.t8lnbB8x",
+        "free_after_bytes": 174645248
+      },
+      "smoke": {
+        "kind": "wav",
+        "round": 0,
+        "wav": "wav/official-mixed.wav",
+        "samples": 160850,
+        "ms": 655.906846,
+        "decode_ms": 645.98654,
+        "steps": 32,
+        "text": "昨天是 MONDAY TODAY IS THEY AFTER TOMORROW是星期三"
+      }
+    },
+    "mnn": {
+      "wav_ms": {
+        "n": 144,
+        "mean": 391.32979168055556,
+        "p50": 296.324077,
+        "p95": 925.0626002999995
+      },
+      "rtf": 0.05661956950873147,
+      "decode_step_count": 3136,
+      "decode_ms_per_step": 17.506442029017858,
+      "peak_rss_kib": 398848,
+      "end_pss_kib": [
+        366581,
+        366714
+      ],
+      "load_ms": [
+        210.927923,
+        237.207077
+      ],
+      "quality": {
+        "aishell1-test": {
+          "errors": 6,
+          "units": 168,
+          "rate_pct": 3.5714285714285716
+        },
+        "librispeech-test-clean": {
+          "errors": 30,
+          "units": 208,
+          "rate_pct": 14.423076923076923
+        },
+        "librispeech-test-other": {
+          "errors": 78,
+          "units": 309,
+          "rate_pct": 25.24271844660194
+        }
+      },
+      "transcripts_text_diff_vs_fp32": 0,
+      "transcripts_normalized_diff_vs_fp32": 0,
+      "device_processes": [
+        {
+          "backend": "mnn",
+          "index": 1,
+          "smoke": false,
+          "exit_code": 0,
+          "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=/data/local/tmp/zipformer-mnn.luWiUMc3/lib taskset 80 /data/local/tmp/zipformer-mnn.luWiUMc3/recognize /data/local/tmp/zipformer-mnn.luWiUMc3/model fast.list 1 2 2",
+          "battery_before_c": 28.0,
+          "battery_after_c": 28.0,
+          "load": {
+            "kind": "load",
+            "ms": 210.927923,
+            "threads": 1,
+            "provider": "cpu",
+            "mode": "fast",
+            "version": "mnn-3.6.2"
+          },
+          "memory": {
+            "kind": "memory",
+            "peak_rss_kib": 398532,
+            "end_pss_kib": 366581
+          },
+          "raw": "mnn-01.jsonl",
+          "weighted_rtf": 0.05519304141282939
+        },
+        {
+          "backend": "mnn",
+          "index": 2,
+          "smoke": false,
+          "exit_code": 0,
+          "command": "cd /data/local/tmp/kokora-zipformer-titan1-cpu && LD_LIBRARY_PATH=/data/local/tmp/zipformer-mnn.luWiUMc3/lib taskset 80 /data/local/tmp/zipformer-mnn.luWiUMc3/recognize /data/local/tmp/zipformer-mnn.luWiUMc3/model fast.list 1 2 2",
+          "battery_before_c": 28.0,
+          "battery_after_c": 28.0,
+          "load": {
+            "kind": "load",
+            "ms": 237.207077,
+            "threads": 1,
+            "provider": "cpu",
+            "mode": "fast",
+            "version": "mnn-3.6.2"
+          },
+          "memory": {
+            "kind": "memory",
+            "peak_rss_kib": 398848,
+            "end_pss_kib": 366714
+          },
+          "raw": "mnn-02.jsonl",
+          "weighted_rtf": 0.05804609760463354
+        }
+      ],
+      "deployment": {
+        "backend": "mnn",
+        "staging_dir": "/data/local/tmp/zipformer-mnn.luWiUMc3",
+        "free_before_bytes": 174645248,
+        "package_total_bytes": 120774453,
+        "files": {
+          "lib/libc++_shared.so": 1794776,
+          "lib/libMNN.so": 2497216,
+          "lib/libMNN_Express.so": 751896,
+          "model/decoder.mnn": 13921784,
+          "model/encoder.mnn": 88789996,
+          "model/joiner.mnn": 12835868,
+          "model/tokens.txt": 56317,
+          "recognize": 126600
+        }
+      },
+      "released": {
+        "staging_dir": "/data/local/tmp/zipformer-mnn.luWiUMc3",
+        "free_after_bytes": 174645248
+      },
+      "smoke": {
+        "kind": "wav",
+        "round": 0,
+        "wav": "wav/official-mixed.wav",
+        "samples": 160850,
+        "ms": 547.686461,
+        "decode_ms": 534.533617,
+        "steps": 32,
+        "text": "昨天是 MONDAY TODAY IS THEY AFTER TOMORROW是星期三"
+      }
+    }
+  }
+}

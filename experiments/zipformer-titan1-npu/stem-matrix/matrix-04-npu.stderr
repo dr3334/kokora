@@ -1,0 +1,4 @@
+ZIP_TRACE {"stage":"encoder","calls":1597,"ms":25989.375165}
+ZIP_TRACE {"stage":"decoder","calls":2565,"ms":335.893915}
+ZIP_TRACE {"stage":"joiner","calls":12776,"ms":7573.731233}
+ZIP_TRACE {"archive":"zipformer-stem.dla","calls":1597,"bytes_in":19930560,"bytes_out":26165248,"dla_load_ms":21.860923,"ms":911.318912}

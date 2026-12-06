@@ -1,0 +1,8 @@
+{"kind":"load","ms":1779.646693,"threads":1,"provider":"cpu","mode":"fast","version":"qwen-asr-demo-sherpa-mnn"}
+{"kind":"wav","round":0,"wav":"wav/official-mixed.wav","samples":160850,"steps":32,"ms":1406.036231,"text":"昨天是 MONDAY TODAY IS LIBR THE DAY AFTER TOMORROW是星期三"}
+{"kind":"memory","peak_rss_kib":1025092,"end_pss_kib":414987}
+JNI_OnLoad for MNN main package.CPU Group: [ 0  1  2  3 ], 480000 - 2200000
+CPU Group: [ 4  5  6 ], 400000 - 3200000
+CPU Group: [ 7 ], 400000 - 3350000
+(last_midr & (CPUINFO_ARM_MIDR_IMPLEMENTER_MASK | CPUINFO_ARM_MIDR_PART_MASK))=0x 4100d4d0 in _getInfoArm, 1250 
+The device supports: i8sdot:1, fp16:1, i8mm: 1, sve2: 1, sme2: 0
