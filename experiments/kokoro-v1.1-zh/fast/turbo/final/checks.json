@@ -1,0 +1,105 @@
+{
+  "paired": {
+    "inputs": 9,
+    "arms": 3,
+    "blocks_per_input": 6,
+    "requests_per_block": 3,
+    "matches_first_batch_f32_pcm16": true,
+    "p50": {
+      "base": {
+        "session_ms": {
+          "median": 5.124410296514847,
+          "lo": 4.966511225421855,
+          "hi": 5.265659225968054,
+          "cases_ge_2x": 9,
+          "blocks_ge_2x": 54
+        },
+        "main_first_ms": {
+          "median": 2.9266946975144075,
+          "lo": 2.4968726969937696,
+          "hi": 3.2710016481707807,
+          "cases_ge_2x": 9,
+          "blocks_ge_2x": 54
+        },
+        "first_ms": {
+          "median": 2.2835192834806777,
+          "lo": 1.9949843786039296,
+          "hi": 2.7735737875196422,
+          "cases_ge_2x": 8,
+          "blocks_ge_2x": 50
+        },
+        "last_ms": {
+          "median": 2.544145879040893,
+          "lo": 1.9940872290853016,
+          "hi": 2.81912935398879,
+          "cases_ge_2x": 8,
+          "blocks_ge_2x": 50
+        }
+      },
+      "current": {
+        "session_ms": {
+          "median": 1.6897782536920538,
+          "lo": 1.6429690880246144,
+          "hi": 1.7392267926998344,
+          "cases_ge_2x": 0,
+          "blocks_ge_2x": 0
+        },
+        "main_first_ms": {
+          "median": 1.5305602154927103,
+          "lo": 1.4200714072988805,
+          "hi": 2.0635898902213756,
+          "cases_ge_2x": 1,
+          "blocks_ge_2x": 6
+        },
+        "first_ms": {
+          "median": 1.4899205300790506,
+          "lo": 1.386254445381996,
+          "hi": 2.16523117051272,
+          "cases_ge_2x": 1,
+          "blocks_ge_2x": 6
+        },
+        "last_ms": {
+          "median": 1.4721666440811272,
+          "lo": 1.3417611673358822,
+          "hi": 2.1890616969133303,
+          "cases_ge_2x": 1,
+          "blocks_ge_2x": 6
+        }
+      }
+    },
+    "thermal": {
+      "gates": 486,
+      "max_start_cpu_c": 72.354,
+      "max_start_skin_c": 41.99,
+      "all_samples_by_status": {
+        "0": 718,
+        "1": 7,
+        "4": 2,
+        "3": 1
+      }
+    }
+  },
+  "voices": {
+    "banks": 100,
+    "pcm16_equal": true,
+    "thermal": {
+      "gates": 201,
+      "max_start_cpu_c": 58.563,
+      "max_start_skin_c": 41.962,
+      "all_samples_by_status": {
+        "0": 413,
+        "4": 5
+      }
+    },
+    "d200": 100,
+    "parts": 392,
+    "samples": 36007200,
+    "long": 100
+  },
+  "archives": {
+    "previous": 14,
+    "new": 10,
+    "total": 24,
+    "new_min_snr_db": 40.13720885324049
+  }
+}

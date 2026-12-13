@@ -1,37 +1,53 @@
 """Verify saved smart CLI manifests and exact PCM composition, including held timing boundaries."""
-import argparse,json,wave
+import argparse,json,sys,wave
 from pathlib import Path
 import numpy as np
+if not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from segmentation.manifest import validate
+
+
 def audio(p):
     with wave.open(str(p),'rb') as w:
-        assert (w.getframerate(),w.getnchannels(),w.getsampwidth())==(24000,1,2)
+        if (w.getframerate(),w.getnchannels(),w.getsampwidth())!=(24000,1,2):
+            raise ValueError(f"Expected mono 24 kHz PCM16: {p}")
         return np.frombuffer(w.readframes(w.getnframes()),'<i2')
-def check(segments,wav,text):
+def check(segments,wav,text,*,published=False):
     m=json.loads((segments/'segments.json').read_text(encoding='utf-8'))
-    acc=[];offset=0
+    try:
+        validate(m, text, require_ports=published)
+    except ValueError as exc:
+        raise AssertionError(str(exc)) from exc
+    acc=[]
     for part in m['segments']:
-        assert part['begin']==offset and text[part['begin']:part['end']]==part['phonemes']
         w=audio(segments/part['file'])
-        d=part['frames']; assert 1<=d<=200 and len(w)==600*d
-        assert part['head_trim']==part['tail_trim']==0, "Smart must preserve every segment sample"
-        assert part['end']>offset
-        acc.append(w);offset=part['end']
-    assert offset==len(text) and m['npu_runs']==len(acc)
+        d=part['frames']
+        if len(w)!=600*d:
+            raise AssertionError(f"Wrong duration for {part['file']}")
+        acc.append(w)
     joined=audio(wav)
-    assert m['samples']==sum(len(w) for w in acc)==len(joined)
-    assert np.array_equal(np.concatenate(acc),joined), "Joint PCM differs from complete parts"
-    return dict(symbols=offset,segments=len(acc),frames=[p['frames'] for p in m['segments']],
+    if not m['samples']==sum(len(w) for w in acc)==len(joined):
+        raise AssertionError("Incorrect total sample count")
+    if not np.array_equal(np.concatenate(acc),joined):
+        raise AssertionError("Joint PCM differs from complete parts")
+    return dict(symbols=len(text),segments=len(acc),frames=[p['frames'] for p in m['segments']],
                 duration_only_runs=m['duration_only_runs'],npu_runs=m['npu_runs'],samples=m['samples'])
-if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[1])
-    root=p.parse_args().root;e=root/'segmentation/evidence'
+
+
+def examples(root):
+    e=root/'segmentation/evidence'
     ph=json.loads((root/'vocoder/bucket200-fold-fp16io/long/fixture.json').read_text(encoding='utf-8'))['phonemes']
-    examples=[('short',e/'parts/utterance-001',e/'demo/001.wav','həlˈoʊ wˈɜɹld.'),
+    return [('short',e/'parts/utterance-001',e/'demo/001.wav','həlˈoʊ wˈɜɹld.'),
               ('long',e/'parts/utterance-002',e/'demo/002.wav',ph+' '+ph),
               *[(f'edge{d}',e/f'edge{d}/utterance-001',e/f'edge{d}.wav',ph) for d in (200,201)],
               ('over510',e/'over510/utterance-001',e/'over510.wav',' '.join([ph]*12))]
-    summary={n:check(s,w,t) for n,s,w,t in examples}
-    assert summary['edge200']['frames']==[200]
-    assert summary['edge201']['duration_only_runs']>=1 and summary['edge201']['segments']>=2
+
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser();p.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[1])
+    root=p.parse_args().root;e=root/'segmentation/evidence'
+    summary={n:check(s,w,t,published=True) for n,s,w,t in examples(root)}
+    if summary['edge200']['frames']!=[200] or not summary['edge201']['duration_only_runs'] or summary['edge201']['segments']<2:
+        raise ValueError("Unexpected 200/201-frame routing")
     (e/'checks.json').write_text(json.dumps(summary,indent=2)+'\n')
     print(summary)

@@ -1,0 +1,443 @@
+{
+  "stage": "/data/local/tmp/zh11.fast.RJFerv",
+  "scratch": "/data/local/tmp/zh11.fast.RJFerv/verify.SscGwy",
+  "prior_source": "plus/audit.json",
+  "prior_archives": [
+    "full_31.dla",
+    "full_36.dla",
+    "generator_100.dla",
+    "generator_116.dla",
+    "generator_128.dla",
+    "generator_144.dla",
+    "generator_160.dla",
+    "generator_176.dla",
+    "generator_192.dla",
+    "generator_200.dla",
+    "generator_216.dla",
+    "generator_240.dla",
+    "generator_65.dla",
+    "generator_80.dla"
+  ],
+  "cpu_source": "pilot/frames",
+  "new_checks": {
+    "f030": {
+      "archive": "generator_32.dla",
+      "prompt": {
+        "text": "来。",
+        "voice": "zf_001",
+        "speed": 1.1,
+        "ids": [
+          74,
+          106,
+          172,
+          4
+        ],
+        "cuts": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "frames": 30
+      },
+      "requests": 2,
+      "repeat_fp32_pcm16": true,
+      "quality": {
+        "samples": 18000,
+        "audio_s": 0.75,
+        "parts": [
+          {
+            "frames": 30,
+            "snr_db": 46.09917925515348
+          }
+        ],
+        "snr_db": 46.09917925515348,
+        "cpu_peak": 0.35236138105392456,
+        "npu_peak": 0.35257840156555176,
+        "cpu_out_of_range": 0,
+        "npu_out_of_range": 0,
+        "npu_pcm_full_scale_samples": 0,
+        "pcm16_identical": false,
+        "passes": true
+      }
+    },
+    "f032": {
+      "archive": "full_32.dla",
+      "prompt": {
+        "text": "哇！",
+        "voice": "zf_001",
+        "speed": 1.0,
+        "ids": [
+          159,
+          170,
+          5
+        ],
+        "cuts": [
+          0,
+          0,
+          4
+        ],
+        "frames": 32
+      },
+      "requests": 2,
+      "repeat_fp32_pcm16": true,
+      "quality": {
+        "samples": 19200,
+        "audio_s": 0.8,
+        "parts": [
+          {
+            "frames": 32,
+            "snr_db": 46.662852991483426
+          }
+        ],
+        "snr_db": 46.662852991483426,
+        "cpu_peak": 0.42234835028648376,
+        "npu_peak": 0.42161107063293457,
+        "cpu_out_of_range": 0,
+        "npu_out_of_range": 0,
+        "npu_pcm_full_scale_samples": 0,
+        "pcm16_identical": false,
+        "passes": true
+      }
+    },
+    "f033": {
+      "archive": "full_33.dla",
+      "prompt": {
+        "text": "对。",
+        "voice": "zf_001",
+        "speed": 1.0,
+        "ids": [
+          40,
+          165,
+          173,
+          4
+        ],
+        "cuts": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "frames": 33
+      },
+      "requests": 2,
+      "repeat_fp32_pcm16": true,
+      "quality": {
+        "samples": 19800,
+        "audio_s": 0.825,
+        "parts": [
+          {
+            "frames": 33,
+            "snr_db": 44.69297969952968
+          }
+        ],
+        "snr_db": 44.69297969952968,
+        "cpu_peak": 0.3088213801383972,
+        "npu_peak": 0.3084540367126465,
+        "cpu_out_of_range": 0,
+        "npu_out_of_range": 0,
+        "npu_pcm_full_scale_samples": 0,
+        "pcm16_identical": false,
+        "passes": true
+      }
+    },
+    "f034": {
+      "archive": "full_34.dla",
+      "prompt": {
+        "text": "是。",
+        "voice": "zm_010",
+        "speed": 1.0,
+        "ids": [
+          95,
+          144,
+          173,
+          4
+        ],
+        "cuts": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "frames": 34
+      },
+      "requests": 2,
+      "repeat_fp32_pcm16": true,
+      "quality": {
+        "samples": 20400,
+        "audio_s": 0.85,
+        "parts": [
+          {
+            "frames": 34,
+            "snr_db": 46.826746075403264
+          }
+        ],
+        "snr_db": 46.826746075403264,
+        "cpu_peak": 0.4120102822780609,
+        "npu_peak": 0.41156384348869324,
+        "cpu_out_of_range": 0,
+        "npu_out_of_range": 0,
+        "npu_pcm_full_scale_samples": 0,
+        "pcm16_identical": false,
+        "passes": true
+      }
+    },
+    "f035": {
+      "archive": "full_35.dla",
+      "prompt": {
+        "text": "是。",
+        "voice": "zf_001",
+        "speed": 1.0,
+        "ids": [
+          95,
+          144,
+          173,
+          4
+        ],
+        "cuts": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "frames": 35
+      },
+      "requests": 2,
+      "repeat_fp32_pcm16": true,
+      "quality": {
+        "samples": 21000,
+        "audio_s": 0.875,
+        "parts": [
+          {
+            "frames": 35,
+            "snr_db": 46.636461195470915
+          }
+        ],
+        "snr_db": 46.636461195470915,
+        "cpu_peak": 0.3895725607872009,
+        "npu_peak": 0.3901864290237427,
+        "cpu_out_of_range": 0,
+        "npu_out_of_range": 0,
+        "npu_pcm_full_scale_samples": 0,
+        "pcm16_identical": false,
+        "passes": true
+      }
+    },
+    "f037": {
+      "archive": "full_37.dla",
+      "prompt": {
+        "text": "看。",
+        "voice": "zf_001",
+        "speed": 1.0,
+        "ids": [
+          84,
+          117,
+          173,
+          4
+        ],
+        "cuts": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "frames": 37
+      },
+      "requests": 2,
+      "repeat_fp32_pcm16": true,
+      "quality": {
+        "samples": 22200,
+        "audio_s": 0.925,
+        "parts": [
+          {
+            "frames": 37,
+            "snr_db": 44.922419114718046
+          }
+        ],
+        "snr_db": 44.922419114718046,
+        "cpu_peak": 0.3359251022338867,
+        "npu_peak": 0.33690452575683594,
+        "cpu_out_of_range": 0,
+        "npu_out_of_range": 0,
+        "npu_pcm_full_scale_samples": 0,
+        "pcm16_identical": false,
+        "passes": true
+      }
+    },
+    "f038": {
+      "archive": "full_38.dla",
+      "prompt": {
+        "text": "嗯。",
+        "voice": "zm_050",
+        "speed": 1.0,
+        "ids": [
+          73,
+          172,
+          4
+        ],
+        "cuts": [
+          0,
+          0,
+          4
+        ],
+        "frames": 38
+      },
+      "requests": 2,
+      "repeat_fp32_pcm16": true,
+      "quality": {
+        "samples": 22800,
+        "audio_s": 0.95,
+        "parts": [
+          {
+            "frames": 38,
+            "snr_db": 40.13720885324049
+          }
+        ],
+        "snr_db": 40.13720885324049,
+        "cpu_peak": 0.2776568531990051,
+        "npu_peak": 0.2785247564315796,
+        "cpu_out_of_range": 0,
+        "npu_out_of_range": 0,
+        "npu_pcm_full_scale_samples": 0,
+        "pcm16_identical": false,
+        "passes": true
+      }
+    },
+    "f039": {
+      "archive": "full_39.dla",
+      "prompt": {
+        "text": "对。",
+        "voice": "zm_100",
+        "speed": 1.1,
+        "ids": [
+          40,
+          165,
+          173,
+          4
+        ],
+        "cuts": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "frames": 39
+      },
+      "requests": 2,
+      "repeat_fp32_pcm16": true,
+      "quality": {
+        "samples": 23400,
+        "audio_s": 0.975,
+        "parts": [
+          {
+            "frames": 39,
+            "snr_db": 41.98871275622953
+          }
+        ],
+        "snr_db": 41.98871275622953,
+        "cpu_peak": 0.43197354674339294,
+        "npu_peak": 0.4324631690979004,
+        "cpu_out_of_range": 0,
+        "npu_out_of_range": 0,
+        "npu_pcm_full_scale_samples": 0,
+        "pcm16_identical": false,
+        "passes": true
+      }
+    },
+    "f040": {
+      "archive": "full_40.dla",
+      "prompt": {
+        "text": "来。",
+        "voice": "zm_100",
+        "speed": 1.1,
+        "ids": [
+          74,
+          106,
+          172,
+          4
+        ],
+        "cuts": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "frames": 40
+      },
+      "requests": 2,
+      "repeat_fp32_pcm16": true,
+      "quality": {
+        "samples": 24000,
+        "audio_s": 1.0,
+        "parts": [
+          {
+            "frames": 40,
+            "snr_db": 43.80904591217675
+          }
+        ],
+        "snr_db": 43.80904591217675,
+        "cpu_peak": 0.34752821922302246,
+        "npu_peak": 0.3464413583278656,
+        "cpu_out_of_range": 0,
+        "npu_out_of_range": 0,
+        "npu_pcm_full_scale_samples": 0,
+        "pcm16_identical": false,
+        "passes": true
+      }
+    },
+    "f041": {
+      "archive": "generator_48.dla",
+      "prompt": {
+        "text": "对。",
+        "voice": "zm_100",
+        "speed": 1.0,
+        "ids": [
+          40,
+          165,
+          173,
+          4
+        ],
+        "cuts": [
+          0,
+          0,
+          0,
+          4
+        ],
+        "frames": 41
+      },
+      "requests": 2,
+      "repeat_fp32_pcm16": true,
+      "quality": {
+        "samples": 24600,
+        "audio_s": 1.025,
+        "parts": [
+          {
+            "frames": 41,
+            "snr_db": 43.230162334214626
+          }
+        ],
+        "snr_db": 43.230162334214626,
+        "cpu_peak": 0.4619623124599457,
+        "npu_peak": 0.46209287643432617,
+        "cpu_out_of_range": 0,
+        "npu_out_of_range": 0,
+        "npu_pcm_full_scale_samples": 0,
+        "pcm16_identical": false,
+        "passes": true
+      }
+    }
+  },
+  "complete": true,
+  "new_archives": [
+    "full_32.dla",
+    "full_33.dla",
+    "full_34.dla",
+    "full_35.dla",
+    "full_37.dla",
+    "full_38.dla",
+    "full_39.dla",
+    "full_40.dla",
+    "generator_32.dla",
+    "generator_48.dla"
+  ]
+}

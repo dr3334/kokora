@@ -67,6 +67,7 @@ struct Ports {
                 throw std::invalid_argument(std::string(kind) + "[" + std::to_string(i) + "]: expected " +
                                             std::to_string(sizes[i]) + " bytes");
             io[i].buffer = buffers[i].data;
+            io[i].fd = buffers[i].fd;
         }
     }
 };
@@ -93,6 +94,10 @@ struct NeuronSession::Impl {
         }
     }
 };
+
+void NeuronSession::preload(LoadTiming* timing) {
+    (void)get_api(timing);
+}
 
 NeuronSession::NeuronSession(const char* dla, LoadTiming* timing) : p_(std::make_unique<Impl>(get_api(timing))) {
     auto start = timing ? Clock::now() : Clock::time_point{};

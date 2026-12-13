@@ -105,7 +105,15 @@ def chinese_cut_marks(phonemes):
     return marks
 
 
-def prepare(use_mixed, out=HERE):
+def mandarin_g2p():
+    def no_english(text):
+        raise ValueError(f"Unexpected English in zh-only generation: {text!r}")
+
+    # Identical Mandarin v1.1 branch selected by official KPipeline(lang_code='z').
+    return zh.ZHG2P(version="1.1", en_callable=no_english)
+
+
+def create_phonemizer(use_mixed):
     traces = []
     if use_mixed:
         # Same English callback as the official model sample make_zh.py, with provenance.
@@ -129,13 +137,14 @@ def prepare(use_mixed, out=HERE):
                 raise ValueError(f"Unexpected chunking for {text!r}")
             return rows[0].phonemes
     else:
-        def no_english(text):
-            raise ValueError(f"Unexpected English in zh-only generation: {text!r}")
-
-        # Identical Mandarin v1.1 branch selected by official KPipeline(lang_code='z').
-        phonemizer = zh.ZHG2P(version="1.1", en_callable=no_english)
+        phonemizer = mandarin_g2p()
         phonemize = lambda s: phonemizer(s)[0]
 
+    return phonemize, traces
+
+
+def prepare(use_mixed, out=HERE):
+    phonemize, traces = create_phonemizer(use_mixed)
     banks = {label: voice_bank(label, use_mixed) for label in ("zf_094", "zm_010")}
     config = json.loads((SOURCE / "config.json").read_text(encoding="utf-8"))
     vocab = config["vocab"]

@@ -3,6 +3,7 @@
 #include <cmath>
 #include <cstdint>
 #include <fstream>
+#include <functional>
 #include <limits>
 #include <numeric>
 #include <stdexcept>
@@ -42,6 +43,28 @@ struct Synthesis {
     std::vector<float>& speed;
     size_t probes=0;
     std::vector<Part> parts;
+    // Optional split graph: the caller owns queued tensors and ordered PCM delivery.
+    using Features = std::vector<Ort::Value>;
+    std::function<void(size_t,size_t,int,Features)> on_features;
+    size_t acoustic_per_frame=1024; // decoder cut: 514, generator cut: 512 x 2
+    bool first_clause=false; // opt-in, long documents only
+    int frame_limit=200;
+
+    // Optional reading mode uses a matching six-second duration graph.
+    // Reuse legal punctuation cuts from the frontend. A long clause still
+    // passes through the regular token and predicted-duration guards.
+    void render_text(bool narrate) {
+        if(!narrate) return render(0,ids.size());
+        if(first_clause) throw std::invalid_argument("Choose one opening policy");
+        frame_limit=240;
+        size_t start=0;
+        for(size_t i=0;i<marks.size();++i) {
+            if(marks[i]<3) continue;
+            render(start,i+1);
+            start=i+1;
+        }
+        if(start<ids.size()) render(start,ids.size());
+    }
 
     void render(size_t lo,size_t hi) {
         const size_t len=hi-lo;
@@ -53,6 +76,16 @@ struct Synthesis {
                 std::vector<double> unit(max_tokens+1);
                 std::iota(unit.begin(),unit.end(),0.);
                 size_t cut=choose(lo,lo+max_tokens+1,marks,unit,max_tokens,max_tokens);
+                // Give the listener an early phrase, without moving the
+                // original outer boundary or affecting later windows.
+                if(first_clause && lo==0) {
+                    for(size_t k=8;k<=40 && k+8<=cut;++k) {
+                        if(marks[k-1]<3) continue;
+                        render(0,k);
+                        lo=k;
+                        break;
+                    }
+                }
                 render(lo,cut);lo=cut;
             }
             render(lo,hi);return;
@@ -72,7 +105,8 @@ struct Synthesis {
             Ort::Value::CreateTensor<float>(mem,voices.data()+256*spoken,256,st_shape,2),
             Ort::Value::CreateTensor<float>(mem,speed.data(),1,sp_shape,1)};
         const char* in[]={"input_ids","style","speed"}, *out[]={"waveform","token_durations"};
-        auto y=session.Run(Ort::RunOptions{nullptr},in,x,3,out,2);
+        const char* cut[]={"acoustic","token_durations","excitation","vocoder_style"};
+        auto y=session.Run(Ort::RunOptions{nullptr},in,x,3,on_features?cut:out,on_features?4:2);
         const size_t samples=y[0].GetTensorTypeAndShapeInfo().GetElementCount();
         if(y[1].GetTensorTypeAndShapeInfo().GetElementCount()!=spoken+2)
             throw std::runtime_error("Unexpected token-duration shape");
@@ -81,18 +115,25 @@ struct Synthesis {
         std::vector<int64_t> d(len+2,0);
         d.front()=raw[0];d.back()=raw[spoken+1];
         std::copy(raw+1,raw+1+spoken,d.begin()+1+(first-lo));
+        if(samples && on_features) {
+            const auto frames=std::accumulate(d.begin(),d.end(),0.);
+            if(frames>frame_limit || samples!=acoustic_per_frame*frames)
+                throw std::runtime_error("Acoustic features violate duration contract");
+            on_features(lo,hi,int(frames),std::move(y));
+            return;
+        }
         if(samples) {
-            if(samples>120000 || samples!=600.*std::accumulate(d.begin(),d.end(),0.))
+            if(samples>size_t(frame_limit)*600 || samples!=600.*std::accumulate(d.begin(),d.end(),0.))
                 throw std::runtime_error("Waveform violates duration contract");
             auto p=y[0].GetTensorData<float>();
             parts.push_back({lo,hi,int(samples/600),std::vector<float>(p,p+samples)});
             return;
         }
         ++probes;
-        if(len==1)throw std::runtime_error("One phoneme with BOS/EOS exceeds 5 seconds at this speed");
+        if(len==1)throw std::runtime_error("One phoneme with BOS/EOS exceeds the segment limit");
         // Plan all children from the actual rejected parent's token durations. Re-check
         // each child with its own style row and fresh BOS/EOS before committing audio.
-        const double budget=std::max(1.,200.-double(d[0])-double(d[len+1])-2.);
+        const double budget=std::max(1.,frame_limit-double(d[0])-double(d[len+1])-2.);
         size_t start=lo;
         while(start<hi) {
             std::vector<double> sum(hi-start+1,0.);

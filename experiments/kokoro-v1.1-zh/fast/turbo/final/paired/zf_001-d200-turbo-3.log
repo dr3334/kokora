@@ -1,0 +1,7 @@
+250
+{"i":0,"session_ms":98.221,"ready_ms":124.270,"preload_ms":24.036,"first_features_ms":90.122,"main_first_ms":510.193,"main_last_ms":510.818,"first_ms":385.745,"last_ms":386.370,"rss_kib":192328,"samples":66600,"probes":0,"npu_ms":269.650,"parts":[{"begin":0,"end":28,"frames":111,"archive":"generator_116.dla","load_ms":53.165,"run_ms":269.650}]}
+#next
+{"i":1,"session_ms":98.221,"ready_ms":124.270,"preload_ms":24.036,"first_features_ms":82.219,"main_first_ms":1224.838,"main_last_ms":1225.654,"first_ms":386.900,"last_ms":387.716,"rss_kib":193096,"samples":66600,"probes":0,"npu_ms":296.647,"parts":[{"begin":0,"end":28,"frames":111,"archive":"generator_116.dla","load_ms":0.000,"run_ms":296.647}]}
+#next
+{"i":2,"session_ms":98.221,"ready_ms":124.270,"preload_ms":24.036,"first_features_ms":78.678,"main_first_ms":1921.312,"main_last_ms":1922.008,"first_ms":379.306,"last_ms":380.002,"rss_kib":193096,"samples":66600,"probes":0,"npu_ms":296.942,"parts":[{"begin":0,"end":28,"frames":111,"archive":"generator_116.dla","load_ms":0.000,"run_ms":296.942}]}
+250

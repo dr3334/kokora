@@ -3,7 +3,7 @@ import argparse
 import json
 from pathlib import Path
 import onnx
-from package_config import ARCHIVES
+from package_config import ARCHIVES, port_shapes
 from guard_vocoder import guard
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -20,9 +20,8 @@ def main():
         nodes=json.loads((d/"onnx_nodes.json").read_text())
         if node_list is not None and nodes!=node_list:raise ValueError("Cut mismatch: "+folder)
         node_list=nodes
-        big=120*cap+1
-        shapes=[[1,512,2*cap],[1,22,big],[1,128],[1,140*cap+3]]
-        if spec["runtime_input_shapes"]!=shapes or spec["shape_out"]!=[1,22,big] or not (d/"late.dla").stat().st_size:
+        shapes, output = port_shapes(cap, pcm=False)
+        if spec["runtime_input_shapes"]!=shapes or spec["shape_out"]!=output or not (d/"late.dla").stat().st_size:
             raise ValueError("Shape/archive mismatch: "+folder)
         dtype=spec.get("runtime_dtype","float32")
         if dtype=="float16":half.append(cap)

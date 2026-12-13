@@ -35,12 +35,23 @@ struct Pipe {
     double encode_ms=0, write_ms=0;
     std::vector<char> bytes;
 
-    Pipe() {
+    static void write_all(int fd,const char* p,size_t remain) {
+        while(remain) {
+            const ssize_t n=write(fd,p,remain);
+            if(n<0 && errno==EINTR) continue;
+            if(n<=0) throw std::runtime_error("PCM write failed");
+            p+=n; remain-=n;
+        }
+    }
+    // Optional downstream PCM16 sink, owned by the caller. The default
+    // remains the in-process consumer used by the P11/P12 benchmarks.
+    using Sink=void(*)(const char*,size_t);
+    explicit Pipe(Sink relay=nullptr) {
         int d[2];
         if(pipe(d)) throw std::runtime_error("pipe failed");
         rd=d[0]; wr=d[1];
         try {
-            reader=std::thread([this]{
+            reader=std::thread([this,relay]{
                 try {
                     std::array<char,4096> chunk{};
                     for(;;) {
@@ -50,6 +61,7 @@ struct Pipe {
                         if(n==0) break;
                         last_read=Clock::now();
                         if(bytes.size()<2 && bytes.size()+size_t(n)>=2) first_read=last_read;
+                        if(relay) relay(chunk.data(),size_t(n));
                         bytes.insert(bytes.end(),chunk.data(),chunk.data()+n);
                     }
                 } catch(...) { reader_err=std::current_exception(); close(rd); rd=-1; }
@@ -72,14 +84,7 @@ struct Pipe {
         }
         encode_ms+=milliseconds(t);
         t=Clock::now();
-        auto p=reinterpret_cast<const char*>(pcm.data());
-        size_t remain=pcm.size()*sizeof(int16_t);
-        while(remain) {
-            const ssize_t n=write(wr,p,remain);
-            if(n<0 && errno==EINTR) continue;
-            if(n<=0) throw std::runtime_error("PCM write failed");
-            p+=n; remain-=n;
-        }
+        write_all(wr,reinterpret_cast<const char*>(pcm.data()),pcm.size()*sizeof(int16_t));
         write_ms+=milliseconds(t);
     }
     double since(Clock::time_point time) const {

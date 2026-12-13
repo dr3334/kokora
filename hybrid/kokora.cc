@@ -61,7 +61,9 @@ void smart_job(Ort::Session& session, RunStats& stats, const std::string& input,
     for(int i=-warm;i<reps;++i) {
         stats.reset();const auto start=Clock::now();
         smart::Synthesis planner{session,ids,marks,bank,speed};
-        planner.render(0,ids.size());
+        if(const char* lead=std::getenv("KOKORO_FIRST_CLAUSE")) planner.first_clause=std::string(lead)=="1";
+        const char* narration=std::getenv("KOKORO_NARRATE");
+        planner.render_text(narration && std::string(narration)=="1");
         size_t total=0;
         for(const auto& p:planner.parts) total+=p.wave.size();
         const double elapsed=milliseconds(start), ready=stats.timing ? milliseconds(i==-warm?request_start:start) : 0;

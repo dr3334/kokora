@@ -61,6 +61,6 @@
 
 ## 如何复跑与验收
 
-- [需求与技术路线 spec](EXPERIMENT_SPEC.md) · [共同探针源码生成与编译](build_lab.py) · [共享真机 harness](lab.py) · [构建命令](build/compile-command.json)。P8/P9/P11 在各自 README 给独立编译/导出步骤。无子图变更的条件复用原图/DLA，不为证明覆盖而生成伪模型。
+- [共同探针源码生成与编译](build_lab.py) · [共享真机 harness](lab.py) · [构建命令](build/compile-command.json)。P8/P9/P11 在各自 README 给独立编译/导出步骤。无子图变更的条件复用原图/DLA，不为证明覆盖而生成伪模型。
 - 每条件以同设备、同输入、同 ORT 与匹配归档交错记录。明细包含逐次时延、p50/p95、峰值进程 RSS、可得时的 PSS、实际形状、音频时长、RTF、电池温度、质量指标；保存真实图/归档、命令、模型校验与未归一化的同句音频。温度为电池测点，RSS 不是 NPU DRAM。探针 smoke/trace 不并入性能样本。
 - 发布门槛：无损候选 PCM 逐位一致；量化逐条留出同长、≥35 dB 且无削波；整句热 p50 收益不足 5% 不得替换默认。本轮**不发布任何候选**。能耗、重启/安装后首用、APK/Binder 部署和真实扬声器播放未实测。

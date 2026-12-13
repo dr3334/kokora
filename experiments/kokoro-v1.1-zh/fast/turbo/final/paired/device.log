@@ -1,0 +1,4 @@
+Titan 1
+mt6897
+HEADWOLF/F8/F8:16/BP2A.250605.031.A3/1766461355:userdebug/release-keys
+lrwxr-xr-x 1 root shell 29 2009-01-01 08:00 /vendor/lib64/libneuron_runtime.7.so -> mt6897/libneuron_runtime.7.so

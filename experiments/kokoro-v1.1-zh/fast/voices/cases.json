@@ -1,0 +1,74 @@
+{
+  "zf_001-d200": {
+    "text": "请坐，我给你倒杯水。",
+    "voice": "zf_001",
+    "speed": 1.0,
+    "smart": "fast/voices/zf_001/d200"
+  },
+  "zf_001-long": {
+    "text": "欢迎来到语音实验。这里会逐句播放中文。请留意停顿和声音是否自然。",
+    "voice": "zf_001",
+    "speed": 1.0,
+    "smart": "fast/voices/zf_001/long"
+  },
+  "zf_048-d200": {
+    "text": "请坐，我给你倒杯水。",
+    "voice": "zf_048",
+    "speed": 1.0,
+    "smart": "fast/voices/zf_048/d200"
+  },
+  "zf_048-long": {
+    "text": "欢迎来到语音实验。这里会逐句播放中文。请留意停顿和声音是否自然。",
+    "voice": "zf_048",
+    "speed": 1.0,
+    "smart": "fast/voices/zf_048/long"
+  },
+  "zf_094-d200": {
+    "text": "请坐，我给你倒杯水。",
+    "voice": "zf_094",
+    "speed": 1.0,
+    "smart": "fast/voices/zf_094/d200"
+  },
+  "zf_094-long": {
+    "text": "欢迎来到语音实验。这里会逐句播放中文。请留意停顿和声音是否自然。",
+    "voice": "zf_094",
+    "speed": 1.0,
+    "smart": "fast/voices/zf_094/long"
+  },
+  "zm_010-d200": {
+    "text": "请坐，我给你倒杯水。",
+    "voice": "zm_010",
+    "speed": 1.0,
+    "smart": "fast/voices/zm_010/d200"
+  },
+  "zm_010-long": {
+    "text": "欢迎来到语音实验。这里会逐句播放中文。请留意停顿和声音是否自然。",
+    "voice": "zm_010",
+    "speed": 1.0,
+    "smart": "fast/voices/zm_010/long"
+  },
+  "zm_050-d200": {
+    "text": "请坐，我给你倒杯水。",
+    "voice": "zm_050",
+    "speed": 1.0,
+    "smart": "fast/voices/zm_050/d200"
+  },
+  "zm_050-long": {
+    "text": "欢迎来到语音实验。这里会逐句播放中文。请留意停顿和声音是否自然。",
+    "voice": "zm_050",
+    "speed": 1.0,
+    "smart": "fast/voices/zm_050/long"
+  },
+  "zm_100-d200": {
+    "text": "请坐，我给你倒杯水。",
+    "voice": "zm_100",
+    "speed": 1.0,
+    "smart": "fast/voices/zm_100/d200"
+  },
+  "zm_100-long": {
+    "text": "欢迎来到语音实验。这里会逐句播放中文。请留意停顿和声音是否自然。",
+    "voice": "zm_100",
+    "speed": 1.0,
+    "smart": "fast/voices/zm_100/long"
+  }
+}

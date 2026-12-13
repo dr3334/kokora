@@ -1,12 +1,31 @@
 # Kokoro 中文语音合成：Titan 1 NP7
 
-**第一次用：准备工具和授权 SDK，连上 Titan 1，然后运行 `quickstart.ps1`。** 它会下载 Kokoro v1.1-zh 权重和音色、编译 NP7 四档，最后把「请坐，我给你倒杯水。」保存成电脑上的 WAV。以后换一句中文，可以直接复用已编译的模型。
+**从这里开始 → [五天实操课：把「好。」从 ONNX 送到 MDLA](tutorial/README.md)**。从一句话的 64 帧算起，亲自看手机的 MDLA / MVPU 驱动、拆 ONNX、读编译计划，再拿真机 CPU 波形验收。还没拿到 SDK？先运行 `uv run --python 3.11 python -X utf8 tutorial/lesson.py`，用 486 次公开请求复算优化效果。
 
-## 新机快速开始
+| 想做什么 | 入口 |
+|---|---|
+| **从头复现最终 Turbo+** | [turbo.ps1](turbo.ps1)：14 个通用档 + 10 个等长档、共享权重、100 个普通话音色、5 组真机对照 |
+| 先试四档基线 | [quickstart.ps1](quickstart.ps1)：原来的独立快速入口，不是 Turbo+ 的前置步骤 |
+| 查看分区、精度与性能记录 | [Turbo+ 代码索引](experiments/kokoro-v1.1-zh/fast/README.md) · [原始对照结果](experiments/kokoro-v1.1-zh/fast/turbo/final/checks.json) |
+
+## 一键复现 Turbo+
+
+按下方安装表配置，连上 Titan 1。在仓库根目录执行，替换为自己的 SDK 路径。建议工作盘留 16 GB、WSL 所在盘留 6 GB、手机留 1.5 GB。
+
+```powershell
+$sdk = 'D:\np7\neuropilot-sdk-basic-7.0.8-build20240807'
+.\turbo.ps1 -NeuronSdk $sdk -Voice zf_094 -Text '请坐，我给你倒杯水。'
+# 以后只换句子，复用已验证的手机部署：
+.\turbo.ps1 -Mode Speak -Text '这是我自己编译的模型。'
+```
+
+已有本仓库导出的 v1.1-zh FP32 ONNX 时，给第一条构建命令加 `-Onnx 'D:\models\model.onnx'`。完整构建默认在 `.repro/lab` 生成 `verified.json`、WAV 和 `experiments/kokoro-v1.1-zh/fast/turbo/build/release2`。如需分天运行、续编、用多个设备或更换工作区，见[教程](tutorial/README.md)。厂商 SDK 和模型二进制不随 Git 分发。
+
+## 新机工具安装与四档快速开始
 
 ### 1. 准备电脑和手机
 
-这条路线在 **Windows 11 + PowerShell 7 + WSL Ubuntu 22.04**、**Titan 1（MT6897、arm64-v8a）** 上验证。电脑和手机都留出可用存储；电脑需要存多份模型，建议预留至少 **5 GB**，手机建议预留 **1 GB**。模型会自动下载，厂商 SDK 不随仓库分发。
+这条路线在 **Windows 11 + PowerShell 7 + WSL Ubuntu 22.04**、**Titan 1（MT6897、arm64-v8a）** 上验证。电脑和手机都留出可用存储；以下四档路线建议电脑预留至少 **5 GB**，手机建议预留 **1 GB**。模型会自动下载，厂商 SDK 不随仓库分发。
 
 | 需要什么 | 怎么准备 |
 |---|---|
@@ -100,7 +119,7 @@ $ph = (Get-Content -Raw -Encoding utf8 vocoder/bucket200-fold-fp16io/long/fixtur
 
 前四句输出与原图等长，波形 SNR 分别为 **42.00 / 42.90 / 42.17 / 41.77 dB**。最后一行比较同一输入的合成耗时：CPU 原句 5.650 秒，分段后因上下文、停顿改变为 6.350 秒，不做逐点 SNR。所有行均为同设备、同一发布二进制的 CPU→smart→smart→CPU，每条件 6 个热样本；不含初始化、文本转音素或 ADB。[原始时序、p95、实时率](experiments/smart-cpu-abba/summary.json) · [一键复测](segmentation/benchmark.py)。
 
-[Android 构建与部署](hybrid/README.md) · [分段算法与复测](segmentation/README.md) · [路线图](docs/roadmap.md) · [需求 spec](docs/requirements.md) · [技术路线 spec](docs/technical-route.md) · [ModelScope 来源与算子清单](baseline/README.md) · [WSL 编译记录](vocoder/README.md)
+[Android 构建与部署](hybrid/README.md) · [分段算法与复测](segmentation/README.md) · [路线图](docs/roadmap.md) · [ModelScope 来源与算子清单](baseline/README.md) · [WSL 编译记录](vocoder/README.md)
 
 [按 Git 标签查看阶段提交、取舍和真机证据](docs/version-history.md)
 

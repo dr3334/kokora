@@ -1,6 +1,6 @@
 # 路线图：从原图到按时长选档的一次 NPU 调用
 
-[需求 spec](requirements.md) · [技术路线 spec](technical-route.md) · [当前可用入口](../README.md)
+[当前可用入口](../README.md)
 
 | 顺序 | 已落地的决定 | 促成决定的证据 |
 |---|---|---|
@@ -17,7 +17,7 @@
 
 ## P0–P5：先定位首句，再逐项验证
 
-[P0–P5 实测](p0-p5-results.md) · [需求 spec](p0-p5-requirements.md) · [技术路线 spec](p0-p5-technical-route.md)。已验证惰性复用和四档不改，新的 Decoder/Gather/Packed/FP16 均保留为对照，不替换默认。离线优化图可显式启用，适合确实需要新进程的调用；多句仍走同会话入口。
+[P0–P5 实测](p0-p5-results.md)。已验证惰性复用和四档不改，新的 Decoder/Gather/Packed/FP16 均保留为对照，不替换默认。离线优化图可显式启用，适合确实需要新进程的调用；多句仍走同会话入口。
 
 ## WSL 双后端对照
 

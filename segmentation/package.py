@@ -8,7 +8,7 @@ sys.path.insert(0,str(ROOT/'cpuopt'))
 from rewrite import rewrite_parallel_stft
 sys.path.insert(0,str(ROOT/'hybrid'))
 from guard_vocoder import guard
-from package_config import ARCHIVES,SMART_PCM
+from package_config import ARCHIVES,HALF_PORTS,SMART_PCM
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--base',type=Path,help='Override the measured per-capacity policy with a prebuilt bucket graph')
@@ -22,7 +22,7 @@ if __name__=='__main__':
         m=onnx.load(a.base)
     else:
         m=guard(onnx.load(ROOT/'models/kokoro-v1.0/onnx/model.onnx'),ROOT/'vocoder/bucket-fold',
-                bind_style=False,bucket_min=1,capacities=list(ARCHIVES),named=True,half_caps=[200],pcm_caps=SMART_PCM,packed=a.packed_io)
+                bind_style=False,bucket_min=1,capacities=list(ARCHIVES),named=True,half_caps=HALF_PORTS,pcm_caps=SMART_PCM,packed=a.packed_io)
     if not a.stock_stft:rewrite_parallel_stft(m)
     if a.gather_alignment:
         from alignment import rewrite_gather_alignment

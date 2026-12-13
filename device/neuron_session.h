@@ -9,6 +9,8 @@ namespace kokora {
 struct Buffer {
     void* data;
     std::size_t bytes;
+    // Optional DMA-BUF, mapped at offset zero and owned by the caller.
+    int fd = -1;
 };
 
 // Times for opening the process-wide API and building one archive instance.
@@ -21,6 +23,8 @@ struct LoadTiming {
 // A session is reused sequentially by one caller; run returns after output is ready.
 class NeuronSession {
 public:
+    // Open the vendor library without allocating a model or selecting a DLA.
+    static void preload(LoadTiming* timing = nullptr);
     explicit NeuronSession(const char* dla, LoadTiming* timing = nullptr);
     ~NeuronSession();
     const std::vector<std::size_t>& inputs() const;

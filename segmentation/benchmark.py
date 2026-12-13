@@ -6,6 +6,34 @@ import numpy as np
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'hybrid'))
 from synthesize import MODEL,make_inputs
+sys.path.insert(0, str(ROOT))
+from segmentation.manifest import validate
+
+
+def check_device(device, serial):
+    if not serial or device("get-serialno") != serial:
+        raise ValueError("Connect the Android device used for smart deployment")
+    if device("shell","getprop ro.board.platform").lower() != "mt6897":
+        raise ValueError("This benchmark requires the MT6897 deployment")
+    if device("shell","getprop ro.kernel.qemu") == "1":
+        raise ValueError("Emulator timings are not accepted")
+
+
+def hot_times(rows, job, mode, label, text):
+    runs = [row for row in rows if row.get("job")==job and row["iteration"]>=0]
+    if sorted(r["iteration"] for r in runs) != [0,1,2]:
+        raise ValueError(f"{label}: incomplete or duplicate hot iterations")
+    times = []
+    for rec in runs:
+        expected = 0 if mode=="cpu" else (2 if label=="split" else 1)
+        if rec["npu_runs"] != expected or not np.isfinite(rec["ms"]) or rec["ms"]<=0:
+            raise ValueError(f"{label}: invalid route or timing")
+        if mode=="smart":
+            # Raw CLI output has offsets only; synthesize.py adds the phonemes on export.
+            parts = [dict(s, phonemes=text[s["begin"]:s["end"]]) for s in rec["segments"]]
+            validate(dict(rec, segments=parts), text)
+        times.append(rec["ms"])
+    return times
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--dest',type=Path,required=True)
@@ -15,6 +43,7 @@ def main():
     def device(*args):return subprocess.check_output([*adb,*map(str,args)],encoding='utf-8').strip()
     live=cfg['remote']
     if not re.fullmatch(r'/data/local/tmp/kokora\.demo\.[A-Za-z0-9]+',live) or cfg['mode']!='smart':raise ValueError(cfg)
+    check_device(device, cfg['serial'])
     r=device('shell','mktemp -d /data/local/tmp/kokora.measure.XXXXXX')
     if not re.fullmatch(r'/data/local/tmp/kokora\.measure\.[A-Za-z0-9]+',r):raise ValueError(r)
     (dest/'remote.txt').write_text(r+'\n')
@@ -43,12 +72,7 @@ def main():
         log=device('shell',line);(dest/f'{idx}-{mode}.jsonl').write_text(log+'\n')
         rows=[json.loads(s) for s in log.splitlines() if s.startswith('{')]
         for j,k in enumerate(cases):
-            rows_j=[x for x in rows if x.get('job')==j and x['iteration']>=0]
-            if len(rows_j)!=3:raise ValueError(k)
-            for rec in rows_j:
-                expected=0 if mode=='cpu' else (2 if k=='split' else 1)
-                if rec['npu_runs']!=expected:raise ValueError(rec)
-                ts[k][mode].append(rec['ms'])
+            ts[k][mode].extend(hot_times(rows,j,mode,k,cases[k][0]))
             if idx>=2:
                 device('pull',r+f'/{mode}-{k}.f32',dest/f'{mode}-{k}.f32')
         print(idx,mode,flush=True)

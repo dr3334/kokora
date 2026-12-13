@@ -91,3 +91,5 @@ recognize
 *.p12
 *.pem
 credentials.json
+
+/.repro/
